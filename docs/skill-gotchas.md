@@ -2,6 +2,10 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `platform-ps2.md` — The GS CLUT can occupy part of the same GIF transfer as the glyphs. Clearing all of transfer 0 made every letter invisible on SLPS-25534.
+- `platform-ps2.md` — Test many visible glyphs together. SLPS-25534's 16 KiB double-buffered boot draw list overflowed on the fourth full English row, even though each row fit.
+- `emulator-qa.md` — On PCSX2 qa-2 a second run in the same output directory reused the formatted card. Use an isolated fresh card to test icon.sys changes, then pass that card to the BIOS browser.
+
 - `pipeline.md` §Extract: a printable-only scan skipped eight SLPS-25534 lobby descriptions beginning with 0B 32 37. Check nonprinting prefixes and pointer targets, including references to empty strings inside apparent padding.
 - `platform-ps2.md`: in PSMT4 texture uploads, palette patterns can decode as printable CP932 kana runs. Check hits against the GS IMAGE tag's NLOOP qword count before treating them as script.
 

@@ -85,18 +85,19 @@ def compare(original, rebuilt):
     return digest.hexdigest()
 
 
-def build(identity=False):
+def build(identity=False, marker=False):
     check_rom.check()
     if BUILD.is_symlink() or (BUILD.exists() and BUILD.samefile(ROM)):
         raise ValueError("unsafe output path")
     BUILD.parent.mkdir(exist_ok=True)
     with ROM.open("rb") as iso:
         disc = Disc(iso)
-        compressed = sum(e.flags & 1 for e in disc.entries.values())
-        print(f"Repacking {compressed} LZSS files including {len(disc.overlays)} overlays "
-              f"and the unindexed pack, {len(disc.references)} indexed LBAs", flush=True)
         with ProcessPoolExecutor(max_workers=min(10, os.cpu_count() or 1)) as pool:
-            patches = rebuild_files(iso, disc, pool)
+            if marker:
+                from markers import marker_patches
+                patches = marker_patches(iso, disc, pool)
+            else:
+                patches = rebuild_files(iso, disc, pool)
         with BUILD.open("wb") as target:
             write_image(iso, target, patches)
     print(f"Built {BUILD.relative_to(ROOT)} ({BUILD.stat().st_size:,} bytes)", flush=True)
@@ -107,5 +108,7 @@ def build(identity=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--identity", action="store_true", help="zero edits and full disc comparison")
-    build(parser.parse_args().identity)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--identity", action="store_true", help="zero edits and full disc comparison")
+    mode.add_argument("--marker", action="store_true", help="phase 5 half-width marker disc")
+    build(**vars(parser.parse_args()))

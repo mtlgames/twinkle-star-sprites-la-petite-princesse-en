@@ -31,3 +31,31 @@ def cell(code):
 
 def glyph(image, code):
     return bytes((image[off] >> (hi * 4)) & 15 for off, hi in cell(code))
+
+
+ASCII_BASE = 256
+
+
+def put_glyph(image, code, pixels):
+    for (off, hi), value in zip(cell(code), pixels, strict=True):
+        shift = hi * 4
+        image[off] = (image[off] & ~(15 << shift)) | value << shift
+
+
+@cache
+def english():
+    from pathlib import Path
+    from PIL import Image, ImageDraw, ImageFont
+    path = Path(__file__).resolve().parents[1] / "fonts/IBMPlexMono-SemiBold.ttf"
+    face = ImageFont.truetype(str(path), 16)
+    alpha = (0, 40, 72, 128, 166, 192, 216, 254)
+    levels = bytes(min(range(8), key=lambda i: abs(v - alpha[i])) for v in range(256))
+    atlas = {}
+    for n in range(33, 127):
+        tile = Image.new("L", (10, 18))
+        ImageDraw.Draw(tile).text((0, -3), chr(n), font=face, fill=255)
+        pixels = tile.tobytes().translate(levels)
+        if not any(pixels) or pixels in atlas.values():
+            raise ValueError(f"missing or duplicate glyph {chr(n)!r}")
+        atlas[ASCII_BASE + n - 33] = pixels
+    return atlas

@@ -283,7 +283,7 @@
   "jp": "http://www.kddi.com/",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 513",
   "en": ""
  },
@@ -3871,7 +3871,7 @@
   "jp": "www.",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3000",
   "en": ""
  },
@@ -3883,7 +3883,7 @@
   "jp": ".co",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3001",
   "en": ""
  },
@@ -3895,7 +3895,7 @@
   "jp": ".ne",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3002",
   "en": ""
  },
@@ -3907,7 +3907,7 @@
   "jp": ".ac",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3003",
   "en": ""
  },
@@ -3919,7 +3919,7 @@
   "jp": ".or",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3004",
   "en": ""
  },
@@ -3931,7 +3931,7 @@
   "jp": ".gr",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3005",
   "en": ""
  },
@@ -3943,7 +3943,7 @@
   "jp": ".jp/",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3006",
   "en": ""
  },
@@ -3955,7 +3955,7 @@
   "jp": ".com/",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3007",
   "en": ""
  },
@@ -3967,7 +3967,7 @@
   "jp": ".net/",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3008",
   "en": ""
  },
@@ -3979,7 +3979,7 @@
   "jp": "/~",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3009",
   "en": ""
  },
@@ -3991,7 +3991,7 @@
   "jp": ".html",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3010",
   "en": ""
  },
@@ -4003,7 +4003,7 @@
   "jp": ".htm",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "data",
   "notes": "NetFront message 3011",
   "en": ""
  },

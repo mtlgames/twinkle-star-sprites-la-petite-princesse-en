@@ -1,0 +1,31 @@
+group	wrap	line_max	shot	note
+speech	stored	49	work/qa/markers/speech/final.png	Story and true ending. x74..564 at 10 px. Three rows. Apply scale per glyph.
+epilogue	stored	46	work/qa/markers/epilogue/final.png	Last two true ending cards. x74..534 at 10 px. Six rows including blank lines.
+ending	stored	36	work/qa/markers/ending/final.png	Character ending. x140..500 at 10 px beside the speaker. Four rows.
+win	stored	32	work/qa/markers/win/final.png	x303..559 beside the portrait. Two rows at scale12, 8 px.
+prologue	stored	60	work/qa/markers/prologue/final.png	Single scrolling row. x80..560 at scale12, 8 px.
+job	none	36	work/qa/markers/credits/f000800.png	Job heading x320..608 at scale12, 8 px.
+credit	none	29	work/qa/markers/credits/f000800.png	Name x320..610 at 10 px.
+thanks	stored	45	work/qa/markers/credits/f006250.png	Closing message x250..610 at scale12, 8 px. Eight rows with gaps.
+publisher	px	46	work/qa/markers/credits/final.png	Publisher x80..540. 460 px at 10 px. JP has a half space.
+card	stored	55	work/qa/markers/card/final.png	Normal MC x96..536. Six rows at scale12, 8 px. Buttons below.
+tall	stored	55	work/qa/markers/tall/final.png	Tall MC x96..536. y150 origin. Seven visible rows plus trailing break.
+status	none	24	work/qa/markers/status/final.png	Status x240..480. 10 px.
+legal	none	66	work/qa/markers/status/final.png	Trademark x128..524 at scale15, 6 px.
+cancel	px	34	work/qa/markers/status/final.png	Button instruction x150..490. 340 px at 10 px.
+cancelled	none	30	work/qa/markers/cancelled/final.png	Cancellation x170..470. 10 px.
+offline	px	40	work/qa/markers/offline/final.png	Disconnected x120..520. Two rows of 400 px at 10 px.
+number	px	12	work/qa/markers/error/final.png	Error label x50..170. Stop before the separate number at x175.
+dnas	stored	54	work/qa/markers/error/final.png	Error body x50..590. Two rows, 10 px.
+help	px	44	work/qa/markers/lobby/f000560.png	Lower network strip x65..610. Three rows. Proportional system font. Check ink after translation.
+lobby	px	36	work/qa/markers/lobby/final.png	Centered line in x90..550 dialog. Probe occupies 375 px. Up to eight separate fragments per dialog.
+menu	none	27	work/qa/markers/setup/f001450.png	Network settings title and four entries start x182. Title ends x460.
+button	none	7	work/qa/markers/setup/f001450.png	Footer actions x255..330 and x360..435. Seven ASCII letters.
+ticker	px	68	work/qa/markers/setup/f001450.png	Scrolling explanation across 640 px. 68-letter stress sample. One row.
+setup	px	32	work/qa/markers/setup/final.png	Setup wizard body x125..515. Constrain static lines to 32 letters. Keep field boundaries.
+prompt	px	32	work/qa/markers/dialog/final.png	Setup modal x102..538. Up to six body lines, 32 letters per line.
+caption	px	8	work/qa/markers/dialog/final.png	Setup modal heading centered at x320. Eight-letter probe.
+answer	px	8	work/qa/markers/dialog/final.png	Modal choices centered at x230 and x410. Eight letters each.
+browser	px	38	work/qa/markers/browser/final.png	NetFront modal x140..484. 9 px per ASCII cell. Break with <BR>.
+choice	none	12	work/qa/markers/browser/final.png	NetFront buttons x171..291 and x333..453. 9 px per ASCII cell.
+icon	px	26	work/qa/markers/icon/f002290.png	BIOS title. Two lines of 13 full-width letters. 26 bytes per line. Check detail rendering too.

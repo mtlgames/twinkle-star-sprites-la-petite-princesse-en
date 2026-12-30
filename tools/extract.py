@@ -191,6 +191,8 @@ def plain_rows(raw, ranges, box, encoding="cp932"):
             note = "Network handle keyboard"
         elif pos in CONSTANTS:
             note = "Network identifier"
+        elif box == "lobby" and pos in (0x2faf0, 0x30390):
+            note = "Six-byte unregistered handle comparison"
         elif not jp.strip():
             note = "Layout spacer"
         prefix = b"\x0b27" if jp.startswith("\v27") else b""
@@ -246,8 +248,9 @@ def browser_rows(iso):
                 raise ValueError(f"unexpected MESSAGE.INI line at {pos:#x}")
             key = match[1].decode("ascii")
             jp = decode_field(match[2], "cp932")
+            url_data = int(key) == 513 or 3000 <= int(key) <= 3011
             yield record(f"browser_{pos:04x}", jp, "browser", f"NetFront message {key}",
-                         data=not jp.strip(), offset=pos+match.start(2),
+                         data=url_data or not jp.strip(), offset=pos+match.start(2),
                          size=len(match[2]), encoding="cp932")
         pos += len(line)
     if pos != 31646:

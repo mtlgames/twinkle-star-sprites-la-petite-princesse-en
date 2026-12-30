@@ -1765,8 +1765,8 @@
   "jp": "未登録",
   "max": null,
   "box": "lobby",
-  "status": "todo",
-  "notes": "",
+  "status": "data",
+  "notes": "Six-byte unregistered handle comparison",
   "en": ""
  },
  {
@@ -2321,8 +2321,8 @@
   "jp": "未登録",
   "max": null,
   "box": "lobby",
-  "status": "todo",
-  "notes": "",
+  "status": "data",
+  "notes": "Six-byte unregistered handle comparison",
   "en": ""
  },
  {

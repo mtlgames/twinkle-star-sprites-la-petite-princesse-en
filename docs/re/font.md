@@ -1,5 +1,7 @@
 # Fonts & Rendering Pipeline
 
+The phase 5 [marker build](markers.md) uses native half-width cells, starting at index 256, and removes extra tracking in the scaled renderer. See [font provenance](../fonts.md) and [box measurements](../boxes.tsv). The original hook survey below describes the unmodified game.
+
 All addresses and layout constants below are **verified** from `SLPS_255.34` disassembly (`0x00105CA0..0x00106880`) and pixel-exact decoding of `lba_1744029.bin` (`work/extract/preview/mc_1744029_perfect.png`).
 
 ## 1. Per-Pack Subsetted Bitmap Font (`type_26` Text Engine)

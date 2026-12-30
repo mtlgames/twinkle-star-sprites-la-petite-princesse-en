@@ -10,12 +10,14 @@ Each row has a stable ID, source text in `jp`, a translation column, a provision
 |---|---:|---:|---|
 | 34 live type_26 packs | 1,125 | 959 | LBA and string number in each ID |
 | unused | 8 | 0 | Orphan at LBA 1747957 |
-| lobby | 144 | 131 | ovl_2 at LBA 1795273 |
+| lobby | 144 | 129 | ovl_2 at LBA 1795273 |
 | setup | 278 | 277 | SLPS plus both NTGUI2 copies |
 | save_title | 1 | 1 | SLPS file offset 0x149C60 |
 | debug | 53 | 0 | SLPS diagnostic pools |
-| browser | 580 | 535 | NF/MESSAGE.INI at LBA 118517 |
-| **Total** | **2,189** | **1,903** | **113,630 bytes across the primary records** |
+| browser | 580 | 522 | NF/MESSAGE.INI at LBA 118517 |
+| **Total** | **2,189** | **1,888** | **113,630 bytes across the primary records** |
+
+Phase 5 identified 15 more data rows. Both 未登録 values are six-byte comparison keys at 0x3F079C, 0x3F08D8 and 0x3F48DC. NetFront message 513 is a URL and messages 3000–3011 are URL keyboard inserts. Preserve these and the 128-byte padded NetFront substitution tokens. See [marker measurements](markers.md).
 
 ## type_26
 
@@ -28,7 +30,7 @@ Each row has a stable ID, source text in `jp`, a translation column, a provision
 ## Other encodings
 
 - `offset` is relative to the file named in the table above. For C strings, `size` includes any prefix and one terminating NUL. Keep the eight lobby descriptions' three-byte `prefix` (`0b3237`, stored as hex) before the CP932 text. Check the actual pointer order before joining fragments. Several messages run backwards in file order.
-- `slots` lists file offsets of pointer words. The lobby has 195 such references in the table region, including five to three empty strings. Add 0x3E1E80 to a lobby offset for the runtime address. Direct uses outside that table need separate handling, including the MMBB error format at 0x2EF98, both 未登録 labels, and the icon title. The 64 kana conversion pairs and three keyboard layouts are data.
+- `slots` lists file offsets of pointer words. The lobby has 195 such references in the table region, including five to three empty strings. Add 0x3E1E80 to a lobby offset for the runtime address. Direct uses outside that table need separate handling, including the MMBB error format at 0x2EF98 and the icon title. The 64 kana conversion pairs and three keyboard layouts are data.
 - Each Sony setup pool has 332 pointers in the 0x530 bytes preceding it. Add 0xFF000 to a file offset for a runtime address. The verifier matches every label and pointer in all three copies, including 29 references to an empty label. `copies` maps ISO LBA to the corresponding string offset. For pointer locations, shift the SLPS slots by the difference between the pool bases (SLPS 0x180368, LBA 1641 0x347258, LBA 13196 0x3470D8). Preserve literal line breaks within these UTF-8 records.
 - Browser offsets and sizes describe the quoted CP932 payload only. Preserve the numeric key, quotes, trailing comments, blank lines and original line endings. These messages belong to the external NetFront utility for the defunct service. Extraction does not establish offline reachability.
 
