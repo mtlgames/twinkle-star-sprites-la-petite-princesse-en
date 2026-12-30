@@ -26,4 +26,6 @@ One line each: the reference file it belongs in, then the fact.
 - `graphics.md` §Edit and re-import: outlined letters of about 11 px: threshold the letter, leave the outline soft. With both hard, the counters of "g" and "a" close up and the outline looks ragged beside the original.
 - `pipeline.md` §Width gate: a box measured with the original's line count says nothing about its height. A joke went through ten drafts at 2 x 32 letters before a shot showed an empty third row. Measure rows by drawing one more than the Japanese has.
 - `qa_gate.py`: run `init` on redrawn sheets before the review, not after: a report older than the manifest's "changed" time doesn't count, even for the same pixels.
+- `pipeline.md` §Insert: NetFront's `MESSAGE.INI` escapes a quote inside a message as `\"`; reject only bare quotes. The marker build's short probes never exercised that, nor payloads longer than the Japanese (181 rows).
+- `translation.md` §Review: run `batches.py chapters` and `qa_gate.py init` before the story review; a report written before `init` re-hashed the chapter doesn't count.
 - `batches.py`: glossary rows are enforced on every string that contains the JP cell. Short generic words (接続機器, 残機, 星界) flag correct lines: put them in another row's notes.

@@ -48,9 +48,9 @@ plate	1748091:29-30:241	plate	Magical Sprite|Load Ran	マジカルスプライ�
 plate	1748091:31-32:241	plate	Dragon Star|Really Till	ドラゴン・スター|リアリー・ティル
 plate	1748091:33-34:241	plate	Wizard of Time|Time|Buttermit	時の魔法使い|タイム・バターミット
 plate	1748091:35-36:241	plate	Beast Master|Yan Yanyan	ビーストマスター|ヤン・ヤンヤン
-plate	1748091:37-38:241	plate	Demon World Detective|Gaogao	魔界探偵|ガオガオ
+plate	1748091:37-38:241	longplate	Demon World Detective|Gaogao	魔界探偵|ガオガオ
 plate	1748091:39-40:241	plate	Monster Hunter|Viel a Loup	モンスターハンター|ヴィエル=ア=ルゥ
-plate	1748091:41-42:241	plate	Black Hermit Cat Trainee|Do Edge	クロネコ仙人見習い|ド・エッヂ
+plate	1748091:41-42:241	longplate	Black Hermit Cat Trainee|Do Edge	クロネコ仙人見習い|ド・エッヂ
 plate	1748091:43-44:241	plate	Radical Nurses|Ritam|& Merry	ラジカルナース|リータム&メーリィ
 plate	1748091:45-46:241	plate	Star Realm Exorcist|Mikoto|Tenjin	星界退魔師|天神ミコト
 plate	1748091:47-48:241	plate	Dark Sprite|Dark Ran	暗黒スプライト|ダークラン
@@ -202,16 +202,16 @@ lesson	1730641:4:66	lesson	In that case,|you do this...	こういう時は|こ�
 lesson	1730641:5:0	lesson	That is correct.|And if you bring your|opponent's health|to [r]0[/], you win.	その通り|そして相手の体力を|0にすれば|勝ちになるのです
 lesson	1730641:5:6	lesson	In a pinch, use a|[b]"bomb"[/] to get|out of trouble.	ピンチの時は|「ボム」を使って|緊急回避できるのです
 lesson	1730641:5:7	lesson	One must also mind|how many are left.	数にも注意して|使う必要がありますな
-lesson	1730641:5:9	lesson	Break the bubble|first, and all will be|[r]perfect[/]!	シャボンを|先にこわせば|完璧なのです！
+lesson	1730641:5:9	lesson	Pop the bubble|first, and all will|be [r]perfect[/]!	シャボンを|先にこわせば|完璧なのです！
 lesson	1730641:5:10	lesson	When an [b]orb[/] appears,|that is your [r]chance[/]!|Catch it in a chain...	オーブが現れたら|チャンスですわ！|連爆にまきこめば・・
 lesson	1730641:5:11	lesson	...and for a while,|[b]"Attack Foes"[/] pour|out and things|[r]speed up[/].	少しの間|「攻撃ザコ」が|たくさん出て|スピードUPなのです
 lesson	1730641:5:12	lesson	And this is called|"Fever".	これを|「フィーバー」|と言うのですな
 lesson	1730641:5:13	lesson	As expected of|Freesia-sama!|GZZT!	さすが|フリーシア様です！|ガガー！
-lesson	1730641:1:34	chu	-Lesson CHU!-	-講義CHU!-
-lesson	1730641:2:27	chu	-Lesson CHU!-	-講義CHU!-
-lesson	1730641:3:20	chu	-Lesson CHU!-	-講義CHU!-
-lesson	1730641:4:54	chu	-Lesson CHU!-	-講義CHU!-
-lesson	1730641:5:5	chu	-Lesson CHU!-	-講義CHU!-
+lesson	1730641:1:34	chu	-Lesson Time!-	-講義CHU!-
+lesson	1730641:2:27	chu	-Lesson Time!-	-講義CHU!-
+lesson	1730641:3:20	chu	-Lesson Time!-	-講義CHU!-
+lesson	1730641:4:54	chu	-Lesson Time!-	-講義CHU!-
+lesson	1730641:5:5	chu	-Lesson Time!-	-講義CHU!-
 lesson	1730641:6:73@10,16,58,23	tag:#69a1fe,#20228a	Lives	残機
 lesson	1730641:6:72@10,16,58,23	tag:#ffd297,#b54b46	Health	体力
 lesson	1730641:6:69@10,7,58,23	tag	Chain	連爆

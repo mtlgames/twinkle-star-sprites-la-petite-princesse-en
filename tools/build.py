@@ -1,4 +1,4 @@
-"""Rebuild the PS2 DVD from its pinned dump. --identity also compares every byte."""
+"""Build the English DVD from the pinned dump. --identity rebuilds it unchanged and compares every byte."""
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 import hashlib
@@ -93,11 +93,14 @@ def build(identity=False, marker=False):
     with ROM.open("rb") as iso:
         disc = Disc(iso)
         with ProcessPoolExecutor(max_workers=min(10, os.cpu_count() or 1)) as pool:
-            if marker:
+            if identity:
+                patches = rebuild_files(iso, disc, pool)
+            elif marker:
                 from markers import marker_patches
                 patches = marker_patches(iso, disc, pool)
             else:
-                patches = rebuild_files(iso, disc, pool)
+                from insert import scripts, text_patches
+                patches = text_patches(iso, disc, pool, scripts(), draw=True)
         with BUILD.open("wb") as target:
             write_image(iso, target, patches)
     print(f"Built {BUILD.relative_to(ROOT)} ({BUILD.stat().st_size:,} bytes)", flush=True)

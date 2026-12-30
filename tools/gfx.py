@@ -42,7 +42,7 @@ MARKS = {"b": (160, 160, 255), "r": (255, 112, 112)}
 # wings: width of the ornaments at both ends, which move to the ends of the new text. head: the first line is drawn in
 # this other style, on so many lines of pixels.
 DEFAULT = dict(font=ROUND, size=16, rings=(), colours="auto", paper="clear", squeeze=0.72, wide=1.0, slant=0.0,
-               pitch=1.15, align="c", wings=0, head=None, framed=False, frame=None)
+               pitch=1.15, align="c", wings=0, head=None, framed=False, frame=None, spaces=1)
 STYLES = {
     "badge": dict(font=TITAN, size=25, rings=(2.5,), paper="near", colours=("#fff9bd", "#35a59f")),
     "stage": dict(size=17, rings=(2,), slant=0.18, squeeze=0.66, wings=25),
@@ -57,7 +57,11 @@ STYLES = {
     "epithet": dict(size=13, rings=(1.4, 1), squeeze=0.6),
     "plate": dict(font=TITAN, size=17, rings=(1.6, 1), squeeze=0.6, pitch=0.95, head=("epithet", 16),
                   colours=("#ffffff", "#eb63ac", "#ffffff")),
-    "tip": dict(size=13, align="l"),
+    # an epithet too long for the plate: thinner outlines and wider spaces keep its words apart
+    "longepithet": dict(size=13, rings=(1.1, 0.8), squeeze=0.55, spaces=2),
+    "longplate": dict(font=TITAN, size=17, rings=(1.6, 1), squeeze=0.6, pitch=0.95, head=("longepithet", 16),
+                      colours=("#ffffff", "#eb63ac", "#ffffff")),
+    "tip":dict(size=13, align="l"),
     "option": dict(size=18, rings=(2.2,)),
     "key": dict(size=15, rings=(2,), squeeze=0.62),
     "pause": dict(font=ROUND, size=24, rings=(3,), squeeze=0.7),
@@ -249,6 +253,7 @@ def draw(text, style, area, box, colours):
     lines = text.split("|")
     if style["font"] == TITAN:  # its space is very narrow
         lines = [t.replace(" ", "  ") for t in lines]
+    lines = [t.replace(" ", " " * style["spaces"]) for t in lines]
     for size in (style["size"] * k for k in (1, 0.94, 0.88, 0.82)):
         f = font(style["font"], round(size * ZOOM))
         longest = max(f.getlength(re.sub(r"\[/?[br]?\]", "", t)) for t in lines) / ZOOM + style["slant"] * size
@@ -321,8 +326,8 @@ def nearest(image, palette):
 class Sheet:
     """One container being patched."""
 
-    def __init__(self, lba):
-        self.box = gstex.Container(lba)
+    def __init__(self, lba, data=None):
+        self.box = gstex.Container(lba, data)
         self.table = next(self.box.sprites(i) for i in self.box.spans if self.box.layout(i))
         self.slots, self.first, self.edits = {}, {}, {}
 
@@ -525,9 +530,9 @@ def coverage():
            [f"in gfx/kept.tsv, but drawn or gone: {line}" for line in sorted(kept - now)]
 
 
-def edited(lba, groups=()):
+def edited(lba, groups=(), data=None):
     """(the Sheet with its rows drawn, [(row, shots)], errors) of one container."""
-    sheet, shots, errors = Sheet(lba), [], []
+    sheet, shots, errors = Sheet(lba, data), [], []
     for row in rows(groups):
         if row["lba"] != lba:
             continue
@@ -540,9 +545,9 @@ def edited(lba, groups=()):
     return sheet, shots, errors
 
 
-def work(lba, groups=()):
+def work(lba, groups=(), data=None):
     """(patched bytes, [(row, shots)], errors) of one container."""
-    sheet, shots, errors = edited(lba, groups)
+    sheet, shots, errors = edited(lba, groups, data)
     return sheet.data(), shots, errors + [f"{lba} {s}" for s in sheet.strays()]
 
 
@@ -623,11 +628,11 @@ def title_logo(sheet):
 ART = {1715655: title_logo}  # containers with hand-made pictures: {lba: function(sheet) -> shots}
 
 
-def patched(lba):
-    """The container's English bytes, for the build."""
-    data, _, errors = work(lba)
+def patched(lba, data=None):
+    """The container's English bytes, for the build; `data`: its original bytes (default: the extracted file)."""
+    data, _, errors = work(lba, data=data)
     if errors:
-        raise SystemExit("\n".join(errors))
+        raise ValueError("\n".join(errors))
     return data
 
 

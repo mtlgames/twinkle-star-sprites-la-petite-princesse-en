@@ -356,7 +356,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "Thank you!{br}Are you... Sprites?",
+  "en": "Thank you!{br}S-Sprites...?",
   "speaker": "Time"
  },
  {
@@ -370,7 +370,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color2}No...{br}That was not \"Sprites\"...",
+  "en": "{color2}No, dear...{br}That was not \"Sprites\"...",
   "speaker": ""
  },
  {
@@ -384,7 +384,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color2}She is the ancestor of us fairies...{br}Altea-sama.",
+  "en": "{color2}We fairies are all descended from her...{br}Altea-sama.",
   "speaker": ""
  },
  {
@@ -636,7 +636,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color6}...If that is so,{br}how could I have done something{br}so foolish to you all...",
+  "en": "{color6}...If that is so,{br}what have I done to you all{br}in my folly...",
   "speaker": "Mikoto"
  },
  {
@@ -902,7 +902,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{scale3}Darkness, destruction, disorder...{br}Everything must go! Back to normal!!",
+  "en": "{scale3}Darkness, destruction, disorder...{br}I'll fix it all, free of charge!!",
   "speaker": "Time"
  },
  {
@@ -1126,7 +1126,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}Honestly, Time, you're hopeless!{br}You went and used up all your magic...",
+  "en": "{color3}Aw, geez, Time, you're hopeless!{br}You went and used up all your magic...",
   "speaker": "Pound Dog"
  },
  {
@@ -1210,7 +1210,7 @@
   "box": "epilogue",
   "status": "done",
   "notes": "",
-  "en": "{color1}The shining Twinkle Star...{br}{br}Perhaps it is...{br}just one tiny little fragment{br}of the \"glimmer of dreams\"{br}that everybody carries inside...",
+  "en": "{color1}The glimmering Twinkle Star...{br}{br}Perhaps it is...{br}just one tiny little fragment{br}of the \"glimmer of dreams\"{br}that everybody carries inside...",
   "speaker": "Narrator"
  }
 ]

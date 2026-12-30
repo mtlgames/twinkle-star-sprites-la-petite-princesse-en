@@ -1,13 +1,9 @@
-"""Generate fixed-cell width probes and insert them in the original DVD."""
-from dataclasses import replace
+"""Generate fixed-cell width probes for the marker disc; insert.py writes them into the DVD."""
 import json
 import re
-from struct import pack, pack_into, unpack_from
 
 from build import ROOT
-from disc import ELF_LBA, SECTOR
-from extract import PACKS
-from font import ASCII_BASE, english, glyph, put_glyph
+from insert import encode, text_patches
 
 # Width in native half-width steps, including font scaling where applicable.
 LIMITS = {"speech": 49, "epilogue": 46, "ending": 36, "win": 32,
@@ -119,76 +115,6 @@ def probe(name, i, row):
     return sep.join(parts)
 
 
-def encode(text):
-    words = []
-    for token in re.findall(r"{(?:br|scale\d+|color\d+)}|.", text):
-        if token == "{br}":
-            words.append(0x4001)
-        elif token == " ":
-            words.append(0x4002)
-        elif token.startswith("{scale"):
-            words.append(0x400f + int(token[6:-1]))
-        elif token.startswith("{color"):
-            words.append(0x4005 + int(token[6:-1]))
-        elif 33 <= ord(token) <= 126:
-            words.append(ASCII_BASE + ord(token) - 33)
-        else:
-            raise ValueError(token)
-    return pack(f"<{len(words)+1}H", *words, 0x4000)
-
-
-def patch_pack(raw, rows, texts):
-    slot = rows[0]["slot"]
-    start, font = unpack_from("<II", raw, slot*4)
-    table = bytearray(raw[start:rows[0]["offset"]])
-    keep = set()
-    for row, text in zip(rows, texts, strict=True):
-        pack_into("<I", table, row["ptr"]-start, len(table))
-        if text is None:
-            pos = row["offset"]
-            data = raw[pos:pos+row["size"]]
-            keep.update(c for c in unpack_from(f"<{len(data)//2}H", data)
-                        if c < 0x4000 or c >= 0x8000)
-        else:
-            data = encode(text)
-        table.extend(data)
-    table.extend(bytes(-(start+len(table)) % 128))
-    pack_into("<H", table, 2, len(keep)+len(english()))
-    delta = len(table) - (font-start)
-    out = bytearray(raw[:start] + table + raw[font:])
-    for off in range(0, unpack_from("<I", raw)[0], 4):
-        addr, = unpack_from("<I", raw, off)
-        if addr >= font:
-            pack_into("<I", out, off, addr+delta)
-    old = raw[font+112:font+112+576*64*4]
-    image = bytearray(len(old))
-    # Only pages 0..14 contain font cells. The remaining three pages
-    # include the palette, interleaved in the lower 32 rows of the GIF.
-    for y in range(32, 64):
-        lo = (y*576+384)*4
-        image[lo:lo+768] = old[lo:lo+768]
-    for code in keep:
-        put_glyph(image, code, glyph(old, code))
-    for code, pixels in english().items():
-        put_glyph(image, code, pixels)
-    if any(glyph(image, c) != glyph(old, c) for c in keep):
-        raise ValueError("English overlaps a reserved cell")
-    pos = font + delta + 112
-    out[pos:pos+len(old)] = image
-    return out
-
-
-def changed(entry, data):
-    result, stored = entry.pack(data)
-    if result.unpack(stored) != data:
-        raise ValueError(f"recompression failed at {entry.lba}")
-    return result, stored
-
-
-def asset(entry, stored, rows, texts):
-    return changed(entry, patch_pack(entry.unpack(stored), rows, texts))
-
-
 def scripts():
     for file in sorted((ROOT / "script").glob("*.json")):
         rows = json.loads(file.read_text(encoding="utf8"))
@@ -198,86 +124,5 @@ def scripts():
             yield file.stem, rows, texts
 
 
-def engine(disc):
-    # The scaled renderer adds the Japanese letter spacing again after
-    # every half-cell (including spaces). Keep its native scaled advance.
-    # Double-buffered GS packets at boot need room for eight lines of
-    # 55 sprites. Increase both allocation and initialization to 48 KiB.
-    for buf, off, expected, word in (
-        (disc.elf, 0x7764, 0x00441021, 0),
-        (disc.overlays[1795268], 0x32c, 0x24054000, 0x3405c000),
-        (disc.overlays[1795268], 0x338, 0x24054000, 0x3405c000),
-    ):
-        if unpack_from("<I", buf, off)[0] != expected:
-            raise ValueError(f"unexpected instruction at {off:#x}")
-        pack_into("<I", buf, off, word)
-
-
 def marker_patches(iso, disc, pool):
-    engine(disc)
-    patches = {ELF_LBA: disc.elf}
-    jobs = []
-    by_name = {name: lba for lba, (name, _) in PACKS.items()}
-    for name, rows, texts in scripts():
-        if name in by_name:
-            e = disc.entries[by_name[name]]
-            jobs.append(pool.submit(asset, e, e.read(iso), rows, texts))
-            continue
-        if name == "browser":
-            iso.seek(118517*SECTOR)
-            ini = bytearray(iso.read(31646))
-        if name == "setup":
-            for lba in (1641, 13196):
-                iso.seek(lba*SECTOR)
-                patches[lba] = bytearray(iso.read(rows[-1]["copies"][str(lba)]+1))
-        for r, text in zip(rows, texts, strict=True):
-            if text is None:
-                continue
-            pos = r["offset"]
-            if name == "save_title":
-                # icon.sys stores 68 bytes including the terminator, with a
-                # line break after 26 bytes. The BIOS expects two-byte SJIS.
-                value = "".join(chr(ord(c)+0xfee0) for c in text).encode("cp932")
-                if len(value) != 52 or any(disc.elf[pos+41:pos+68]):
-                    raise ValueError("unexpected icon.sys title")
-                disc.elf[pos:pos+68] = value.ljust(68, b"\0")
-                continue
-            if name == "browser":
-                # Pad outside the quotes. NetFront counts spaces in labels.
-                pad = r["size"] - len(text)
-                ini[pos:pos+r["size"]+1] = text.encode("ascii") + b'"' + b" "*pad
-                continue
-            value = bytes.fromhex(r["prefix"]) + text.encode("ascii") + b"\0"
-            if len(value) > (r["size"]+7)//8*8:
-                raise ValueError(r["id"])
-            target = disc.overlays[1795273] if name == "lobby" else disc.elf
-            target[pos:pos+len(value)] = value
-            for key, addr in r.get("copies", {}).items():
-                patches[int(key)][addr:addr+len(value)] = value
-        if name == "browser":
-            patches[118517] = ini
-
-    # FILECTRL reads absolute LBAs. Allocate only expanded files in the
-    # verified zero tail, updating all copies of each descriptor.
-    next_free = 1795640
-
-    def place(job):
-        nonlocal next_free
-        entry, payload = job.result()
-        original = disc.entries[entry.lba]
-        if len(payload) > (original.stored_size+SECTOR-1)//SECTOR*SECTOR:
-            entry = replace(entry, lba=next_free)
-            next_free += (len(payload)+SECTOR-1)//SECTOR
-            if next_free > 1805887:
-                raise ValueError("DVD tail full")
-        for buf, off in disc.references[original.lba]:
-            entry.write(buf, off)
-        patches[entry.lba] = payload
-
-    for job in jobs:
-        place(job)
-    for job in [pool.submit(changed, disc.entries[lba], buf)
-                for lba, buf in disc.overlays.items() if lba != 1795269]:
-        place(job)
-    print(f"{len(jobs)} marked packs, {next_free-1795640} extra sectors", flush=True)
-    return patches
+    return text_patches(iso, disc, pool, scripts(), draw=False)

@@ -4,7 +4,6 @@
 
 The first argument is a scene of tools/marker_tour.py CASES that shows a pack string (win, ending, speech, card ..). Needs the
 half-width font: build/twinkle_star_sprites_en.iso from build.py --marker or later. Shots: work/qa/viewtext/N/final.png."""
-import re
 import struct
 import subprocess
 import sys
@@ -13,20 +12,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
+import insert
 import marker_tour
-import markers
 
 
 def words(text):
-    """Hex words of a text; markers.encode() knows every code but the typewriter speeds (4023 + N)."""
-    out = []
-    for part in re.split(r"(\{speed\d+\})", text):
-        if part.startswith("{speed"):
-            out.append(0x4023 + int(part[6:-1]))
-        else:
-            raw = markers.encode(part)
-            out += struct.unpack(f"<{len(raw) // 2}H", raw)[:-1]  # without its end code
-    return ",".join(f"{w:04x}" for w in [*out, 0x4000])
+    """Hex words of a text."""
+    raw = insert.encode(text)
+    return ",".join(f"{w:04x}" for w in struct.unpack(f"<{len(raw) // 2}H", raw))
 
 
 def show(n, scene, text):

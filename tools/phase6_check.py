@@ -74,9 +74,10 @@ def sprites():
 
 
 def main():
-    parts = {f.__name__: f for f in (script, story, art, survey, sprites)}
+    parts = {f.__name__: f for f in (script, story, art, survey)}
     with ThreadPoolExecutor(len(parts)) as pool:
         results = dict(zip(parts, pool.map(lambda f: f(), parts.values())))
+    results["sprites"] = sprites()  # alone: beside art()'s six processes it ran out of memory
     results["reviews"] = reviews()  # reads the story manifest, so after story() has renewed it
     for name, (ok, out) in results.items():
         print(f"ok   {name}: {out.splitlines()[-1] if out else ''}" if ok else f"FAIL {name}\n{out[-1500:]}")

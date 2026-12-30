@@ -66,6 +66,10 @@ struct FileEntry {
 - **Audio table:** `SLPS_255.34` file `0x13ECF0..0x142310` (`vaddr 0x0023DCF0`), 866 entries (`LBA 1500002..1696694`, ending at `1696713`), `comp_param = 0`, `flags = 0`, `uncomp = disk_size`.
 - **Non-audio files:** 166 unique LBAs across `SLPS_255.34` + `ovl_0..4` covering `LBA 1696713..1795640` with only one 13-sector gap (`LBA 1747957..1747969`, an unreferenced compressed `type_26` pack).
 
+### English build (phase 7)
+
+`tools/insert.py` writes script and textures: a changed file stays at its LBA while it fits its sectors, else it moves to the zero tail and every copy of its descriptor follows (no file has needed to). `MESSAGE.INI` (LBA 118517, ISO9660) is rebuilt at its old size: the English payloads are shorter in total, so the file ends in blank lines. `tools/verify_build.py` reads the disc back and fails on a changed sector or byte outside the script slots, descriptors, engine patches and the redrawn or repacked files.
+
 ### Identity rebuild (phase 3)
 
 `tools/disc.py` lists the exact table offsets. `Disc(iso)` takes an open binary file, reads the ELF and five overlays, and checks that the indexed assets and orphan cover sectors 1,500,002 through 1,795,639 without overlaps or gaps. To read an asset by LBA, use `entry = disc.entries[lba]` followed by `entry.unpack(entry.read(iso))`. The 1,055 table records reference 1,032 unique LBAs. Rewrite every copy before recompressing the containing overlay.

@@ -33,7 +33,7 @@ b013-015	1731596_015	important	fixed	1796eae2ce	reworded as the finding asks
 b013-015	1731596_024	important	fixed	c8f1f9c2f8	lisp back, with the wording of the story pass
 b013-015	1731596_028	important	fixed	9bbf967b04	reworded as the finding asks
 b013-015	1732222_008	important	fixed	b327354b1f	reworded as the finding asks
-b013-015	1732222_032	important	fixed	5815ce8dac	reworded as the finding asks
+b013-015	1732222_032	important	fixed	f3c6d9baa2	phase 7: Pound Dog's self-rising flour set up with rising
 b013-015	1732222_033	important	fixed	c3d98cba4a	reworded as the finding asks
 b013-015	1733731_024	important	fixed	45f16425c8	reworded as the finding asks
 b013-015	1733731_028	important	fixed	02761af666	reworded as the finding asks
@@ -66,7 +66,8 @@ b020-021	1743242_008	important	fixed	225b4ca894	reworded as the finding asks
 b020-021	1743456_013	important	fixed	250609a5e9	yessiree is back
 b020-021	1743456_016	important	fixed	80f1982ecc	reworded as the finding asks
 b020-021	1743527_009	important	fixed	3db012d78a	reworded as the finding asks
-b020-021	1743677_013	important	fixed	9b31d81d58	reworded as the finding asks
+b020-021	1743677_013	important	fixed	b86da3f997	phase 7: callback to 1743677_009, still no romantic tone
+polish7	lobby_02ea38	important	fixed	6d943fe6f9	says sign-up, the thing to check
 r1	1739256_114	important	fixed	76336a3dfc	both slips, Schmidt-sama and the refusal in full, on the three rows the bubble holds; approved in r11 without a finding
 r1	browser_50f6	important	fixed	8414cd4fac	reworded as the finding asks
 r1	lobby_02f938	important	rejected	38beb840e5	same statement, in the wording the phase review asked for; the second of the three slots holds 23 letters, so the quoted file name can only stand first

@@ -4,7 +4,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root, in a POSIX shell)
 Commands marked (planned) name the file a later phase creates.
-- Build:    `python -X utf8 tools/build.py`        -> build/twinkle_star_sprites_en.iso (checks `rom.sha1` first). Add `--identity` for the zero-edit rebuild and byte comparison.
+- Build:    `python -X utf8 tools/build.py`        -> build/twinkle_star_sprites_en.iso (checks `rom.sha1` first; `tools/insert.py` writes script and textures). Add `--identity` for the zero-edit rebuild and byte comparison.
+- Phase 7:  `python -X utf8 tools/phase7_check.py` (phase 6 check, tests, `docs/polish.md`, build, `tools/verify_build.py` reads the disc back, smoke boot).
 - Markers:  `python -X utf8 tools/marker_check.py` (builds with `--marker`, cold boots and checks widths, `--refresh` retakes all shots). See `docs/re/markers.md` and `docs/boxes.tsv`.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds ISO rebuilds and emulator runs)
 - Script:   `python -X utf8 tools/batches.py lint` (all of script/*.json); review fixes go in with `batches.py fix FILE.tsv`. Reviews by codex: `python -X utf8 tools/review_run.py pairs|story|gfx FILES`.

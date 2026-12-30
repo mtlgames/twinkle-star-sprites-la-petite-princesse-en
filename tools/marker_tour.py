@@ -67,7 +67,7 @@ def digest(path):
 
 def evidence():
     files = [BUILD, *sorted((ROOT/"script").glob("*.json")),
-             *(ROOT/"tools"/p for p in ("markers.py", "font.py", "build.py", "marker_tour.py",
+             *(ROOT/"tools"/p for p in ("markers.py", "insert.py", "font.py", "build.py", "marker_tour.py",
                                         "debug/warp.lua", "debug/measure.lua", "routes/boot.txt")),
              ROOT/"fonts/IBMPlexMono-SemiBold.ttf"]
     for name in ["smoke", *CASES]:
