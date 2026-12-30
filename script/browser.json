@@ -138,10 +138,10 @@
   "encoding": "cp932",
   "jp": "ユーザー認証",
   "max": null,
-  "box": "choice",
+  "box": "browser",
   "status": "done",
   "notes": "NetFront message 500",
-  "en": "User Login"
+  "en": "User Authentication"
  },
  {
   "id": "browser_017a",
@@ -234,10 +234,10 @@
   "encoding": "cp932",
   "jp": "ユーザー認証",
   "max": null,
-  "box": "choice",
+  "box": "browser",
   "status": "done",
   "notes": "NetFront message 508",
-  "en": "User Login"
+  "en": "User Authentication"
  },
  {
   "id": "browser_0206",
@@ -546,10 +546,10 @@
   "encoding": "cp932",
   "jp": "ＳＳＬ証明書",
   "max": null,
-  "box": "choice",
+  "box": "browser",
   "status": "done",
   "notes": "NetFront message 542",
-  "en": "Certificate"
+  "en": "SSL Certificate"
  },
  {
   "id": "browser_0594",
@@ -1770,10 +1770,10 @@
   "encoding": "cp932",
   "jp": "接続失敗",
   "max": null,
-  "box": "choice",
+  "box": "browser",
   "status": "done",
   "notes": "NetFront message 728",
-  "en": "Failed"
+  "en": "Connection failed"
  },
  {
   "id": "browser_106e",
@@ -2382,10 +2382,10 @@
   "encoding": "cp932",
   "jp": "接続エラー",
   "max": null,
-  "box": "choice",
+  "box": "browser",
   "status": "done",
   "notes": "NetFront message 792",
-  "en": "Link Error"
+  "en": "Connection Error"
  },
  {
   "id": "browser_1924",
@@ -2466,10 +2466,10 @@
   "encoding": "cp932",
   "jp": "内部エラー",
   "max": null,
-  "box": "choice",
+  "box": "browser",
   "status": "done",
   "notes": "NetFront message 800",
-  "en": "System Error"
+  "en": "Internal Error"
  },
  {
   "id": "browser_1ac6",
@@ -4374,10 +4374,10 @@
   "encoding": "cp932",
   "jp": "外線発信番号",
   "max": null,
-  "box": "choice",
+  "box": "browser",
   "status": "done",
   "notes": "NetFront message 5030",
-  "en": "Outside line"
+  "en": "Outside line access number"
  },
  {
   "id": "browser_3e57",
@@ -5049,7 +5049,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5146",
-  "en": "Invalid character.<BR>Enter a correct number."
+  "en": "Invalid character.<BR>Enter a valid number."
  },
  {
   "id": "browser_4dcf",
@@ -5193,7 +5193,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5158",
-  "en": "The selected provider and hardware<BR>cannot be used together.<BR>Select a compatible combination."
+  "en": "The selected provider and network<BR>hardware cannot be used together.<BR>Select a compatible combination."
  },
  {
   "id": "browser_5169",
@@ -6738,10 +6738,10 @@
   "encoding": "cp932",
   "jp": "外線発信番号",
   "max": null,
-  "box": "choice",
+  "box": "browser",
   "status": "done",
   "notes": "NetFront message 6021",
-  "en": "Outside line"
+  "en": "Outside line access number"
  },
  {
   "id": "browser_7a2d",

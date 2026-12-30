@@ -2,6 +2,7 @@
 
     python -X utf8 tools/gfx.py draw [GROUP ..] [--out work/gfx/out]   patch the containers and draw before/after sheets
     python -X utf8 tools/gfx.py check                                  every row draws, fits and changes only its sprite
+    python -X utf8 tools/gfx.py coverage                               every sprite is drawn by a row or in gfx/kept.tsv
 
 Columns of gfx/text.tsv: group, where, style, text, jp.
 where   LBA:SLOT[,SLOT|SLOT-SLOT]:SPRITE[@x,y,w,h]   a record of the container's sprite table, with the slots that hold
@@ -24,7 +25,10 @@ import gstex
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT / "gfx/text.tsv"
+KEPT = ROOT / "gfx/kept.tsv"  # lba, slots, sprites that no row draws, and what they show: each seen by eye
+WHOLE = {1750563}  # kept as a whole by a ruling (the gallery's sketches, D11)
 ZOOM = 4
+HARD = 11  # letters up to this size (px) that have no outline are drawn without soft edges
 TITAN, ROUND, THIN = "TitanOne-Regular.ttf", "MPLUSRounded1c-ExtraBold.ttf", "MPLUSRounded1c-Medium.ttf"
 WHITE = (255, 255, 255)
 MARKS = {"b": (160, 160, 255), "r": (255, 112, 112)}
@@ -46,9 +50,9 @@ STYLES = {
     "yesno": dict(font=TITAN, size=16, rings=(2.4,), wide=1.2),
     "slot": dict(font=TITAN, size=16, rings=(2.4,), wide=1.15),
     "join": dict(size=15, rings=(2,), pitch=1.15),
-    "tiny": dict(size=10, pitch=0.98, squeeze=0.6),
-    "ranktag": dict(size=10, pitch=0.98, squeeze=0.6, paper="blue"),
-    "tinypaper": dict(size=11, pitch=0.98, paper="rows"),
+    "tiny": dict(font=THIN, size=11, pitch=0.98, squeeze=0.6),
+    "ranktag": dict(font=THIN, size=11, pitch=0.98, squeeze=0.6, paper="blue"),
+    "tinypaper": dict(font=THIN, size=11, pitch=0.98, paper="rows"),
     "type": dict(size=12, paper="rows", align="l", squeeze=0.6),
     "epithet": dict(size=13, rings=(1.4, 1), squeeze=0.6),
     "plate": dict(font=TITAN, size=17, rings=(1.6, 1), squeeze=0.6, pitch=0.95, head=("epithet", 16),
@@ -73,6 +77,11 @@ STYLES = {
     "rank": dict(size=19, rings=(2.2,), squeeze=0.78),
     "verdict": dict(size=27, rings=(2.6,), squeeze=0.7),
     "verdictline": dict(size=17, rings=(2.2,), squeeze=0.62),
+    "shock": dict(font=TITAN, size=30, rings=(4,), wide=1.25, colours=("#ffff00", "#4bbeff")),
+    "oracle": dict(size=20, font=THIN, align="l", squeeze=0.7, colours=("#ffffff",)),
+    "theend": dict(size=36, colours=("#ffffff",)),
+    "modetext": dict(size=17, font=THIN, align="l", pitch=1.1, colours=("#2a2c2d",)),
+    "modenote": dict(size=15, font=THIN, align="l", pitch=1.2, squeeze=0.66, colours=("#2a2c2d",)),
     "netfile": dict(size=17, rings=(2,), paper="near", align="l", colours=("#ffffff", "#9b1f24")),
     "legal": dict(font=THIN, size=16, colours=("#000000",), paper="rows", align="l", pitch=1.15, squeeze=0.8),
 }
@@ -138,6 +147,8 @@ def ink(pixels, paper, colours, framed=False):
         return pixels[..., 3] > 100, np.zeros_like(pixels)
     if paper == "blue":
         mask = (pixels[..., 3] > 0) & (pixels[..., 2] > pixels[..., 0].astype(int) + 5)
+        icon = (pixels[..., 3] > 0) & (pixels[..., 0] > pixels[..., 2].astype(int) + 30)
+        mask |= (pixels[..., 3] > 0) & (pixels[..., 3] < 100) & grow(mask, 1.5) & ~grow(icon, 1.5)  # faint grey edges
         return mask, np.where(mask[..., None], 0, pixels).astype(np.uint8)
     if paper == "flat" or paper.startswith("#"):
         back = (*bytes.fromhex(paper[1:]), 255) if paper != "flat" else Counter(
@@ -281,6 +292,8 @@ def draw(text, style, area, box, colours):
     out = np.zeros((h, w, 4))
     for mask, colour in [*zip(layers[::-1], colours[::-1]), *((marks[m], c) for m, c in MARKS.items())]:
         a = mask.reshape(h, ZOOM, w, ZOOM).mean((1, 3))[..., None]
+        if size <= HARD and not style["rings"]:  # soft edges would leave no solid pixel in strokes this thin
+            a = (a >= 0.4).astype(float)
         out[..., :3] = np.array(colour or (0, 0, 0)) * a + out[..., :3] * (1 - a)
         out[..., 3:] = (255 * a if colour else 0) + out[..., 3:] * (1 - a)
     return out  # colour premultiplied by alpha
@@ -439,8 +452,79 @@ def lbas():
     return sorted({r["lba"] for r in rows()} | set(ART))
 
 
-def work(lba, groups=()):
-    """(patched bytes, [(row, shots)], errors) of one container."""
+def left(lba):
+    """What no row draws: {slot: sprites} with their pictures in that slot, and {None: sprites} that no slot fits."""
+    sheet = edited(lba)[0] if lba in lbas() else Sheet(lba)
+    index = {}
+    for k, s in enumerate(sheet.table):
+        index.setdefault((s.key, s.x, s.y, s.w, s.h), []).append(k)
+    out, seen = {}, set()
+    for i in sheet.box.spans:
+        if sheet.box.layout(i) or not sheet.box.slot(i):
+            continue
+        for key, sprites in sheet.box.fitting(i).items():
+            for s in sprites:
+                same = index.get((key, s.x, s.y, s.w, s.h), [])
+                seen.update(same)
+                drawn = any(k == key[:3] and x < s.x + s.w and s.x < x + w and y < s.y + s.h and s.y < y + h
+                            for k, x, y, w, h in sheet.edits.get(i, ()))
+                if not drawn:
+                    out.setdefault(i, set()).update(same)
+    out[None] = set(range(len(sheet.table))) - seen
+    return {i: v for i, v in out.items() if v}
+
+
+def spans(numbers):
+    """1,2,3,7 -> "1-3,7"."""
+    out = []
+    for n in sorted(numbers):
+        if out and out[-1][1] == n - 1:
+            out[-1][1] = n
+        else:
+            out.append([n, n])
+    return ",".join(str(a) if a == b else f"{a}-{b}" for a, b in out)
+
+
+def ledger(lba):
+    """The lines of gfx/kept.tsv for a container: slots that leave the same sprites undrawn share one."""
+    if lba in WHOLE:
+        return [f"{lba}\tall\tall"]
+    same = {}
+    for i, sprites in left(lba).items():
+        same.setdefault(spans(sprites), []).append(i)
+    return [f"{lba}\t{'-' if slots == [None] else spans(slots)}\t{sprites}"
+            for sprites, slots in sorted(same.items(), key=lambda kv: (kv[1][0] is None, kv[1][0] or 0))]
+
+
+def containers():
+    """LBAs of every extracted file that is a 2D container with a sprite table."""
+    out = []
+    for path in sorted(gstex.FILES.glob("lba_*.bin")):
+        with path.open("rb") as f:
+            head = f.read(4096)
+        first = int.from_bytes(head[:4], "little")
+        if first % 4 or not 4 <= first <= 1024 or first > len(head):
+            continue
+        offsets = [int.from_bytes(head[k:k + 4], "little") for k in range(0, first, 4)]
+        if max(offsets) < path.stat().st_size:
+            box = gstex.Container(int(path.stem[4:]))
+            if any(box.layout(i) for i in box.spans):
+                out.append(box.lba)
+    return out
+
+
+def coverage():
+    """Differences between gfx/kept.tsv and the sprites no row draws: each must be drawn or have been looked at."""
+    lines = KEPT.read_text(encoding="utf-8").splitlines()[1:]
+    kept = {line.rsplit("\t", 1)[0] for line in lines}
+    with ProcessPoolExecutor(6) as pool:
+        now = {line for lines in pool.map(ledger, containers()) for line in lines}
+    return [f"not drawn and not in gfx/kept.tsv: {line}" for line in sorted(now - kept)] + \
+           [f"in gfx/kept.tsv, but drawn or gone: {line}" for line in sorted(kept - now)]
+
+
+def edited(lba, groups=()):
+    """(the Sheet with its rows drawn, [(row, shots)], errors) of one container."""
     sheet, shots, errors = Sheet(lba), [], []
     for row in rows(groups):
         if row["lba"] != lba:
@@ -451,8 +535,13 @@ def work(lba, groups=()):
             errors.append(f"text.tsv:{row['line']}: {row['text']!r}: {e}")
     if lba in ART and (not groups or "logo" in groups):
         shots.append((dict(group="logo", line=0, text="logo"), ART[lba](sheet)))
-    errors += [f"{lba} {s}" for s in sheet.strays()]
-    return sheet.data(), shots, errors
+    return sheet, shots, errors
+
+
+def work(lba, groups=()):
+    """(patched bytes, [(row, shots)], errors) of one container."""
+    sheet, shots, errors = edited(lba, groups)
+    return sheet.data(), shots, errors + [f"{lba} {s}" for s in sheet.strays()]
 
 
 def title_logo(sheet):
@@ -586,10 +675,14 @@ def sheets(lba, groups, out):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=("draw", "check"))
+    ap.add_argument("what", choices=("draw", "check", "coverage"))
     ap.add_argument("groups", nargs="*")
     ap.add_argument("--out", type=Path, default=ROOT / "work/gfx/out")
     args = ap.parse_args()
+    if args.what == "coverage":
+        bad = coverage()
+        print("\n".join([*bad, f"{len(bad)} sets of sprites to look at"]))
+        return 1 if bad else 0
     todo = {(r["lba"], r["group"]) for r in rows(args.groups)}
     if not args.groups or "logo" in args.groups:
         todo |= {(lba, "logo") for lba in ART}

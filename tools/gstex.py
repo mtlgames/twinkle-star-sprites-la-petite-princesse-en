@@ -18,9 +18,12 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 FILES = ROOT / "work/extract/files"
 T8, T4 = 0x13, 0x14
-# Sprites first..last use slots, where the sizes alone don't tell (the tutorial's slots 1-6).
-RUNS = {1730641: [(0, 13, (5,)), (14, 28, (2, 3)), (29, 46, (1,)), (47, 48, (2, 3)), (49, 67, (4,)), (68, 76, (6,))]}
-BLOCK32 =np.array([[0, 1, 4, 5, 16, 17, 20, 21], [2, 3, 6, 7, 18, 19, 22, 23],
+# Sprites first..last use slots, where Slot.is_palette alone doesn't tell: the tutorial's slots 1-6 (all 77 sprites seen
+# one by one) and the battle sheet's line-error window (its slots share one palette area).
+RUNS = {1729679: [(204, 206, (19,))],
+        1730641: [(0, 13, (5,)), (14, 20, (3,)), (21, 27, (2,)), (28, 28, (3,)), (29, 46, (1,)), (47, 47, (2,)),
+                  (48, 48, (3,)), (49, 66, (4,)), (67, 67, (1,)), (68, 76, (6,))]}
+BLOCK32 = np.array([[0, 1, 4, 5, 16, 17, 20, 21], [2, 3, 6, 7, 18, 19, 22, 23],
                     [8, 9, 12, 13, 24, 25, 28, 29], [10, 11, 14, 15, 26, 27, 30, 31]])
 BLOCK4 = np.array([[0, 2, 8, 10], [1, 3, 9, 11], [4, 6, 12, 14], [5, 7, 13, 15],
                    [16, 18, 24, 26], [17, 19, 25, 27], [20, 22, 28, 30], [21, 23, 29, 31]])
@@ -136,6 +139,13 @@ class Slot:
         colours[:, 3] = np.minimum(colours[:, 3] * 255 // 128, 255)
         return colours.astype(np.uint8)
 
+    def is_palette(self, cbp, psm):
+        """Slots of several sizes load to one address, and a sprite record doesn't name its slot: in a wrong slot the
+        palette's block holds texels. The GS's alpha ends at 128 and every palette has opaque colours, so the highest
+        alpha of a real one is 128. (Exception: 4 dot patterns in 1744029 and 1793442, translucent throughout.)"""
+        colours = self.mem[cbp * 256:cbp * 256 + (1024 if psm == T8 else 64)].reshape(-1, 4)
+        return colours[:, 3].max() == 128 and (colours != colours[0]).any()
+
     def patch(self, data):
         """Write this memory back into the container's bytes."""
         for at, size, bp, bw, w, h in self.ups:
@@ -184,11 +194,11 @@ class Container:
     def fitting(self, i, slot=None):
         """Texture settings of the container's sprites whose texels and palette lie in slot i: {key: [sprites]}."""
         slot = slot or self.slot(i)
-        sizes = self.sizes()
         keys = {}
-        if self.lba in RUNS:
+        runs = RUNS.get(self.lba, ())
+        if any(i in slots for _, _, slots in runs):
             table = next(self.sprites(k) for k in self.spans if self.layout(k))
-            for first, last, slots in RUNS[self.lba]:
+            for first, last, slots in runs:
                 for s in table[first:last + 1] if i in slots else ():
                     keys.setdefault(s.key, []).append(s)
             return keys
@@ -198,25 +208,13 @@ class Container:
                     keys.setdefault(s.key, []).append(s)
         out = {}
         for (tbp, tbw, psm, cbp), sprites in keys.items():
-            if not (slot.covers(tbp) and slot.covers(cbp)):
+            if not (slot.covers(tbp) and slot.covers(cbp) and slot.is_palette(cbp, psm)):
                 continue
-            # Slots of several sizes load to one address: a sprite belongs to the smallest that holds it. The last row
-            # of pages may be cut short, so only the palette and the start of that row must be inside.
+            # The last row of pages may be cut short, so only its start must be inside the slot.
             rows = -(-max(s.y + s.h for s in sprites) // (64 if psm == T8 else 128))
-            need = max((cbp - tbp) // 32 + 1, (rows - 1) * max(tbw // 2, 1) + 1)
-            if min((n for n in sizes if n >= need), default=0) == sizes_of(slot):
+            if slot.covers(tbp + (rows - 1) * max(tbw // 2, 1) * 32):
                 out[tbp, tbw, psm, cbp] = sprites
         return out
-
-    def sizes(self):
-        if not hasattr(self, "_sizes"):
-            self._sizes = {sizes_of(s) for s in map(self.slot, self.spans) if s}
-        return self._sizes
-
-
-def sizes_of(slot):
-    """Pages a slot uploads."""
-    return sum(u[1] for u in slot.ups) // 8192
 
 
 def picture(slot, key, sprites=None):

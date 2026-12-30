@@ -20,3 +20,17 @@ Run `python -X utf8 tools/marker_check.py` from the root. This builds with `tool
 The measured rows are conservative working limits for each layout, not byte capacities for the translations. The gate checks the fixed English test patterns including the separate DNAS number, setup heading and choices. For rows marked px, the project checks the test alphabet's length against the measured sample because the Japanese source has different metrics or different storage (including scrolling fields). For the system font, the sample is a stress probe, not a general proportional font engine. Check rendered ink for actual translations. Formatter samples use 16 letters for %s, 11 characters for a signed integer and 24 letters for padded NetFront substitutions. Actual service-supplied values are unknown. The original end-of-line padding in some character endings is invisible and excluded from the drawn export.
 
 The scenes prove layouts, not every branch of every message. The offline status viewer loads the network pack and calls the game's draw routines with a sample error number without connecting to a server. Setup and the browser are reached from the Network menu. The firmware viewer substitutes the system browser for the external setup launch in emulator RAM only. No viewer or warp goes on disc. Long test lines reveal immediately for selected shots. The epilogue route advances the typewriter counter to reach the final text cards. The tests do not cover a working MMBB service, real hardware, graphics redraws, translation quality or final English line wrapping.
+
+## Save title in the BIOS browser
+
+The title of the save (`icon.sys`, 68 bytes, line break offset at +6) was tried on edited cards in the Japanese BIOS, shots in `work/qa/icon_title/`. The browser draws two lines and at most 16 characters on each, wherever the break offset points: offset 24 gives "Twinkle Star" and "Sprites Game Dat", offset 40 "Twinkle Star Spr" and "ites Game Data". Half-width spaces count the same. Split between words, "Twinkle Star Sprites Game Data" needs 12+17 or 20+9 characters, so it can't be shown whole. The title stays "Twinkle Star Sprites Data" (12+12; D14).
+
+## NetFront dialogs and labels
+
+`tools/debug/nfdialog.lua` puts any title and text into the browser utility's own dialog (001374B0: title, text, buttons), offline and in emulator memory only. The window takes the width of its widest line and centres the title above the text, in red. "SSL Certificate", "Connection Error", "Internal Error" and "Outside line access number" all show whole, shots in `work/qa/nf_labels/`.
+
+- Titles go to this function (792 and 800 error windows, 508) or to its sibling 001390F8 (542 certificate, 500 login), which is given a width of 494 or 560 px. They are browser_1913, 1ab5, 0581, 0167 and 01f3.
+- The names in the settings lists (browser_3e43, browser_7a19) are cells of an HTML table that 0012E820 writes as `<tr><td>name</td><td>value</td></tr>`, and the neighbours in the same lists are as long ("Access phone number 1", "Server IP address").
+- Buttons are different: two of 120 px side by side, so 12 letters stays the limit for the other rows of 12 bytes and less. `NETFRONT_LABELS` in `tools/textfit.py` names the rows that are no buttons.
+
+The settings lists and the certificate window need a server or a logged-in account and were not seen on screen.

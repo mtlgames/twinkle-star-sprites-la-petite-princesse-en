@@ -10,15 +10,16 @@ Minor findings of the reviews. Phase 7 applies or rejects each one and ticks it.
 - [ ] 1736602_012 - Liz catches herself using a rough term for her sister and switches to a respectful one - The English finishes "bag" and runs straight into "dear big sister," making the self-correction less clear than the preceding "brat" gag - Suggested EN: `{color2}And that selfish old ba{scale13}... er...{scale0}{br}my dear big sister! Forget them!`
 - [ ] 1737936_022 - Viel dismisses the question as a waste of time - The formal, complete sentences sound slightly too stately for Viel, particularly before Ciel calls him a man of few words. - `{color7}Long story...{br}No time to waste telling it!`
 - [ ] 1740726_026 - Memory gently corrects Time about Sprites - The opening of Memory's long explanation loses a little of her motherly warmth. - `{color2}No, dear...{br}That was not "Sprites"...`
-- [ ] 1740726_043 - The star does not create people's desires - "Giving birth to people's desires" sounds overly literal at a pivotal moment of realization. - `{color2}The Twinkle Star was never{br}"giving rise to people's desires"...`
-- [ ] 1743174_016 - Yan commands her evolved pig to fly - Splitting the command into two exclamations weakens the flying/groundhog punchline and departs from the glossary's established wording - `{color1}I'm hopping right on, I am!{br}Fly, groundhog!`
+- [x] (reworded in the phase 6 re-review: "was not stirring up people's desires") 1740726_043 - The star does not create people's desires - "Giving birth to people's desires" sounds overly literal at a pivotal moment of realization. - `{color2}The Twinkle Star was never{br}"giving rise to people's desires"...`
+- [x] (applied) 1743174_016 - Yan commands her evolved pig to fly - Splitting the command into two exclamations weakens the flying/groundhog punchline and departs from the glossary's established wording - `{color1}I'm hopping right on, I am!{br}Fly, groundhog!`
 - [ ] 1743749_017 - Memory affectionately resigns herself to chasing Ran again - "Simply hopeless" sounds slightly sharper than her fond, amused exasperation warrants, especially after their reconciliation - `{color1}Oh, what am I to do with that girl...{br}Off after her again... Heehee.`
 - [ ] 1743961_016 - Macky explains that wild men are likely to spend freely and treat her - "Guys like that'll treat ya" is awkward to parse just as the money joke lands. Keep the excellent "wild" callback - `{color1}Read it in a magazine! A guy like{br}that would pick up the tab, right?{br}Bet he's wild with his cash!`
 
 Labels held short by their box in phase 6, and lines the translators were unsure of. Look at each on screen:
 
-- [ ] Save title "Game Data" (BIOS browser, 13+13 letters), was a longer title in the review
-- [ ] NetFront labels held to 12 letters: browser_0581, 1913, 1ab5, 105f, 3e43, 7a19, 0167, 01f3
+- [x] Save title "Twinkle Star Sprites Data": tested in the BIOS browser, 16 letters a line at most (D14)
+- [x] NetFront labels held to 12 letters: browser_0581, 1913, 1ab5, 105f, 3e43, 7a19, 0167, 01f3 (full wording back, the windows widen: docs/re/markers.md)
+- [ ] The five long NetFront titles, once in the built disc: tools/debug/nfdialog.lua shows them from the original's memory only
 - [ ] Setup captions held by width: "Format", "Line error (", "Authenticating "DNAS"..."
 - [ ] setup_180df8: the shared ending "here." reads right after every line that uses it
 - [ ] setup_19d0e0, setup_19d0e8: "Cross" and "Circle" beside the button pictures
@@ -35,3 +36,22 @@ Labels held short by their box in phase 6, and lines the translators were unsure
 - [ ] line 51 (plate) - "Demon World Detective" has very tight word spacing - widen the gaps slightly for readability.
 - [ ] line 53 (plate) - "Black Hermit Cat Trainee" is noticeably condensed - increase word spacing slightly so the four words remain distinct.
 - [ ] line 210 (lesson) - "Lesson CHU!" loses the Japanese pun on 中 (in progress) and may confuse English players - consider "-Lesson Time!-" for lines 210-214.
+
+From the phase 6 re-review:
+
+- [ ] 1742949_008 - Ran recalls how her mother scolds her in earnest - "When I'm bad, she gets truly mad" has a nursery-rhyme cadence; a line holds 36 letters - "When I do something wrong,{br}she really tells me off..." needs a fifth line, so find a shorter one.
+- [ ] 1743603_017 - Dark Ran asks to be called by name alone - "without the Dark" preempts Mevious working it out in 1743603_018 - "Could you call me by my name...{br}just my name?"
+- [ ] 1742949_013 - Memory's apology is slightly stiff - "It's all right, dear...{br}I'm sorry I couldn't tell you{br}the truth, too..."
+- [ ] 1743174_016 - Yan's drawn-out ending - "I'm hopping right on, I aaam!"
+- [ ] lobby_02ea38 - "Check sign-up status in MMBB browser" has no articles; 36 letters at most - "Check status in the MMBB browser."
+- [ ] setup_181678 "Outside Line Number" (23 bytes) beside browser_3e43 and browser_7a19 "Outside line access number"
+- [ ] line 205 (lesson) - "Break the bubble" beside "the bubble pops" on line 200 - "Pop the bubble first, and all will be perfect!"
+- [ ] 1740726_026 - Memory corrects Time - `{color2}No, dear...{br}That was not "Sprites"...` (also in the list above)
+- [ ] 1740726_027 - Memory's storytelling voice - `{color2}We fairies are all descended from her...{br}Altea-sama.`
+- [ ] 1740726_045 - Mikoto's archaic diction fades - `{color6}...If that is so,{br}what have I done to you all{br}in my folly...`
+- [ ] 1740726_064 - Time's promise in the sales patter - `{scale3}Darkness, destruction, disorder...{br}I'll fix it all, free of charge!!`
+- [ ] 1740726_080 - "Honestly" is Till's word, not Pound Dog's - `{color3}Aw, geez, Time, you're hopeless!{br}You went and used up all your magic...`
+- [ ] 1740726_086 - the closing narration repeats the star's sparkle - "The glimmer of the Twinkle Star..."
+- [ ] 1743313_012 - Viel's outburst - "I used to be human, woof!"
+- [ ] 1743456_011 - Merry's tic is missing - `Y-Yessiree? What is it, Ritam?`
+- [ ] 1743677_013 - callback to 1743677_009 - `KABOOOM!{br}So you became a "fine grown-up{br}demon" after all... So cool...`

@@ -273,3 +273,24 @@ network	1793442:3:135@78,110,222,22	netfile	Hardware setting	接続機器設定
 legal	1715540:1:0@40,303,570,54	legal	The network features of this product use NetFront® by ACCESS CO., LTD.|NetFront® is a registered trademark of ACCESS CO., LTD. in Japan.	本製品のネットワーク機能は株式会社ACCESSの|NetFront®を搭載しています。|NetFront®は、株式会社ACCESSの日本国における登録商標です。
 plate	1749852:2:7	plate	Flower Princess|Freesia|Rosemary	花のプリンセス|フリーシア・ローズマリー
 plate	1749852:3:8	plate	Flower Princess|Freesia|Rosemary	花のプリンセス|フリーシア・ローズマリー
+lesson	1730641:1:67	lesson	Do not worry.|If you have [r]lives[/] left,|you can [b]try again[/].	大丈夫ですわ|残機がある時は|再チャレンジできる|のです
+lesson	1730641:3:14	lesson	That concludes|today's lesson.	それでは|今回の講座を|終わるのです
+lesson	1730641:3:28	lesson	Now then, let us|begin our lesson|on the [r]rules[/].	それでは|ルール講座を|はじめるのです
+scene	1730928:11:33	shock	SHOCK!	ガーン！
+scene	1731596:13:28	shock	SHOCK!	ガーン！
+scene	1733731:6:37	shock	SHOCK!	ガーン！
+scene	1738640:7:32	shock	SHOCK!	ガーン！
+scene	1733731:32:41	oracle	Beyond here lies the holy land of "Plumage"...	この先は、聖なる地「プルマージュ」・・
+scene	1733731:32:44	oracle	Without reverent hearts...	仰向く心無くば・・
+scene	1733731:32:45	oracle	you shall be purified in an instant...	たちどころに浄化されよう・・
+scene	1733731:32:46	oracle	Begone at once.	即座に失せるがいい
+scene	1733731:32:47	oracle	You dullards... You fools...!	虚け者・・愚か者共よ・・！
+scene	1740726:32:12	theend	The End	おしまい
+modetext	1747970:2:4	modetext	Battle the computer as the story unfolds!|Try to reach the ending!	ストーリーにそってコンピュータと対戦！|エンディングを目指そう！
+modetext	1747970:2:8	modetext	Battle the computer as all kinds of characters!|Try to reach the Twinkle Star!	いろんなキャラクターでコンピュータと対戦！|ティンクルスターを目指そう！
+modetext	1747970:2:10@0,0,520,38	modetext	Battle as all kinds of characters! Fun for 2 players!	いろんなキャラクターで対戦！２人で楽しもう！
+modetext	1747970:2:10@0,38,520,42	modenote	This mode requires two analog controllers (DUALSHOCK 2),|one in controller port 1 and one in controller port 2.	このモードは、アナログコントローラ（DUALSHOCK 2）が|コントローラ端子１・端子２の両方に差されている必要があります。
+scene	1733731:20:33@0,0,640,31	oracle	Beyond here lies the holy land of "Plumage"...	この先は、聖なる地「プルマージュ」・・
+scene	1733731:20:33@0,31,640,31	oracle	Without reverent hearts...	仰向く心無くば・・
+scene	1733731:20:33@0,62,640,31	oracle	Begone at once. You dullards... You fools...!	即座に失せるがいい　虚け者・・愚か者共よ・・！
+scene	1733731:20:24@0,0,672,31	oracle	you shall be purified in an instant...	たちどころに浄化されよう・・

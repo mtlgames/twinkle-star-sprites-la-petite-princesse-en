@@ -19,6 +19,10 @@ PIXELS = {"speech": (490, 3), "epilogue": (460, 6), "ending": (360, 4), "win": (
           "offline": (400, 2), "number": (120, 1), "dnas": (540, 2)}
 CHARS = {"lobby": (36, 1), "help": (44, 3), "setup": (32, 1), "menu": (27, 1), "button": (7, 1), "ticker": (400, 1),
          "prompt": (32, 6), "browser": (38, 9), "choice": (12, 1), "icon": (13, 2)}
+# Short NetFront rows that are no button: titles of windows (0167, 01f3, 0581, 1913, 1ab5), a status line (105f) and
+# names in the settings table (3e43, 7a19). They share the window measured for "browser", which widens with its text
+# (docs/re/markers.md); 12 letters is the room of two buttons side by side.
+NETFRONT_LABELS = {f"browser_{k}" for k in ("0167", "01f3", "0581", "1913", "1ab5", "105f", "3e43", "7a19")}
 BREAK = re.compile(r"\{br\}|<BR>|\n")
 KEY = re.compile(r"<[A-Z_]+ +>")
 CODE = re.compile(r"\{([a-z]+)(\d*)\}")
@@ -28,6 +32,8 @@ def box_of(name, i, row):
     box = groups(name, i, row)
     if box == "card" and len(BREAK.split(row["jp"].rstrip("{br}"))) > 6:
         return "tall"
+    if row["id"] in NETFRONT_LABELS:
+        return "browser"
     if box == "setup":
         if "\n" in row["jp"]:
             return "prompt"

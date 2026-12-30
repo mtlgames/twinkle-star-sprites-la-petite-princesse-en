@@ -74,6 +74,10 @@ CAST = {
     "story_ch12": {None: "Time", "color3": "Pound Dog", "color2": "Flying pigs", "color8": "Yan Yanyan"},
     "true_ending": {None: "Time", "color3": "Pound Dog", "color6": "Mikoto", "color1": "Narrator"},
 }
+# Whose ending each file is: one chapter holds all of them, and each starts over with the same sales patter.
+ROUTES = {f"ending_{n:02d}": who for n, who in enumerate(
+    ("Load Ran", "Really Till", "Time (speaks to the player)", "Yan Yanyan", "Gaogao", "Viel", "Do Edge",
+     "Ritam and Merry", "Mikoto", "Dark Ran", "Sowan and Maru", "Queen Memory", "Freesia", "Really Liz", "Ciel"), 1)}
 STORY = ("prologue", "story_", "true_ending", "ending_", "credits")  # script files read in the story pass
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
@@ -531,10 +535,12 @@ def story_read():
     return read
 
 
-def unseen(out):
-    """Ids of the translated entries whose English of today no other pairs file in work/review/ and no current story
-    chapter has shown, one per different text."""
-    seen = {tuple(r[:2]) for f in (ROOT / "work/review").glob("*.txt.hashes") if f.name != f"{out.name}.hashes" for r in read_tsv(f)}
+def unseen():
+    """Ids of the translated entries whose English of today no reviewed pairs file in work/review/ and no current story
+    chapter has shown, one per different text. A pairs file counts once its report is in (tools/reviews.py)."""
+    import reviews
+    seen = {tuple(r[:2]) for f in (ROOT / "work/review").glob("*.txt.hashes") if reviews.is_reviewed(f.with_suffix(""))
+            for r in read_tsv(f)}
     story_ = story_read()
     done = {k: (e["jp"], e["en"]) for k, e in index().items() if e.get("jp") and e.get("en")}
     read = {line for k, line in done.items() if (k, digest(line[1])) in seen or (k, flat(line[1])) in story_}
@@ -584,11 +590,14 @@ def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
     placed, written = set(), set()
+    first = {entry_key(es[0]): ROUTES[path.stem] for path, _, es in docs() if path.stem in ROUTES}
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
+        heads = [f"== Ending of {first[entry_key(e)]} ==\n" if entry_key(e) in first else "" for e in entries if e.get("jp")]
+        text = "".join(head + row for head, row in zip(heads, rows))
+        path.write_text(text + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
     # menus, setup and browser messages have no story order: per-batch review covers those
@@ -670,7 +679,7 @@ def main(argv):
         if not out or not args:
             sys.exit(__doc__)
         if args == ["--rest"]:
-            return pairs([], ROOT / out, lang2, unseen(ROOT / out))
+            return pairs([], ROOT / out, lang2, unseen())
         return pairs(args, ROOT / out, lang2)
     if cmd == "fix":  # a reviewer's corrections across batches: merge takes only whole batches
         dry, since = "--dry" in args, opt(args, "--since")

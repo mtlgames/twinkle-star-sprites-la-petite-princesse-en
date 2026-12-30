@@ -1,0 +1,87 @@
+report	id	severity	ruling	hash	note
+b001	setup_1810d8	important	fixed	6d2b1ad0b9	reworded as the finding asks
+b001	setup_1810f0	important	fixed	badc7a2875	reworded as the finding asks
+b001	setup_181108	important	fixed	d692beee96	reworded as the finding asks
+b001	setup_181120	important	fixed	23622f873b	says up to 3 access phone numbers
+b001	setup_181158	important	fixed	4469943473	says up to 3 access phone numbers
+b001	setup_1811a0	important	fixed	93fd712fab	reworded as the finding asks
+b002-004	setup_182888	important	fixed	30d271329f	reworded as the finding asks
+b002-004	setup_182988	important	fixed	db2623182c	reworded as the finding asks
+b002-004	setup_1833f0	important	fixed	ccb591ee7a	reworded as the finding asks
+b005-008	lobby_02f538	important	fixed	99a80c0013	no trailing "that is valid"; the slot holds 15 letters
+b005-008	lobby_02f548	important	fixed	975b45b691	one sentence with lobby_02f578 and lobby_02f538
+b005-008	lobby_02f578	important	fixed	15af19e382	full name MEMORY CARD slot 1; the last of the three slots holds 15 letters, so the sentence is split otherwise
+b005-008	lobby_02f5a8	important	fixed	38beb840e5	reworded as the finding asks
+b005-008	lobby_02f5d0	important	fixed	47e169e390	reworded as the finding asks
+b005-008	lobby_02f5e8	important	fixed	975b45b691	reworded as the finding asks
+b005-008	lobby_02f938	important	fixed	38beb840e5	reworded as the finding asks
+b005-008	lobby_02f960	important	fixed	47e169e390	reworded as the finding asks
+b005-008	lobby_02f978	important	fixed	975b45b691	reworded as the finding asks
+b005-008	save_title_149c60	important	exception	10a346ea75	D14: the BIOS browser draws two lines of 16 letters, so "Game" has no room without cutting a word
+b009-010	browser_0581	important	fixed	e195c53109	reworded as the finding asks
+b009-010	browser_1913	important	fixed	aca851b5d6	reworded as the finding asks
+b009-010	browser_1ab5	important	fixed	23575f35a5	reworded as the finding asks
+b011-012	browser_3e43	important	fixed	037b1aa5e7	reworded as the finding asks
+b011-012	browser_452b	important	fixed	58a76f0221	reworded as the finding asks
+b011-012	browser_460f	important	fixed	8e0d6f6a7d	reworded as the finding asks
+b011-012	browser_46e7	important	fixed	4a91736f77	reworded as the finding asks
+b011-012	browser_6ebb	important	fixed	dfd315036c	reworded as the finding asks
+b011-012	browser_7a19	important	fixed	037b1aa5e7	reworded as the finding asks
+b011-012	browser_7ab9	important	fixed	18bdf657a6	reworded as the finding asks
+b011-012	browser_7ad9	important	fixed	c601063fe7	reworded as the finding asks
+b013-015	1731596_015	important	fixed	1796eae2ce	reworded as the finding asks
+b013-015	1731596_024	important	fixed	c8f1f9c2f8	lisp back, with the wording of the story pass
+b013-015	1731596_028	important	fixed	9bbf967b04	reworded as the finding asks
+b013-015	1732222_008	important	fixed	b327354b1f	reworded as the finding asks
+b013-015	1732222_032	important	fixed	5815ce8dac	reworded as the finding asks
+b013-015	1732222_033	important	fixed	c3d98cba4a	reworded as the finding asks
+b013-015	1733731_024	important	fixed	45f16425c8	reworded as the finding asks
+b013-015	1733731_028	important	fixed	02761af666	reworded as the finding asks
+b013-015	1733731_029	important	fixed	5a00afb2f3	sound and points in one beat, with the wording of the story pass
+b016-018	1735143_004	important	fixed	cb8ae781c8	rift in the Star Realm; "arrive" is the wording of the story pass
+b016-018	1735143_007	important	fixed	b4993bd691	reworded as the finding asks
+b016-018	1735143_040	important	fixed	bbd8aa8d0e	reworded as the finding asks
+b016-018	1735914_017	important	fixed	64d5d297c3	reworded as the finding asks
+b016-018	1736602_021	important	fixed	5911abc761	reworded as the finding asks
+b016-018	1736602_026	important	fixed	59e5ff3d1a	reworded as the finding asks
+b016-018	1737383_014	important	fixed	f37021ca41	reworded as the finding asks
+b016-018	1738640_012	important	fixed	94acae39b8	reworded as the finding asks
+b016-018	1738640_015	important	fixed	901412e8e5	reworded as the finding asks
+b016-018	1738640_019	important	fixed	2bd5c364c9	echo given by the repeated SHUT UP
+b016-018	1738640_026	important	fixed	c1055ee34b	reworded as the finding asks
+b016-018	1740726_011	important	fixed	1b4db5d919	reworded as the finding asks
+b016-018	1740726_052	important	fixed	a7d4817c8f	reworded as the finding asks
+b016-018	1740726_053	important	fixed	e91f1b91a7	reworded as the finding asks
+b019-022	1739256_009	important	fixed	e7cc23638d	reworded as the finding asks
+b019-022	1739256_010	critical	fixed	31915bfa4c	a statement again; worded shorter for the 256 px box
+b019-022	1739256_022	important	fixed	9e23dc479d	reworded as the finding asks
+b019-022	1739256_038	important	fixed	9ec65ebee4	always right, spot-on
+b019-022	1739256_065	important	fixed	7dc867b363	a statement again; worded shorter for the 256 px box
+b019-022	1739256_093	important	fixed	8c96e3bea5	reworded as the finding asks
+b019-022	1739256_094	important	fixed	6451d51efd	reworded as the finding asks
+b019-022	1739256_095	important	fixed	910c42f954	reworded as the finding asks
+b019-022	1739256_114	important	fixed	c7ef8194e5	both slips are cut short as in the Japanese; the wording is the one the phase review asked for
+b020-021	1742949_018	critical	fixed	78c1656d9f	reworded as the finding asks
+b020-021	1743242_008	important	fixed	225b4ca894	reworded as the finding asks
+b020-021	1743456_013	important	fixed	250609a5e9	yessiree is back
+b020-021	1743456_016	important	fixed	80f1982ecc	reworded as the finding asks
+b020-021	1743527_009	important	fixed	3db012d78a	reworded as the finding asks
+b020-021	1743677_013	important	fixed	9b31d81d58	reworded as the finding asks
+r1	1739256_114	important	rejected	c7ef8194e5	the wording the phase review prescribed stays. Lines of 32 letters at most: each wording proposed here is longer, and five others that fit lost more (love for Schmidt, a slip, or the refusal to forgive)
+r1	browser_50f6	important	fixed	8414cd4fac	reworded as the finding asks
+r1	lobby_02f938	important	rejected	38beb840e5	same statement, in the wording the phase review asked for; the second of the three slots holds 23 letters, so the quoted file name can only stand first
+r1	lobby_02f960	important	rejected	47e169e390	same statement, in the wording the phase review asked for; the second of the three slots holds 23 letters, so the quoted file name can only stand first
+r1	lobby_02f978	important	rejected	975b45b691	same statement, in the wording the phase review asked for; the second of the three slots holds 23 letters, so the quoted file name can only stand first
+r1	setup_181120	important	fixed	23622f873b	reworded as the finding asks
+r1	setup_181158	important	fixed	4469943473	reworded as the finding asks
+r1	setup_1816a8	important	fixed	661e55d785	reworded as the finding asks
+r1	setup_1816f0	important	fixed	752a341b3f	reworded as the finding asks
+r1	setup_183618	important	fixed	29845199cb	reworded as the finding asks
+r1	setup_1853b8	important	fixed	5eb0999eae	says network hardware
+r2	1739256_114	important	rejected	c7ef8194e5	the wording the phase review prescribed stays. Lines of 32 letters at most: each wording proposed here is longer, and five others that fit lost more (love for Schmidt, a slip, or the refusal to forgive)
+r2	1740726_043	important	fixed	1456237559	says what the star did, in the wording proposed
+r2	1740726_044	important	fixed	6e92509f43	says what the star did, in the wording proposed
+r3	1739256_114	important	rejected	c7ef8194e5	the wording the phase review prescribed stays. Lines of 32 letters at most: each wording proposed here is longer, and five others that fit lost more (love for Schmidt, a slip, or the refusal to forgive)
+r4	1739256_114	important	rejected	c7ef8194e5	the wording the phase review prescribed stays. Lines of 32 letters at most: each wording proposed here is longer, and five others that fit lost more (love for Schmidt, a slip, or the refusal to forgive)
+r5	1739256_114	important	rejected	c7ef8194e5	the wording the phase review prescribed stays. Lines of 32 letters at most: each wording proposed here is longer, and five others that fit lost more (love for Schmidt, a slip, or the refusal to forgive)
+r6	1739256_114	important	rejected	c7ef8194e5	the wording the phase review prescribed stays. Lines of 32 letters at most: each wording proposed here is longer, and five others that fit lost more (love for Schmidt, a slip, or the refusal to forgive)

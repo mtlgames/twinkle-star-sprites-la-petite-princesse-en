@@ -62,7 +62,7 @@
   "box": "win",
   "status": "done",
   "notes": "",
-  "en": "{scale12}My heroine role{speed3}?{speed0} All yours{speed2}!{speed0}{br}Don't give it away, nya!!"
+  "en": "{scale12}My spot as heroine{speed3}?{speed0} All yours{speed2}!{speed0}{br}Don't give it away, nya!!"
  },
  {
   "id": "1739256_005",
@@ -140,7 +140,7 @@
   "box": "win",
   "status": "done",
   "notes": "",
-  "en": "{scale12}Hang in there{speed3},{speed0} the real...{speed2}.{speed0}{br}Cheer up, nya!"
+  "en": "{scale12}Hang in there{speed3}!{speed0} The real..{speed2}.{speed0}{br}Cheer up, nya!"
  },
  {
   "id": "1739256_011",
@@ -504,7 +504,7 @@
   "box": "win",
   "status": "done",
   "notes": "",
-  "en": "{scale12}My deductions are spot-on{speed2}!{speed0}{br}That's how Gaogao-sama fights!"
+  "en": "{scale12}My deductions are always right{speed2}!{speed0}{br}That's how Gaogao-sama fights!"
  },
  {
   "id": "1739256_039",
@@ -855,7 +855,7 @@
   "box": "win",
   "status": "done",
   "notes": "",
-  "en": "{scale12}Hee hee.{speed3}.{speed0} Treatment..{speed2}.{speed0}{br}Angry Ritam's scary, yessiree!"
+  "en": "{scale12}Hee hee..{speed3}.{speed0} Treatment time..{speed2}.{speed0}{br}Angry Ritam's scary, yessiree!"
  },
  {
   "id": "1739256_066",
@@ -1492,7 +1492,7 @@
   "box": "win",
   "status": "done",
   "notes": "",
-  "en": "{scale12}Get between{speed3} me{speed0} and Schmidt-sama{br}{speed3}.{speed2}.{speed0}and I'll pum{speed3}.{speed2}.{speed0} never forgive!"
+  "en": "{scale12}Get between{speed3} me{speed0} and Schmidt-sama?{br}I'll{speed3}.{speed2}.{speed0} pum{speed3}.{speed2}.{speed0} never forgive you!"
  },
  {
   "id": "1739256_115",
@@ -1596,7 +1596,7 @@
   "box": "win",
   "status": "done",
   "notes": "",
-  "en": "{scale12}Hahahahaha{speed2}!{speed0}{br}Winded already? By just that?"
+  "en": "{scale12}Hahahahaha{speed2}!{speed0}{br}That little bit wore ya out?"
  },
  {
   "id": "1739256_123",

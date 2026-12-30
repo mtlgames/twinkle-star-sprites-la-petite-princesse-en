@@ -59,6 +59,32 @@ def test_text_that_cannot_fit_is_an_error():
 
 
 @needs_files
+def test_tutorial_sprites_are_each_drawn_or_kept():
+    """All 77 sprites of the how-to-play sheet, by slot: a skipped line of Freesia and Buber once went unnoticed."""
+    rows = [r for r in gfx.rows() if r["lba"] == 1730641]
+    drawn = {(r["slots"][0], r["sprite"]) for r in rows}
+    assert len(rows) == len(drawn) == 52
+    lines = [sum(slot == k and style == "lesson" for slot, style in ((r["slots"][0], r["style"]) for r in rows))
+             for k in range(1, 7)]
+    assert lines == [13, 2, 3, 12, 8, 0]  # 38 lines; the 5 CHU! tags and 9 bubble labels are the rest
+    kept = {(i, s) for i, sprites in gfx.left(1730641).items() for s in sprites}
+    assert not drawn & kept and sorted(s for _, s in drawn | kept) == list(range(77))
+    listed = [line.split("\t")[1:3] for line in gfx.KEPT.read_text(encoding="utf-8").splitlines() if line.startswith("1730641")]
+    assert sorted(listed) == sorted([str(i), gfx.spans(s)] for i, s in gfx.left(1730641).items())
+
+
+@needs_files
+def test_a_sprite_belongs_to_the_slot_that_holds_its_palette():
+    # 1733731 loads several slots to one address: the oracle's lines are in slot 32, the SHOCK! sticker in slot 6
+    sheet = gfx.Sheet(1733731)
+    box = sheet.box
+    for i, sprite in ((32, 41), (6, 37)):
+        s = sheet.table[sprite]
+        assert box.slot(i).is_palette(s.cbp, s.psm) and s.key in box.fitting(i)
+    assert sheet.table[41].key not in box.fitting(6)
+
+
+@needs_files
 def test_strays_reports_a_change_outside_the_edits():
     sheet = gfx.Sheet(1744029)
     row = next(r for r in gfx.rows() if r["lba"] == 1744029 and r["sprite"] == 3)

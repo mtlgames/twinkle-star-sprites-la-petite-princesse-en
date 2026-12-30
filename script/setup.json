@@ -1389,7 +1389,7 @@
    "1641": 3440656,
    "13196": 3440272
   },
-  "en": "phone numbers. You can set 3."
+  "en": "numbers for your provider."
  },
  {
   "id": "setup_181158",
@@ -1409,7 +1409,7 @@
    "1641": 3440712,
    "13196": 3440328
   },
-  "en": "Enter your provider's access"
+  "en": "Enter up to 3 access phone"
  },
  {
   "id": "setup_1811a0",
@@ -1910,7 +1910,7 @@
    "1641": 3442072,
    "13196": 3441688
   },
-  "en": "press right to skip it."
+  "en": "Press right to skip it."
  },
  {
   "id": "setup_1816f0",
@@ -1930,7 +1930,7 @@
    "1641": 3442144,
    "13196": 3441760
   },
-  "en": "If advanced setup is not needed,"
+  "en": "Advanced Setup is rarely needed."
  },
  {
   "id": "setup_181738",
@@ -3342,7 +3342,7 @@
    "1641": 3449952,
    "13196": 3449568
   },
-  "en": "Confirm\nOK\nYou will now set up your\nprovider settings. Have the\ndocuments from your provider\nat hand."
+  "en": "Confirm\nOK\nYou will now configure your\nprovider settings. Have your\nprovider's documents ready."
  },
  {
   "id": "setup_183618",
@@ -3362,7 +3362,7 @@
    "1641": 3450120,
    "13196": 3449736
   },
-  "en": "Confirm\nOK\nFor a pulse line (you hear\nclicking when dialing), change\nthe dial method in Advanced\nSetup. Select the hardware and\npress the Triangle button to\nopen the Advanced Setup screen."
+  "en": "Confirm\nOK\nFor a pulse line (you hear\nclicking when dialing), change\nthe dial method in Advanced\nSetup. Select the network\nhardware and press the Triangle\nbutton to open Advanced Setup."
  },
  {
   "id": "setup_183708",
@@ -4402,7 +4402,7 @@
    "1641": 3457704,
    "13196": 3457320
   },
-  "en": "Error\nOK\nThe hardware setting limit has\nbeen reached, so this hardware\ncannot be set up."
+  "en": "Error\nOK\nNo more hardware settings can\nbe saved. This network hardware\ncannot be set up."
  },
  {
   "id": "setup_185428",

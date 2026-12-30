@@ -34,7 +34,7 @@ Per D5, all Japanese titles, menus, banners, buttons, and cards are **in scope**
 `gfx/text.tsv` holds the exact place, the Japanese and the English of every row; `tools/gfx.py` draws it into the
 container (`gfx.patched(lba)` gives the build the new bytes). `gfx:GROUP` names the group that redraws a row
 (`logo` is drawn by code). Rows were found or corrected in phase 6 with the exact decoder `tools/gstex.py`; the phase-1
-survey had missed G16 to G20 and parts of G07, G09, G12, G13 and G15, and misread several texts.
+survey had missed G16 to G20, G22 to G25 and parts of G07, G09, G12, G13 and G15, and misread several texts.
 
 | ID | Screen / Scene | Disc File (LBA) | Slot(s) | Japanese text | Status |
 |---|---|---|---|---|---|
@@ -50,8 +50,8 @@ survey had missed G16 to G20 and parts of G07, G09, G12, G13 and G15, and misrea
 | `G10` | Option, key assign | 1750390 (`ovl_2`) | 2 | 2 questions (one twice), はい, いいえ, 4 button names in 17 cells | `gfx:option` |
 | `G11` | Pause menu | 1729637 (`ovl_3`) | 1 | 4 items, the quit question, はい, いいえ, each large and small | `gfx:pause` |
 | `G12` | Line error in battle | 1729679 (`ovl_3`) | 19 | 通信エラーです。対戦を中断し、ネオジオランドに戻ります。しばらくお待ちください。 | `gfx:network` |
-| `G13` | How-to-play tutorial | 1730641 (`ovl_3`) | 1-6 | all 41 lines of Freesia and Buber, the tag -講義CHU!- (5 copies), 9 bubble labels | `gfx:lesson` |
-| `G14` | Story stage banners, time card | 1730928-1738640 (`ovl_3`) | 4 (chapter 6: 5 and 4) | realm name of each chapter; ～１時間後～ in chapter 6 (1734548). The true ending has none | `gfx:story` |
+| `G13` | How-to-play tutorial | 1730641 (`ovl_3`) | 1-6 | all 38 lines of Freesia and Buber (slots 1-5: 13, 2, 3, 12, 8), the tag -講義CHU!- (5 copies), 9 bubble labels: 52 of the 77 sprites, the rest is art | `gfx:lesson` |
+| `G14` | Story stage banners, time card | 1730928-1738640 (`ovl_3`) | 4 (chapter 6: 5 and 4) | realm name of each chapter; ～１時間後～ in chapter 6 (1734548). The true ending has no banner (its last card is G24) | `gfx:story` |
 | `G15` | Network file select, rank result | 1793442 (`ovl_2`) | 3, 4 | 2 captions; ランク認定, ランクが上がりました/下がりました, 25 large rank names | `gfx:network` `gfx:rank` |
 | `G16` | Network menu and lobby | 1793442 | 1 | 12 buttons, 5 room titles, はい, いいえ, 対戦拒否, ランク, 勝率, 26 rank names beside their icons | `gfx:network` `gfx:rank` |
 | `G17` | Handle entry keys | 1793442 | 2 | ひらがな, カタカナ, 英数, クリア, キャンセル, 決定, 3 states each | `gfx:network` |
@@ -59,6 +59,10 @@ survey had missed G16 to G20 and parts of G07, G09, G12, G13 and G15, and misrea
 | `G19` | Challenger screen | 1749852 (`ovl_2`) | 2, 3 | name plate of Freesia, the character the file is delivered with | `gfx:plate` |
 | `G20` | Gallery sketches | 1750563 (`ovl_2`) | 66 slots | handwritten notes on the artists' sheets | kept (D11) |
 | `G21` | Opening movie | 1696795 (`.PSS`) | video | name captions of the cast | kept (D12) |
+| `G22` | SHOCK! sticker in story scenes | 1730928, 1731596, 1733731, 1738640 (`ovl_3`) | 11, 13, 6, 7 | ガーン！ | `gfx:scene` |
+| `G23` | Voice at the holy land, chapter 5 | 1733731 | 32, 20 | この先は、聖なる地「プルマージュ」・・ and 4 more lines; slot 20 holds the same lines once more | `gfx:scene` |
+| `G24` | Last card of the true ending | 1740726 (`ovl_3`) | 32 | おしまい (sprite 12) | `gfx:scene` |
+| `G25` | Mode descriptions | 1747970 (`ovl_2`) | 2 | 3 descriptions, the two-controller note | `gfx:modetext` |
 
 ### Checked & Confirmed English / No Japanese Text
 - `lba_1715800.bin` (`System2D`): `NOW LOADING` and star transitions — English/art only.
@@ -74,8 +78,10 @@ survey had missed G16 to G20 and parts of G07, G09, G12, G13 and G15, and misrea
 
 ### Slots, sprites and palettes (**verified** by eye on every edited sheet, and by the tests in `tests/test_gfx.py`)
 Several slots load to the same GS address (block 8960), so a sprite record alone doesn't say which slot holds its
-picture. `gstex.Container.fitting` gives a sprite to the smallest slot size that holds its texels and palette; the
-tutorial's slots needed an explicit list (`RUNS`). Palettes lie in the unused blocks at the end of a slot, so
+picture. `gstex.Container.fitting` gives a sprite to the slots that hold its texels and whose block at the palette's
+address is a palette (`Slot.is_palette`: highest alpha exactly 128); the tutorial and the battle sheet needed an
+explicit list (`RUNS`). `gfx/kept.tsv` lists, by container and slot, every sprite that no row of `gfx/text.tsv` draws,
+each seen by eye; `python -X utf8 tools/gfx.py coverage` fails when a sprite is in neither table. Palettes lie in the unused blocks at the end of a slot, so
 `gfx.py` checks after each redraw that no palette and no sprite outside the edited areas changed. Some pictures exist
 twice in one sheet (`1750390`, `1793442`): `Sheet.twins` edits all copies.
 

@@ -13,6 +13,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import reviews
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,11 +24,14 @@ def review(kind, path, agent):
     parts = [f"You are a read-only reviewer. Everything you need is below; do not run commands.\n\n{read(BRIEF[kind])}"]
     parts += [f"\n\n===== {name} =====\n{read(name)}" for name in
               ("glossary.md", "docs/style-reference.md", "docs/synopsis.md")]
+    sent = reviews.file_sha1(path)
     parts.append(f"\n\n===== TEXT TO REVIEW: {path.name} =====\n{path.read_text(encoding='utf-8')}")
     out = path.with_suffix(".report.md")
     done = subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/review_agent.py", agent, "--out", str(out)],
                           input="".join(parts), encoding="utf-8", capture_output=True, cwd=ROOT)
     ok = done.returncode == 0 and out.exists()
+    if ok and kind == "pairs":
+        reviews.stamp(path, sent)
     print(f"{'ok  ' if ok else 'FAIL'} {path.name}" + ("" if ok else f"\n{done.stderr[-800:]}"), flush=True)
     return ok
 
@@ -62,6 +66,7 @@ def main():
     ap.add_argument("kind", choices=BRIEF)
     ap.add_argument("files", nargs="+", type=Path)
     ap.add_argument("--agent", default="codex")
+    ap.add_argument("--tag", default="", help="gfx: GROUP_TAG_1.report.md, so a later round keeps the earlier reports")
     ap.add_argument("--jobs", type=int, default=4)
     args = ap.parse_args()
     with ThreadPoolExecutor(args.jobs) as pool:
@@ -69,7 +74,8 @@ def main():
             sets = {}
             for p in sorted(p.resolve() for p in args.files):
                 sets.setdefault(p.name.split("_")[0], []).append(p)
-            jobs = [(f"{g}_{k // 4 + 1}", ps[k:k + 4]) for g, ps in sets.items() for k in range(0, len(ps), 4)]
+            tag = args.tag and args.tag + "_"
+            jobs = [(f"{g}_{tag}{k // 4 + 1}", ps[k:k + 4]) for g, ps in sets.items() for k in range(0, len(ps), 4)]
             return 0 if all(list(pool.map(lambda j: review_art(*j, args.agent), jobs))) else 1
         return 0 if all(list(pool.map(lambda p: review(args.kind, p.resolve(), args.agent), args.files))) else 1
 
