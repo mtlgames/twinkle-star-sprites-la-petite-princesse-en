@@ -1,0 +1,43 @@
+# Cold boot, fresh memory card, to the title menu (GAME / OPTION / NETWORK / GALLERY), cursor on GAME.
+# The first prompt offers to create save data: No, then OK on the autosave notice.
+# Start skips the logos and the opening movie; on the title menu it does nothing.
+300 -
+6 right
+30 -
+6 circle
+60 -
+6 circle
+30 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+4 start
+56 -
+300 -

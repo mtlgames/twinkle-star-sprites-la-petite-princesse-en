@@ -1,7 +1,7 @@
-# <Game title> English translation
+# Twinkle Star Sprites: La Petite Princesse English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
-that build the patch.
+Unofficial English fan translation of **Twinkle Star Sprites: La Petite Princesse** (PlayStation 2, SNK Playmore,
+2005): the source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
 no game data you can play; you need your own dump of the Japanese game.
@@ -11,15 +11,7 @@ helps most.
 
 ## Translation status
 
-| Part | Status |
-|---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
-
-Known issues: <none known / see [Issues](../../issues)>.
+In progress: nothing is playable yet. `docs/status.md` has the current phase.
 
 ## What's here
 
@@ -37,14 +29,15 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12+ and your own dump of the Japanese game (SLPS-25534).
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
+git clone https://github.com/mtlgames/twinkle-star-sprites-la-petite-princesse-en
+cd twinkle-star-sprites-la-petite-princesse-en
+# copy your dump to: rom/Twinkle Star Sprites - La Petite Princesse (Japan).iso
+#   (3,698,458,624 bytes, SHA-1 cc888fa4f70e5ddd3125443cd703759a48e460ea, MD5 ae9ec06c51bc7e423ff5d3ebbbff45bd;
+#    the build refuses any other dump, see rom.sha1)
+python -X utf8 tools/build.py                          # -> build/twinkle_star_sprites_en.iso
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
@@ -56,8 +49,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
-Do not share patched ROMs.
+Tools and English translation: MIT. The original Japanese text in `script/` is SNK Playmore's and is included only so
+the translation can be checked against it. Twinkle Star Sprites is (c) SNK Playmore; this project is not affiliated
+with them. Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.
