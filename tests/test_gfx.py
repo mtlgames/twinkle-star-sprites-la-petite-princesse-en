@@ -1,0 +1,69 @@
+"""Texture codec (gstex.py) and the English lettering drawn with it (gfx.py)."""
+import sys
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import gfx
+import gstex
+
+needs_files = pytest.mark.skipif(not (gstex.FILES / "lba_1744029.bin").exists(), reason="no extracted files")
+
+
+def test_swizzle_tables_use_every_place_of_a_page_once():
+    for table, size in zip(gstex.tables(), (8192 // 4, 8192, 16384)):
+        assert len(np.unique(table)) == table.size == size
+
+
+@needs_files
+@pytest.mark.parametrize("lba", [1744029, 1747970, 1715655, 1729679])
+def test_untouched_slots_write_back_the_same_bytes(lba):
+    box = gstex.Container(lba)
+    before = bytes(box.data)
+    for i in box.spans:
+        slot = box.slot(i)
+        if slot:
+            slot.patch(box.data)
+    assert bytes(box.data) == before
+
+
+@needs_files
+@pytest.mark.parametrize("lba, slot, key", [(1744029, 3, (8960, 6, gstex.T4)), (1747970, 1, (8960, 6, gstex.T8))])
+def test_put_changes_only_its_rectangle(lba, slot, key):
+    box = gstex.Container(lba)
+    one = box.slot(slot)
+    old = one.indices(*key).copy()
+    new = np.arange(37 * 11).reshape(11, 37) % 16
+    one.put(*key, 21, 13, new)
+    one.patch(box.data)
+    want = old.copy()
+    want[13:24, 21:58] = new
+    assert np.array_equal(gstex.Container(lba, box.data).slot(slot).indices(*key), want)
+
+
+def test_table_rows_are_complete():
+    rows = gfx.rows()
+    assert len({(r["lba"], r["sprite"], r["part"], tuple(r["slots"])) for r in rows}) == len(rows)
+    for r in rows:
+        assert r["jp"] and all(ord(c) < 127 or c == "®" for c in r["text"]), r
+
+
+def test_text_that_cannot_fit_is_an_error():
+    style = gfx.DEFAULT | dict(rings=(2,))
+    with pytest.raises(ValueError):
+        gfx.draw("far too long for this", style, (60, 24), (0, 0, 60, 24), [(255,) * 3, (0,) * 3])
+    drawn = gfx.draw("Yes", style, (60, 24), (0, 0, 60, 24), [(255,) * 3, (0,) * 3])[..., 3]
+    assert drawn.max() == 255 and not drawn[[0, -1]].any() and not drawn[:, [0, -1]].any()
+
+
+@needs_files
+def test_strays_reports_a_change_outside_the_edits():
+    sheet = gfx.Sheet(1744029)
+    row = next(r for r in gfx.rows() if r["lba"] == 1744029 and r["sprite"] == 3)
+    sheet.redraw(row)
+    assert not sheet.strays()
+    s = sheet.table[2]
+    sheet.slot(3).put(s.tbp, s.tbw, s.psm, s.x + 50, s.y + 8, np.full((2, 2), 9))
+    assert sheet.strays()

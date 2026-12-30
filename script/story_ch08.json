@@ -244,7 +244,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}{scale3}What the heck'd you do that for!?",
+  "en": "{color3}{scale3}What the heck was that for,{br}you jerk!?",
   "speaker": "Pound Dog"
  },
  {
@@ -258,7 +258,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color7}{scale3}Wahaha! You gotta forgive me!",
+  "en": "{color7}{scale3}Wahaha! Forgive me, yessiree!",
   "speaker": "Merry"
  },
  {
@@ -454,7 +454,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color7}There goes Ritam's{br}\"sickness\" again, yessiree...",
+  "en": "{color7}Ritam's \"sickness\" is{br}acting up again, yessiree...",
   "speaker": "Merry"
  }
 ]

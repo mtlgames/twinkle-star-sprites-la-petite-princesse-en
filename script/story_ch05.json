@@ -104,7 +104,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "Is this the angel world...?{br}There are tons of amazing buildings-ings-ings!",
+  "en": "Is this the Angel Realm...?{br}There are tons of amazing buildings-ings-ings!",
   "speaker": "Time"
  },
  {
@@ -160,7 +160,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{scale5}Pickles?",
+  "en": "{scale5}Crisp? Like pickles?",
   "speaker": "Time"
  },
  {
@@ -258,7 +258,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color4}Her twin brother, Maru... here, ma'am...{br}{scale12}...Sniffle... This is so embarrassing...",
+  "en": "{color4}I'm Maru... her younger twin brother...{br}{scale12}...Sniffle... This is so embarrassing...",
   "speaker": "Maru"
  },
  {
@@ -314,7 +314,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}About a pair of angel twins,{br}where one was born a demon...",
+  "en": "{color3}Seems one of a pair of angel twins{br}was born a demon...",
   "speaker": "Pound Dog"
  },
  {
@@ -342,7 +342,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color2}{scale3}WHAT WAS THAT!?",
+  "en": "{color2}{scale3}RRAAAAAAAH!!!!",
   "speaker": "Sowan"
  },
  {
@@ -398,7 +398,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color2}First, we go{scale3} KAPOW{scale0}{br}and exterminate these trespassers...",
+  "en": "{color2}First, we give these trespassers{br}a good{scale3} KAPOW{scale0}...",
   "speaker": "Sowan"
  },
  {
@@ -412,7 +412,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color2}{scale3}KABOOM!{scale0}{br}Racking up Angel Points comes first!",
+  "en": "{color2}{scale3}And KABOOM!{scale0}{br}In come the Angel Points!",
   "speaker": "Sowan"
  },
  {

@@ -7,6 +7,9 @@ Commands marked (planned) name the file a later phase creates.
 - Build:    `python -X utf8 tools/build.py`        -> build/twinkle_star_sprites_en.iso (checks `rom.sha1` first). Add `--identity` for the zero-edit rebuild and byte comparison.
 - Markers:  `python -X utf8 tools/marker_check.py` (builds with `--marker`, cold boots and checks widths, `--refresh` retakes all shots). See `docs/re/markers.md` and `docs/boxes.tsv`.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds ISO rebuilds and emulator runs)
+- Script:   `python -X utf8 tools/batches.py lint` (all of script/*.json); review fixes go in with `batches.py fix FILE.tsv`. Reviews by codex: `python -X utf8 tools/review_run.py pairs|story|gfx FILES`.
+- Graphics: `python -X utf8 tools/gfx.py draw [GROUP ..]` draws `gfx/text.tsv` into the textures, before/after sheets in `work/gfx/out/`; `gfx.patched(lba)` gives the build the bytes. Codec: `tools/gstex.py`.
+- Phase 6: `python -X utf8 tools/phase6_check.py` (script, reviews, story pass, redrawn textures).
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/twinkle_star_sprites_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Twinkle Star Sprites - La Petite Princesse (Japan).iso" --warp tools/debug/warp.lua --out work/states --jobs 2 --resume --sav-cases "work/saves/edit_*.ps2" --sav-route "300 -;6 circle;120 -;6 circle;120 -;6 circle;60 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;90 -;6 start;60 -" --sav-flag 0029F097=01` (swap `--rom` to `build/twinkle_star_sprites_en.iso` once built; `warp.lua` also accepts `VIEW_STR=N` / `VIEW_START..VIEW_END` / `TEXTCOV=1` / `GOD=1` / `FAST=1`; save editor: `tools/debug/save.py`)
 - Setup:    `python -X utf8 tools/doctor_check.py` (repo wiring, guard, and a smoke boot of the original dump)
@@ -18,7 +21,7 @@ Commands marked (planned) name the file a later phase creates.
 - Original ISO: `rom/Twinkle Star Sprites - La Petite Princesse (Japan).iso` (PS2 DVD, SLPS-25534; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
 - Emulator: PCSX2 QA fork `qa-2` in `tools/pcsx2-headless/` (`fetch_emu.py pcsx2-headless`), windowed PCSX2 v2.8.2 for people in `tools/pcsx2/` (`fetch_emu.py pcsx2`), Japanese BIOS in `tools/bios/` (`fetch_emu.py ps2-bios`); also armips, xdelta3, mkps2iso by the same script. All gitignored; each has its URL in `SOURCE.txt`. `fetch_emu.py` is in the skill's `scripts/`.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`. Skill quirks: `docs/skill-gotchas.md`.
+- Text: `script/`; text in textures: `gfx/text.tsv`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`. Skill quirks: `docs/skill-gotchas.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

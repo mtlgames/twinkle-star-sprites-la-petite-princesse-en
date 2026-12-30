@@ -160,7 +160,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color4}And then we're getting rid of{br}this monster stink of ours!",
+  "en": "{color4}And I'm gonna get rid of{br}this monster stink!",
   "speaker": "Ciel"
  },
  {
@@ -202,7 +202,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color4}I'm Ciel, of the human race...{br}monster hunter!",
+  "en": "{color4}I'm Ciel! Human...{br}and monster hunter!",
   "speaker": "Ciel"
  },
  {
@@ -286,7 +286,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}Still...{br}humans, coming all the way out here!",
+  "en": "{color3}Never thought I'd see{br}humans way out here!",
   "speaker": "Pound Dog"
  },
  {
@@ -524,7 +524,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}{scale3}This is NOT the time for that!{br}You're way too carefree!",
+  "en": "{color3}{scale3}This is NOT the time for that!{br}Don't you ever worry about anything!?",
   "speaker": "Pound Dog"
  }
 ]

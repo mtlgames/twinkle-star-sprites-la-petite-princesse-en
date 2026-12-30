@@ -98,7 +98,7 @@
    "1641": 3437392,
    "13196": 3437008
   },
-  "en": "Copies all of \"Your Network Configuration file\" on the memory card (PS2) to another memory card (PS2)."
+  "en": "Copies the entire \"Your Network Configuration file\" on the memory card (PS2) to another memory card (PS2)."
  },
  {
   "id": "setup_180508",
@@ -118,7 +118,7 @@
    "1641": 3437560,
    "13196": 3437176
   },
-  "en": "Copies all of \"Your Network Configuration file\" on the memory card (PS2) to another memory card (PS2). Copying from the \"PlayStation BB Unit\" is not possible."
+  "en": "Copies the entire \"Your Network Configuration file\" on the memory card (PS2) to another memory card (PS2). Copying from the \"PlayStation BB Unit\" is not possible."
  },
  {
   "id": "setup_1805e8",
@@ -802,7 +802,7 @@
    "1641": 3439232,
    "13196": 3438848
   },
-  "en": "Use DHCP to set the IP address?"
+  "en": "Set the IP address automatically using DHCP?"
  },
  {
   "id": "setup_180bd0",
@@ -1309,7 +1309,7 @@
    "1641": 3440512,
    "13196": 3440128
   },
-  "en": "Enter it like this example: 03-XXXX-XXXX"
+  "en": "Use this format: 03-XXXX-XXXX"
  },
  {
   "id": "setup_1810d8",
@@ -1329,7 +1329,7 @@
    "1641": 3440584,
    "13196": 3440200
   },
-  "en": "Phone Number 3"
+  "en": "Access Phone Number 3"
  },
  {
   "id": "setup_1810f0",
@@ -1349,7 +1349,7 @@
    "1641": 3440608,
    "13196": 3440224
   },
-  "en": "Phone Number 2"
+  "en": "Access Phone Number 2"
  },
  {
   "id": "setup_181108",
@@ -1369,7 +1369,7 @@
    "1641": 3440632,
    "13196": 3440248
   },
-  "en": "Phone Number 1"
+  "en": "Access Phone Number 1"
  },
  {
   "id": "setup_181120",
@@ -1389,7 +1389,7 @@
    "1641": 3440656,
    "13196": 3440272
   },
-  "en": "numbers. You can set up to 3."
+  "en": "phone numbers. You can set 3."
  },
  {
   "id": "setup_181158",
@@ -1409,7 +1409,7 @@
    "1641": 3440712,
    "13196": 3440328
   },
-  "en": "Enter your provider's phone"
+  "en": "Enter your provider's access"
  },
  {
   "id": "setup_1811a0",
@@ -1429,7 +1429,7 @@
    "1641": 3440784,
    "13196": 3440400
   },
-  "en": "Enter Phone Numbers"
+  "en": "Enter Access Phone Numbers"
  },
  {
   "id": "setup_1811c0",
@@ -1910,7 +1910,7 @@
    "1641": 3442072,
    "13196": 3441688
   },
-  "en": "needed. Press right to skip it."
+  "en": "press right to skip it."
  },
  {
   "id": "setup_1816f0",
@@ -1930,7 +1930,7 @@
    "1641": 3442144,
    "13196": 3441760
   },
-  "en": "Advanced setup is not normally"
+  "en": "If advanced setup is not needed,"
  },
  {
   "id": "setup_181738",
@@ -2962,7 +2962,7 @@
    "1641": 3446648,
    "13196": 3446264
   },
-  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" will be copied from\nMEMORY CARD slot 2 to\nMEMORY CARD slot 1.\nIs this OK?"
+  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" will be copied from the\nmemory card (PS2) in MEMORY CARD\nslot 2 to the memory card (PS2)\nin MEMORY CARD slot 1.\nIs this OK?"
  },
  {
   "id": "setup_182988",
@@ -2982,7 +2982,7 @@
    "1641": 3446904,
    "13196": 3446520
   },
-  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" will be copied from\nMEMORY CARD slot 1 to\nMEMORY CARD slot 2.\nIs this OK?"
+  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" will be copied from the\nmemory card (PS2) in MEMORY CARD\nslot 1 to the memory card (PS2)\nin MEMORY CARD slot 2.\nIs this OK?"
  },
  {
   "id": "setup_182a88",
@@ -3122,7 +3122,7 @@
    "1641": 3447840,
    "13196": 3447456
   },
-  "en": "Error\nOK\nAutomatic setup is not possible\nbecause the hardware settings\nare full."
+  "en": "Error\nOK\nAutomatic setup is not possible:\nhardware setting limit reached."
  },
  {
   "id": "setup_182d88",
@@ -3322,7 +3322,7 @@
    "1641": 3449568,
    "13196": 3449184
   },
-  "en": "Confirm\nOK\nPhone Number 1 must be set.\nIf you set several numbers, they\nare dialed in order from No. 1.\nIf a line is busy, the next\nnumber is dialed with the same\nuser ID and password."
+  "en": "Confirm\nOK\nAccess Phone Number 1 must be\nset. Numbers are dialed in order\nfrom Access Phone Number 1. If a\nline is busy, the next number is\ndialed with the same user ID and\npassword."
  },
  {
   "id": "setup_183570",
@@ -3342,7 +3342,7 @@
    "1641": 3449952,
    "13196": 3449568
   },
-  "en": "Confirm\nOK\nYou will now set up your\nprovider. Have the documents\nfrom your provider at hand."
+  "en": "Confirm\nOK\nYou will now set up your\nprovider settings. Have the\ndocuments from your provider\nat hand."
  },
  {
   "id": "setup_183618",
@@ -3362,7 +3362,7 @@
    "1641": 3450120,
    "13196": 3449736
   },
-  "en": "Confirm\nOK\nFor a pulse line (you hear\nclicking when dialing), change\nthis in Advanced Setup.\nSelect the hardware and press\nthe Triangle button to open\nthe Advanced Setup screen."
+  "en": "Confirm\nOK\nFor a pulse line (you hear\nclicking when dialing), change\nthe dial method in Advanced\nSetup. Select the hardware and\npress the Triangle button to\nopen the Advanced Setup screen."
  },
  {
   "id": "setup_183708",
@@ -3902,7 +3902,7 @@
    "1641": 3454064,
    "13196": 3453680
   },
-  "en": "Error\nOK\nNot enough free space on the\n\"PlayStation BB Unit\" to delete.\nAt least 244 KB of free space\nis required."
+  "en": "Error\nOK\nNot enough free space on the\n\"PlayStation BB Unit\" to delete\nthe data. At least 244 KB of\nfree space is required."
  },
  {
   "id": "setup_184628",
@@ -3922,7 +3922,7 @@
    "1641": 3454232,
    "13196": 3453848
   },
-  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 2 to delete.\nAt least 94 KB of free space\nis required."
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 2 to delete the\ndata. At least 94 KB of free\nspace is required."
  },
  {
   "id": "setup_1846f0",
@@ -3942,7 +3942,7 @@
    "1641": 3454432,
    "13196": 3454048
   },
-  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 1 to delete.\nAt least 94 KB of free space\nis required."
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 1 to delete the\ndata. At least 94 KB of free\nspace is required."
  },
  {
   "id": "setup_1847b8",
@@ -3962,7 +3962,7 @@
    "1641": 3454632,
    "13196": 3454248
   },
-  "en": "Error\nOK\nNot enough free space on the\n\"PlayStation BB Unit\" to change.\nAt least 244 KB of free space\nis required."
+  "en": "Error\nOK\nNot enough free space on the\n\"PlayStation BB Unit\" to make\nchanges. At least 244 KB of\nfree space is required."
  },
  {
   "id": "setup_184860",
@@ -3982,7 +3982,7 @@
    "1641": 3454800,
    "13196": 3454416
   },
-  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 2 to change.\nAt least 94 KB of free space\nis required."
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 2 to make\nchanges. At least 94 KB of free\nspace is required."
  },
  {
   "id": "setup_184928",
@@ -4002,7 +4002,7 @@
    "1641": 3455000,
    "13196": 3454616
   },
-  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 1 to change.\nAt least 94 KB of free space\nis required."
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 1 to make\nchanges. At least 94 KB of free\nspace is required."
  },
  {
   "id": "setup_1849f0",
@@ -4402,7 +4402,7 @@
    "1641": 3457704,
    "13196": 3457320
   },
-  "en": "Error\nOK\nThe hardware settings are full,\nso this hardware cannot be\nset up."
+  "en": "Error\nOK\nThe hardware setting limit has\nbeen reached, so this hardware\ncannot be set up."
  },
  {
   "id": "setup_185428",
@@ -4882,7 +4882,7 @@
    "1641": 3461376,
    "13196": 3460992
   },
-  "en": "Confirm\nYes\nNo\nThe hardware settings are full.\n\"%s\"\nThis hardware is not supported\nor is not currently connected.\nDo you want to delete it?"
+  "en": "Confirm\nYes\nNo\nThe hardware setting limit has\nbeen reached.\n\"%s\"\nThis hardware is not supported\nor is not currently connected.\nDo you want to delete it?"
  },
  {
   "id": "setup_1862d0",
@@ -4902,7 +4902,7 @@
    "1641": 3461568,
    "13196": 3461184
   },
-  "en": "Confirm\nYes\nNo\nThe hardware settings are full.\n\"%s\"\nThis hardware setting is not\ncurrently in use.\nDo you want to delete it?"
+  "en": "Confirm\nYes\nNo\nThe hardware setting limit has\nbeen reached.\n\"%s\"\nThis hardware setting is not\ncurrently in use.\nDo you want to delete it?"
  },
  {
   "id": "setup_186380",
@@ -5262,7 +5262,7 @@
    "1641": 3465496,
    "13196": 3465112
   },
-  "en": "Confirm\nYes\nNo\nCancel and return to the\nprevious screen.\nIs this OK?"
+  "en": "Confirm\nYes\nNo\nDo you want to cancel and return\nto the previous screen?"
  },
  {
   "id": "setup_187288",
@@ -5282,7 +5282,7 @@
    "1641": 3465592,
    "13196": 3465208
   },
-  "en": "Confirm\nYes\nNo\nCancel and return to the\nNetwork Settings Menu.\nIs this OK?"
+  "en": "Confirm\nYes\nNo\nDo you want to cancel and return\nto the Network Settings Menu?"
  },
  {
   "id": "setup_187300",

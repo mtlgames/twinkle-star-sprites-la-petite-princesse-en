@@ -84,7 +84,36 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ハンドルネーム / ハンドル名 | handle | | online name | |
 | あなたのネットワーク設定ファイル | Your Network Configuration file | | Sony's term | |
 | 接続プロバイダー設定 | provider setting | | | |
-| 接続機器設定 | hardware setting | | | |
+| 接続機器設定 | hardware setting | | 接続機器 alone: "network hardware", on short labels "Hardware"; 接続先電話番号N: "Access Phone Number N" | |
 | メモリーカード | memory card | | メモリーカード(PS2) is "memory card (PS2)"; MEMORY CARD差込口1 is "MEMORY CARD slot 1" | |
+| ネットワーク設定メニュー | Network Settings Menu | | 作成・変更: "Create/Edit Network Settings" | |
+| 設定ガイドモード | Setup Guide Mode | | the menu 詳細設定 is "Advanced Setup" | |
+| 接続テストの開始 | Start Connection Test | | as a title "Connection Test", in a sentence "test the connection" | |
+| フリーダイヤル / ダイヤルＱ２ | toll-free number / Dial Q2 premium-rate service | | | |
+| サポートセンター | support center | | | |
+| 区点 | Kuten | | character code entry | |
+| マルチマッチングＢＢ / MMBB | Multi-Matching BB / MMBB | | KDDI's service | |
+| ネオジオランド / ＮＥＯＧＥＯ ＬＡＮＤ | NEOGEO LAND | | room n号店 is "NEOGEO LAND n" | |
+| 戦績 / 戦績データ | match records | | | |
+| 対戦を申し込む / 対戦拒否 | challenge / Declining (accept or decline matches) | | | refuse |
+
+## Play terms (tutorial, tips, menus; in textures: gfx/text.tsv)
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| ザコ | foe | | | zako, enemy |
+| 攻撃ザコ | Attack Foe | | | |
+| シャボン / シャボンザコ | bubble / Bubble Foe | | | |
+| 連爆 | chain | | 連爆の法則 is "Law of Chains" | combo |
+| 特殊攻撃 / ボスキャラ | Special Attack / Boss | | | |
+| オーブ / ボム / フィーバー | orb / bomb / Fever | | | |
+| 耐久力 | toughness | | of a foe; the player's labels: 体力 "Health", 残機 "Lives" (a win quote plays on 残機, so not enforced) | |
+| ストーリー / キャラクター / VS モード | Story Mode / Character Mode / VS Mode | | | |
+| 勝率 / ランク | Win % / Rank | | | |
+| 見習星 / 初級星 | Trainee / Beginner | | ranks drop the word 星: a star icon stands beside them | |
+| n級星 / n段星 | Kyu n / Dan n | | 初段星 is Dan 1 | |
+| 名人星 / 達人星 | Master / Grand Master | | | |
+| 星帝 / 星神 / 星界王 / 超新星 | Star Emperor / Star God / Realm King / Supernova | | | |
+| 星界退魔師 | Star Realm Exorcist | | Mikoto's epithet; 魔界探偵 "Demon World Detective", 天界ツインズ "Heavenly Twins" | |
+| 仙人 | hermit | | 見習い is Trainee on the name plate, "in training" in speech | sage |
 
 ## Decisions from earlier batches

@@ -825,7 +825,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 565",
-  "en": "Press the \\\"Cancel\\\" button to cancel."
+  "en": "Press \\\"Cancel\\\" to cancel."
  },
  {
   "id": "browser_073a",
@@ -1581,7 +1581,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 710",
-  "en": "No modem is connected.<BR>Check the network settings and the<BR>condition of the network hardware."
+  "en": "No modem is connected.<BR>Check the network settings and the<BR>status of the network hardware."
  },
  {
   "id": "browser_0ef4",
@@ -1593,7 +1593,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 711",
-  "en": "Check the network settings and the<BR>condition of the network hardware."
+  "en": "Check the network settings and the<BR>status of the network hardware."
  },
  {
   "id": "browser_0f35",
@@ -1737,7 +1737,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 725",
-  "en": "Disconnected by the other side"
+  "en": "Disconnected by the remote host"
  },
  {
   "id": "browser_1039",
@@ -1809,7 +1809,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 731",
-  "en": "Modem initialization failed.<BR>Check the network settings and the<BR>condition of the network hardware."
+  "en": "Modem initialization failed.<BR>Check the network settings and the<BR>status of the network hardware."
  },
  {
   "id": "browser_10f1",
@@ -2001,7 +2001,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 748",
-  "en": "Looking for the server.<BR>Press the \\\"Cancel\\\" button to cancel."
+  "en": "Looking for the server.<BR>Press \\\"Cancel\\\" to cancel."
  },
  {
   "id": "browser_1509",
@@ -2193,7 +2193,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 774",
-  "en": "Press the \\\"Cancel\\\" button to cancel."
+  "en": "Press \\\"Cancel\\\" to cancel."
  },
  {
   "id": "browser_1745",
@@ -2445,7 +2445,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 797",
-  "en": "Connection failed.<BR>Check the network settings and the<BR>condition of the network hardware."
+  "en": "Connection failed.<BR>Check the network settings and the<BR>status of the network hardware."
  },
  {
   "id": "browser_1aa3",
@@ -2841,7 +2841,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 1001",
-  "en": "The automatic disconnect time has<BR>passed."
+  "en": "The automatic disconnect timer has<BR>expired."
  },
  {
   "id": "browser_248c",
@@ -3105,7 +3105,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 2014",
-  "en": "There is no place on the<BR>memory card (PS2) to save the<BR>downloaded file.<BR>"
+  "en": "The location for saving the<BR>downloaded file was not found on the<BR>memory card (PS2).<BR>"
  },
  {
   "id": "browser_2ac2",
@@ -3117,7 +3117,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 2015",
-  "en": "No more files can be created where the<BR>downloaded file is to be saved.<BR>"
+  "en": "No more files can be created in the<BR>save location.<BR>"
  },
  {
   "id": "browser_2b16",
@@ -3309,7 +3309,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 2036",
-  "en": "There is no place to save the file on<BR>the memory card (PS2).<BR>Insert the memory card (PS2) that you<BR>use with the game.<BR>"
+  "en": "The save location was not found on the<BR>memory card (PS2).<BR>Insert the memory card (PS2) that you<BR>use with the game.<BR>"
  },
  {
   "id": "browser_2f10",
@@ -3417,7 +3417,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 2045",
-  "en": "The downloaded data is not correct.<BR>Try again.<BR>"
+  "en": "The downloaded data is invalid.<BR>Try again.<BR>"
  },
  {
   "id": "browser_32c8",
@@ -3477,7 +3477,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 2050",
-  "en": "There is no place to save the file on<BR>the memory card (PS2).<BR>Insert the memory card (PS2) that you<BR>use with the game.<BR>"
+  "en": "The save location was not found on the<BR>memory card (PS2).<BR>Insert the memory card (PS2) that you<BR>use with the game.<BR>"
  },
  {
   "id": "browser_3524",
@@ -3609,7 +3609,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 2070",
-  "en": "Not connected.<BR>The format was canceled."
+  "en": "Not connected.<BR>Formatting was canceled."
  },
  {
   "id": "browser_3741",
@@ -3705,7 +3705,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 2500",
-  "en": "Viewing of this site is restricted."
+  "en": "Access to this site is restricted."
  },
  {
   "id": "browser_39ad",
@@ -3777,7 +3777,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 2506",
-  "en": "Uploading is not possible to this<BR>site. Upload to the correct site."
+  "en": "You cannot upload to this site.<BR>Upload to the correct site."
  },
  {
   "id": "browser_3a87",
@@ -4653,7 +4653,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5113",
-  "en": "An item that is not set is selected.<BR>Set it in the Edit menu."
+  "en": "The selected item is not configured.<BR>Set it up in the Edit menu."
  },
  {
   "id": "browser_42f9",
@@ -4737,7 +4737,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5120",
-  "en": "Four provider settings are already<BR>registered, so you cannot register or<BR>restore an isao.net provider or a<BR>Content Service ID.<BR>Delete a provider setting in the<BR>Delete menu."
+  "en": "Four provider settings are already<BR>registered, so you cannot register or<BR>restore an isao.net account or a<BR>Content Service ID.<BR>Delete a provider setting in the<BR>Delete menu."
  },
  {
   "id": "browser_460f",
@@ -4749,7 +4749,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5121",
-  "en": "Four browser settings are already<BR>registered, so you cannot register or<BR>restore an isao.net provider or a<BR>Content Service ID.<BR>Delete a browser setting in the<BR>Delete menu."
+  "en": "Four browser settings are already<BR>registered, so you cannot register or<BR>restore an isao.net account or a<BR>Content Service ID.<BR>Delete a browser setting in the<BR>Delete menu."
  },
  {
   "id": "browser_46e7",
@@ -4761,7 +4761,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5122",
-  "en": "Four provider settings and four<BR>browser settings are already<BR>registered, so you cannot register or<BR>restore an isao.net provider or a<BR>Content Service ID.<BR>Delete one of each in the Delete menu."
+  "en": "Four provider settings and four<BR>browser settings are already<BR>registered, so you cannot register or<BR>restore an isao.net account or a<BR>Content Service ID.<BR>Delete one of each in the Delete menu."
  },
  {
   "id": "browser_47d1",
@@ -4857,7 +4857,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5130",
-  "en": "This name cannot be used.<BR>Change it to another name."
+  "en": "This name cannot be used.<BR>Enter another name."
  },
  {
   "id": "browser_49f3",
@@ -5049,7 +5049,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5146",
-  "en": "A character that cannot be set is<BR>used. Enter a correct number."
+  "en": "Invalid character.<BR>Enter a correct number."
  },
  {
   "id": "browser_4dcf",
@@ -5193,7 +5193,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5158",
-  "en": "The selected provider and hardware<BR>cannot be used together.<BR>Select a correct combination."
+  "en": "The selected provider and hardware<BR>cannot be used together.<BR>Select a compatible combination."
  },
  {
   "id": "browser_5169",
@@ -5649,7 +5649,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5309",
-  "en": "Error: %d<BR>This is not the hard disk used last<BR>time. Use the hard disk that you used<BR>last time."
+  "en": "Error: %d<BR>A different hard disk is in use.<BR>Use the previous hard disk."
  },
  {
   "id": "browser_5dd3",
@@ -5745,7 +5745,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5317",
-  "en": "Error: %d<BR>Failed to access the hardware<BR>information of the \\\"PlayStation 2\\\".<BR>Check the connections of the<BR>\\\"PlayStation 2\\\" console and<BR>peripherals."
+  "en": "Error: %d<BR>Failed to access the \\\"PlayStation 2\\\"<BR>hardware information.<BR>Check the connections to the<BR>\\\"PlayStation 2\\\" console and<BR>peripherals."
  },
  {
   "id": "browser_6075",
@@ -6177,7 +6177,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5513",
-  "en": "This Your Network Configuration file<BR>was created on another<BR>\\\"PlayStation 2\\\" console.<BR>It cannot be used."
+  "en": "Your Network Configuration file<BR>was created on another<BR>\\\"PlayStation 2\\\" console.<BR>It cannot be used."
  },
  {
   "id": "browser_6f22",
@@ -6837,7 +6837,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 6029",
-  "en": "%d sec."
+  "en": "%d seconds"
  },
  {
   "id": "browser_7ac6",
@@ -6861,7 +6861,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 6031",
-  "en": "%d sec. / %d sec."
+  "en": "%d seconds / %d seconds"
  },
  {
   "id": "browser_7aee",

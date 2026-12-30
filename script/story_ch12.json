@@ -76,7 +76,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "Our journey to find the Twinkle Star...{br}{scale5}is off to a staaart!",
+  "en": "Off to find the Twinkle Star...{br}{scale5}Here we gooo!",
   "speaker": "Time"
  },
  {
@@ -174,7 +174,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color8}{scale13}...Hey, I feel like{br}I've said this before, I do...",
+  "en": "{color8}{scale13}...Hey, I've heard that line{br}somewhere before, I have...",
   "speaker": "Yan Yanyan"
  },
  {
@@ -216,7 +216,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color8}{scale2}Last time I wasn't strong enough, fine! ",
+  "en": "{color8}{scale2}Fine, I was too weak last time, I was! ",
   "speaker": "Yan Yanyan"
  },
  {
@@ -272,7 +272,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color8}{scale3}SHUT UUUUUUUP, YOUUUUU!!!",
+  "en": "{color8}{scale3}SHUT UUUUUUUP, you two, SHUT UP!!!",
   "speaker": "Yan Yanyan"
  },
  {
@@ -342,7 +342,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color8}{scale2}Are you insulting me, are you!?{br}I can't forgive you!{scale5} Let's fight!",
+  "en": "{color8}{scale2}Are you insulting me, are you!?{br}That's it!{scale5} I'll fight you, I will!",
   "speaker": "Yan Yanyan"
  },
  {
@@ -370,7 +370,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color8}{scale4}Don't YOU lot get happy about it!!",
+  "en": "{color8}{scale4}You're not supposed to LIKE it,{br}you're not!!",
   "speaker": "Yan Yanyan"
  }
 ]

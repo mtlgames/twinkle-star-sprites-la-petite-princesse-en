@@ -88,7 +88,7 @@
   "box": "ending",
   "status": "done",
   "notes": "",
-  "en": "{color1}Proof that my deductions were right!"
+  "en": "{color1}Heh! That proves it!{br}My deductions were dead on!"
  },
  {
   "id": "1743242_007",
@@ -114,7 +114,7 @@
   "box": "ending",
   "status": "done",
   "notes": "",
-  "en": "{color1}Shut up! Ahem, my wish is...{br}I want you to make me bigger."
+  "en": "{color1}Shut up! Ahem, my wish is...{br}I want you to make me taller."
  },
  {
   "id": "1743242_009",
@@ -218,7 +218,7 @@
   "box": "ending",
   "status": "done",
   "notes": "",
-  "en": "{color1}My body has become{br}something rather awkward, sir!"
+  "en": "{color1}I've ended up a rather{br}awkward shape, sir!"
  },
  {
   "id": "1743242_017",

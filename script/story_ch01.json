@@ -258,7 +258,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color4}{scale3}As expected!{br}{scale0}Truly, one has no choice but to call me...{br}the Evil Emperor, Mevious-sama!",
+  "en": "{color4}{scale3}Naturally!{br}{scale0}You must be thinking...{br}\"That's our Evil Emperor, Mevious-sama!\"",
   "speaker": "Mevious"
  },
  {
@@ -272,7 +272,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}Nah, never caught your name.",
+  "en": "{color3}Nah, I only knew the title.",
   "speaker": "Pound Dog"
  },
  {
@@ -426,7 +426,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color4}Taste the might of the Demon K--{scale3} OW!{br}{scale0}Owowowowow...{scale12} my baaack!",
+  "en": "{color4}Feel the Demon King's mi--{scale3} OW!{br}{scale0}Owowowowow...{scale12} my baaack!",
   "speaker": "Mevious"
  },
  {

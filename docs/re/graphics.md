@@ -29,39 +29,58 @@ All 2D menus, HUDs, portraits, banners, logos, how-to-play screens, and fonts sh
 
 Per D5, all Japanese titles, menus, banners, buttons, and cards are **in scope** (original Japanese title logo stays only if no official English version exists — note that the original *Twinkle Star Sprites* has an official English logo, and this PS2 title logo already includes English `TWINKLESTAR SPRITES` / `La Petite Princesse` subtext; we will redraw the katakana `ティンクルスター スプライツ` in Phase 6).
 
-### In-Scope Japanese Texture Elements (must be redrawn in English in Phase 6 & re-imported in Phase 7)
+### In-Scope Japanese Texture Elements (redrawn in phase 6, re-imported in phase 7)
 
-| ID | Screen / Scene | Disc File (LBA) | Slot(s) | Format | Japanese Text Observed | Notes |
-|---|---|---|---|---|---|---|
-| `G01` | Boot Logos (ACCESS NetFront) | `lba_1715540.bin` (`ovl_0`) | slot 1 | `PSMT8` 640×448 | `本製品のネットワーク機能は株式会社 ACCESS の NetFront® を搭載しています。NetFront® は、株式会社 ACCESS の日本国における登録商標です。` | Legal notice below NetFront logo (slots 2–5 ADX/GameSyncSDK/KDDI/SNK are already English) |
-| `G02` | Title Screen Logo | `lba_1715655.bin` (`ovl_1`) | slot 1 | `PSMT8` | `ティンクルスター スプライツ` (title logo) | Menu items (`GAME`, `OPTION`, `NETWORK`, `GALLERY`, `NEOGEO GAME`, `PRESS START BUTTON`) are already English |
-| `G03` | Memory Card Dialog UI | `lba_1744029.bin` (`SLPS`) | slot 3 | `PSMT4` 384×256 | `MEMORY CARD 差込口1`, `はい`, `いいえ` (selected & unselected) | `OK` / `CANCEL` already English; change `差込口1` -> `SLOT 1`, `はい`/`いいえ` -> `YES`/`NO` |
-| `G04` | Mode Select Badges | `lba_1747970.bin` (`ovl_2`) | slot 1 | `PSMT8` | `ストーリーモード`, `キャラクターモード`, `VSモード` | Circular badges (already have small English `STORY MODE`, `CHARACTER MODE`, `VERSUS MODE` above the Japanese) |
-| `G05` | Stage Names Sheet | `lba_1748091.bin` (`ovl_2`) | slot 1 | `PSMT8` | `天使の国 プルマージュ`, `星界の国 ル・モーンド・デレーヴ`, `水界の国 アクエリス`, `雲界の国 クラウディア`, `森の国 フォーレット`, `悪魔の国 ディアブール` | Stage title plates used on select/transition screens |
-| `G06` | Stage Select Cards (×6) | `lba_1748091.bin` (`ovl_2`) | slots 20–25 | `PSMT8` | Same 6 stage names baked onto bottom banner of each stage preview card | 6 cards (`森の国 フォーレット`, `悪魔の国 ディアブール`, `雲界の国 クラウディア`, `水界の国 アクエリス`, `天使の国 プルマージュ`, `星界の国 ル・モーンド・デレーヴ`) |
-| `G07` | Char/Stage Select & Rank UI | `lba_1748091.bin` (`ovl_2`) | slot 28 | `PSMT8` | `1Pスタートボタンを押すと1P乱入開始!!`, `2Pスタートボタンを押すと2P乱入開始!!`, rank names (`初級星`, `1級星`–`9級星`, `初段星`–`9段星`, `名人星`, `達人星`, `星帝`, `星神`, `星界王`, `超新星`) | Difficulty labels & `Stage Select`/`Random` already English |
-| `G08` | Character Select Name Plates (×31) | `lba_1748091.bin` (`ovl_2`) | slots 29–59 | `PSMT8` | Japanese character titles & names below portraits (e.g. `プリンセスナイト ロードラン`, `モンスターハンター ヴィル・ア・ルゥ`, `恋の天使 マルー&ソラン`, `ドラゴンジャンパー ヤン・ヤンユン`, etc.) | 31 portrait slots (all playable characters + variants); also check slots 2–17 (`PSMT8` 6-page slots) in Phase 6 |
-| `G09` | Continue & Gameplay Tip Banners | `lba_1749984.bin` (`ovl_2`) | slots 4, 6 (check all 9) | `PSMT8` | Japanese line under `PUSH O BUTTON to CONTINUE GAME`; gameplay tip `あいての攻撃ザコを連爆で返そう！` (and check slots 1–9 for additional tip banners) | Countdown numbers 0–20 already English |
-| `G10` | Option & Key Assign UI | `lba_1750390.bin` (`ovl_2`) | slot 2 | `PSMT8` 640×384 | `ランキングデータを消去しますか？` (×2), `初期設定にもどしますか？`, `ボム`, `ショット`, `ショット連射`, `表示物切替`, `はい`, `いいえ` | Option menu main labels (`OPTION MODE`, `KEY ASSIGN`, `SOUND`, etc. in slot 1) are already English |
-| `G11` | Battle Pause Menu | `lba_1729637.bin` (`ovl_3`) | slot 1 | `PSMT8` 640×448 | `プレイを再開する`, `キャラクターセレクトに戻る`, `モードセレクトに戻る`, `タイトルに戻る`, `プレイを中断してよろしいですか？`, `はい`, `いいえ` (both large and small text sets) | `PAUSE` header is already English |
-| `G12` | Battle HUD Network/Abort Prompt | `lba_1729679.bin` (`ovl_3`) | slot 19 | `PSMT8` 256×576 | `中断し…`, `よろしいですか？`, `メインセレクトに戻ります。しばらくお待ちください。`, `はい`, `いいえ` | All other battle banners (`BOSS ATTACK`, `DOUBLE KO`, `FEVER!`, `NORMAL ATTACK`, `READY`, `ROUND`, `WON`, `LOST`) are already English |
-| `G13` | How-to-Play Tutorial (`HOWTO2D`) | `lba_1730641.bin` (`ovl_3`) | slots 1, 5, 6 (check all 6) | `PSMT8` | All tutorial speech bubbles (e.g. `ピンチの時は「ボム」を使って緊急回避できるのです`, `オーブが現れたらチャンスですわ！…`, `これを「フィーバー」と言うのですな`, `さすがフリージア様です！ガカー！`, etc.) + control tags (`ボム長`, `早口`, etc.) | Entire tutorial dialogue is texture-drawn, not `type_26` |
-| `G14` | Story Chapter Stage Banners (×11) + Time Card (Ch 6) | `lba_1730928.bin` – `lba_1738640.bin` (`ovl_3`) | slot 4 (each) | `PSMT8` | Stage title banners on Ch 1–5, 7–12 (`悪魔の国 ディアブール`, `水界の国 アクエリス`, `森の国 フォーレット`, `天使の国 プルマージュ`, `星界の国 ル・モーンド・デレーヴ`, `雲界の国 クラウディア`); Ch 6 (`lba_1734548.bin`) has **`～１時間後～`** time card | Check remaining slots of all 12 story packs + `lba_1740726.bin` (True Ending) during Phase 6 to ensure no extra intertitle cards are missed |
-| `G15` | Network File Select & Rank Titles | `lba_1793442.bin` (`ovl_2`) | slots 3, 4 | `PSMT8` | `接続プロバイダー設定を選択してください`, `接続機器設定`; `ランク認定`, `ランクが下がりました`, `ランクが上がりました`, `初級星`, `1級星`–`9級星`, `初段星`–`9段星`, `名人星`, `達人星`, `星帝`, `星神`, `星界王`, `超新星` | `Network File Select` header & button legend already English |
+`gfx/text.tsv` holds the exact place, the Japanese and the English of every row; `tools/gfx.py` draws it into the
+container (`gfx.patched(lba)` gives the build the new bytes). `gfx:GROUP` names the group that redraws a row
+(`logo` is drawn by code). Rows were found or corrected in phase 6 with the exact decoder `tools/gstex.py`; the phase-1
+survey had missed G16 to G20 and parts of G07, G09, G12, G13 and G15, and misread several texts.
+
+| ID | Screen / Scene | Disc File (LBA) | Slot(s) | Japanese text | Status |
+|---|---|---|---|---|---|
+| `G01` | Boot notice (ACCESS NetFront) | 1715540 (`ovl_0`) | 1 | 本製品のネットワーク機能は株式会社ACCESSの…登録商標です。 (3 lines) | `gfx:legal` |
+| `G02` | Title logo | 1715655 (`ovl_1`) | 1 | ティンクルスター スプライツ | `gfx:logo` |
+| `G03` | Memory card dialog | 1744029 (`SLPS`) | 3 | 差込口1, はい, いいえ (lit and dim) | `gfx:card` |
+| `G04` | Mode select badges | 1747970 (`ovl_2`) | 1 | VSモード, キャラクターモード, ストーリーモード | `gfx:mode` |
+| `G05` | Stage name plates | 1748091 (`ovl_2`) | 1 | the 6 realm names | `gfx:stage` |
+| `G06` | Stage select cards | 1748091 | 21-26 | the same names below each picture (slot 20 is the English "CharacterSelect") | `gfx:stage` |
+| `G07` | Character/stage select | 1748091 | 28 | 1P/2P join prompts, 勝率, ランク, 25 rank names beside their icons | `gfx:select` `gfx:rank` |
+| `G08` | Character name plates | 1748091 | 29-58 | epithet and name, 15 characters x 2 colour sets (slot 59 has none) | `gfx:plate` |
+| `G09` | Continue screen tips | 1749984 (`ovl_2`) | 4, 6-9 | 5 tips. Slot 8 is shown from x=72, which hides Ｂボタンの | `gfx:continue` |
+| `G10` | Option, key assign | 1750390 (`ovl_2`) | 2 | 2 questions (one twice), はい, いいえ, 4 button names in 17 cells | `gfx:option` |
+| `G11` | Pause menu | 1729637 (`ovl_3`) | 1 | 4 items, the quit question, はい, いいえ, each large and small | `gfx:pause` |
+| `G12` | Line error in battle | 1729679 (`ovl_3`) | 19 | 通信エラーです。対戦を中断し、ネオジオランドに戻ります。しばらくお待ちください。 | `gfx:network` |
+| `G13` | How-to-play tutorial | 1730641 (`ovl_3`) | 1-6 | all 41 lines of Freesia and Buber, the tag -講義CHU!- (5 copies), 9 bubble labels | `gfx:lesson` |
+| `G14` | Story stage banners, time card | 1730928-1738640 (`ovl_3`) | 4 (chapter 6: 5 and 4) | realm name of each chapter; ～１時間後～ in chapter 6 (1734548). The true ending has none | `gfx:story` |
+| `G15` | Network file select, rank result | 1793442 (`ovl_2`) | 3, 4 | 2 captions; ランク認定, ランクが上がりました/下がりました, 25 large rank names | `gfx:network` `gfx:rank` |
+| `G16` | Network menu and lobby | 1793442 | 1 | 12 buttons, 5 room titles, はい, いいえ, 対戦拒否, ランク, 勝率, 26 rank names beside their icons | `gfx:network` `gfx:rank` |
+| `G17` | Handle entry keys | 1793442 | 2 | ひらがな, カタカナ, 英数, クリア, キャンセル, 決定, 3 states each | `gfx:network` |
+| `G18` | Speed/Shot cards | 1748091 | 2-17 | shot type line, 1P and 2P card of 16 characters | `gfx:select` |
+| `G19` | Challenger screen | 1749852 (`ovl_2`) | 2, 3 | name plate of Freesia, the character the file is delivered with | `gfx:plate` |
+| `G20` | Gallery sketches | 1750563 (`ovl_2`) | 66 slots | handwritten notes on the artists' sheets | kept (D11) |
+| `G21` | Opening movie | 1696795 (`.PSS`) | video | name captions of the cast | kept (D12) |
 
 ### Checked & Confirmed English / No Japanese Text
 - `lba_1715800.bin` (`System2D`): `NOW LOADING` and star transitions — English/art only.
-- `lba_1749852.bin` (`ovl_2`): `CHALLENGER` banner — English only.
 - `lba_1750167.bin` (`ovl_2`): `Ranking` header, alphanumeric bitmap font, character icons — English only.
-- `lba_1723863..1726486` (`ovl_3`, 15 files): In-battle character 2D effects & face cut-ins — art only (verified on char 0 `lba_1723863.bin`).
+- `lba_1723863..1726486` (`ovl_3`, 15 files): in-battle character effects and face cut-ins, art only (all decoded with `gstex.py`).
 - `lba_1739256.bin` (`ovl_3`, Win Quotes): `WINNER!`, `TRY NEXT STAGE...`, `CHALLENGER`, English stylized A–Z alphabet — English only (quotes themselves are `type_26` text).
 - `lba_1739371..1740578` (`ovl_3`, 36 `GS_TEX_ONLY` files): 6 win-screen backgrounds (`WINNER` ticker) + 30 character win portraits — art/English only.
 - `lba_1740614.bin` (`ovl_3`, Prologue): Background art only (narration is `type_26` text).
 - `lba_1742835.bin` (`ovl_4`, Credits): `THE END` + `☆TWINKLESTAR SRITES☆ ~La Petite Princesse~` + dancing character sprites — English (credits list is `type_26` text).
 - `lba_1742949..1743961` (`ovl_4`, 15 Character Endings): Ending art & mini-icons only (text is `type_26`).
 
+- Files without a sprite table (3D models, stage and win pictures, 1715825..1723379, 1728859..1729452, 1730446, 1730533, 1739371..1740614): seen as grey index images, art only; 1795263 is the DNAS logo.
+
+### Slots, sprites and palettes (**verified** by eye on every edited sheet, and by the tests in `tests/test_gfx.py`)
+Several slots load to the same GS address (block 8960), so a sprite record alone doesn't say which slot holds its
+picture. `gstex.Container.fitting` gives a sprite to the smallest slot size that holds its texels and palette; the
+tutorial's slots needed an explicit list (`RUNS`). Palettes lie in the unused blocks at the end of a slot, so
+`gfx.py` checks after each redraw that no palette and no sprite outside the edited areas changed. Some pictures exist
+twice in one sheet (`1750390`, `1793442`): `Sheet.twins` edits all copies.
+
 ### Special Cases (Documented for Phase 6 / Decisions)
-1. **Gallery Concept Art (`lba_1750563.bin`, `ovl_2`, 66 slots):** Unlockable production character design sheets and enemy concept sketches with handwritten Japanese artist annotations (e.g. `攻撃時`, `このワッカは回っています`, `発光点滅している`). Treat as scanned production artwork or decide whether to translate clean typed labels (`攻撃時`) vs leave handwritten designer notes intact (note in `docs/decisions.md` before Phase 6 if any stay Japanese).
+1. **Gallery Concept Art (`lba_1750563.bin`, `ovl_2`, 66 slots):** Unlockable production character design sheets and enemy concept sketches with handwritten Japanese artist annotations (e.g. `攻撃時`, `このワッカは回っています`, `発光点滅している`). Kept as artwork (D11).
 2. **MPEG-2 `.PSS` Movies (`LBA 1696795` Opening 36.6 MB; `LBA 1752977` Gallery 1997 Anime Movie 79.0 MB):**
    - `LBA 1696795` (Opening): Motion-graphics intro with music and baked-in Japanese character names/titles (`天界ツインズ マルー＆ソラン`, `ドラゴン・トラッパー リアリー・リーズ`, etc.).
    - `LBA 1752977` (Gallery Bonus): Original 1997 *Twinkle Star Sprites* Saturn/DC anime opening movie.

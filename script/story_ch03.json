@@ -76,7 +76,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "Our journey to find the Twinkle Star...{br}{scale5}is off to a staaart!",
+  "en": "Off to find the Twinkle Star...{br}{scale5}Here we gooo!",
   "speaker": "Time"
  },
  {
@@ -118,7 +118,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}Says who? And who're you?",
+  "en": "{color3}And who are YOU to ask?",
   "speaker": "Pound Dog"
  },
  {
@@ -174,7 +174,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}...{scale2}Huh{scale0}uh{scale4}?{scale0}",
+  "en": "{color3}...{scale2}Hm{scale0}mm{scale4}?{scale0}",
   "speaker": "Pound Dog"
  },
  {
@@ -342,7 +342,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}Not one of those was right...{br}I {scale2}totally{scale0} don't trust this guy.",
+  "en": "{color3}Not one of those was right...{br}Yeah, I'd{scale2} really{scale0} trust this guy.",
   "speaker": "Pound Dog"
  },
  {
@@ -356,7 +356,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color2}Whatever is not in the Flower Dictionary{br}handed down in the Flower Kingdom{br}is unscientific, one and all!",
+  "en": "{color2}Anything not in the Flower Dictionary{br}passed down in the Flower Kingdom{br}is unscientific. That is a fact!",
   "speaker": "Freesia"
  },
  {
@@ -384,7 +384,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "Um, isn't that a dictionary...{br}about flowers?",
+  "en": "Hey, hey! Isn't that a dictionary...{br}about flowers?",
   "speaker": "Time"
  },
  {
@@ -426,7 +426,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "Oh dear...{br}He broke again...",
+  "en": "Aww...{br}He broke again...",
   "speaker": "Time"
  },
  {
@@ -454,7 +454,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "FLOUR fairies?{br}...Then how come you're not all dusty?",
+  "en": "FLOUR fairies?{br}...Then why are you flying so low?",
   "speaker": "Time"
  },
  {
@@ -468,7 +468,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}That'd be{br}\"baking supplies,\" genius...",
+  "en": "{color3}You're thinking of{br}\"self-rising flour,\" genius...",
   "speaker": "Pound Dog"
  }
 ]

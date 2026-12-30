@@ -160,7 +160,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color9}{scale5}You're in the way, pleash!",
+  "en": "{color9}{scale5}You're jusht in the way!",
   "speaker": ""
  },
  {
@@ -636,7 +636,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color6}...If that is so,{br}then what a foolish thing...{br}have I done to everyone...",
+  "en": "{color6}...If that is so,{br}how could I have done something{br}so foolish to you all...",
   "speaker": "Mikoto"
  },
  {
@@ -734,7 +734,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color6}{scale2}Ahhh!{br}I had no idea! Forgive me!",
+  "en": "{color6}{scale2}Ahh!{br}Forgive me! I knew not who you were!",
   "speaker": "Mikoto"
  },
  {
@@ -748,7 +748,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "This star is full... of good people...{br}no, the bad people count, too!",
+  "en": "This star is for... good people...{br}no, for bad people, too!",
   "speaker": "Time"
  },
  {
@@ -944,7 +944,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color4}That's not true at all...{br}Peace is... a wonderful thing!",
+  "en": "{color4}I... I don't think so...{br}Peace is... a wonderful thing!",
   "speaker": ""
  },
  {
@@ -958,7 +958,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color2}Ran...{br}I was so worried...",
+  "en": "{color2}Ran, dear...{br}I was so worried...",
   "speaker": ""
  },
  {
@@ -1014,7 +1014,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color2}No matter what you are...{br}you are my precious daughter...",
+  "en": "{color2}No matter who you are...{br}you'll always be my precious daughter...",
   "speaker": ""
  },
  {
@@ -1056,7 +1056,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color8}Hey...{br}where did Time go, where?",
+  "en": "{color8}Hey...{br}Time's gone, she is! Where'd she go?",
   "speaker": ""
  },
  {
@@ -1196,7 +1196,7 @@
   "box": "epilogue",
   "status": "done",
   "notes": "",
-  "en": "{color1}The legendary star of this world,{br}the \"Twinkle Star\"...{br}{br}They say that whoever obtains it{br}will have any wish they make granted.",
+  "en": "{color1}The legendary star of this world,{br}the \"Twinkle Star\"...{br}{br}They say whoever obtains it{br}can have any wish granted.",
   "speaker": "Narrator"
  },
  {
