@@ -59,10 +59,10 @@
   "size": 184,
   "jp": "{scale12}メモリーカード（PS2）にアクセスしています。{br}“PlayStation 2”本体の電源ＯＦＦ、リセット、{br}メモリーカード（PS2）やコントローラの抜き差しを{br}行わないでください。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Accessing memory card (PS2).{br}Do not turn off or reset the \"PlayStation 2\" console,{br}or insert or remove memory cards (PS2){br}or controllers."
  },
  {
   "id": "1744029_005",
@@ -72,10 +72,10 @@
   "size": 152,
   "jp": "{scale12}メモリーカード（PS2）の空き容量が不足しています。{br}「ティンクルスタースプライツ」のゲームデータを保存す{br}るには３７ＫＢ以上の空き容量が必要です。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}There is not enough free space on the memory card{br}(PS2). At least 37 KB of free space is required to{br}save \"Twinkle Star Sprites\" game data."
  },
  {
   "id": "1744029_006",
@@ -85,10 +85,10 @@
   "size": 50,
   "jp": "{scale12}メモリーカード（PS2）にアクセスできません。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Cannot access the memory card (PS2)."
  },
  {
   "id": "1744029_007",
@@ -98,10 +98,10 @@
   "size": 72,
   "jp": "{scale12}「ティンクルスタースプライツ」のゲームデータを作成{br}しませんでした。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}\"Twinkle Star Sprites\" game data{br}was not created."
  },
  {
   "id": "1744029_008",
@@ -111,10 +111,10 @@
   "size": 168,
   "jp": "{scale12}セーブに失敗しました。{br}メモリーカード（PS2）が差されていません。{br}「ティンクルスタースプライツ」のゲームデータを保存す{br}るには３７ＫＢ以上の空き容量が必要です。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Save failed.{br}No memory card (PS2) is inserted.{br}At least 37 KB of free space is required to{br}save \"Twinkle Star Sprites\" game data."
  },
  {
   "id": "1744029_009",
@@ -124,10 +124,10 @@
   "size": 74,
   "jp": "{scale12}ロードに失敗しました。{br}メモリーカード（PS2）が差されていません。{br}",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Load failed.{br}No memory card (PS2) is inserted."
  },
  {
   "id": "1744029_010",
@@ -137,10 +137,10 @@
   "size": 84,
   "jp": "{scale12}メモリーカード（PS2）がフォーマットされていません。{br}{br}フォーマットしますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The memory card (PS2) is not formatted.{br}{br}Do you want to format it?"
  },
  {
   "id": "1744029_011",
@@ -150,10 +150,10 @@
   "size": 188,
   "jp": "{scale12}メモリーカード（PS2）をフォーマットしています。{br}“PlayStation 2”本体の電源ＯＦＦ、リセット、{br}メモリーカード（PS2）やコントローラの抜き差しを{br}行わないでください。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Formatting memory card (PS2).{br}Do not turn off or reset the \"PlayStation 2\" console,{br}or insert or remove memory cards (PS2){br}or controllers."
  },
  {
   "id": "1744029_012",
@@ -163,10 +163,10 @@
   "size": 32,
   "jp": "{scale12}フォーマットが終了しました。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Format completed."
  },
  {
   "id": "1744029_013",
@@ -176,10 +176,10 @@
   "size": 32,
   "jp": "{scale12}フォーマットに失敗しました。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Format failed."
  },
  {
   "id": "1744029_014",
@@ -189,10 +189,10 @@
   "size": 204,
   "jp": "{scale12}「ティンクルスタースプライツ」のゲームデータをセーブ{br}しています。{br}“PlayStation 2”本体の電源ＯＦＦ、リセット、{br}メモリーカード（PS2）やコントローラの抜き差しを{br}行わないでください。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Saving \"Twinkle Star Sprites\" game data.{br}Do not turn off or reset the \"PlayStation 2\" console,{br}or insert or remove memory cards (PS2){br}or controllers."
  },
  {
   "id": "1744029_015",
@@ -202,10 +202,10 @@
   "size": 26,
   "jp": "{scale12}セーブに成功しました。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Save completed."
  },
  {
   "id": "1744029_016",
@@ -215,10 +215,10 @@
   "size": 32,
   "jp": "{scale12}オートセーブに成功しました。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Autosave completed."
  },
  {
   "id": "1744029_017",
@@ -228,10 +228,10 @@
   "size": 108,
   "jp": "{scale12}「ティンクルスタースプライツ」のゲームデータが更新{br}されています。{br}{br}ゲームデータを上書き保存しますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The \"Twinkle Star Sprites\" game data{br}has been updated.{br}{br}Do you want to overwrite the saved game data?"
  },
  {
   "id": "1744029_018",
@@ -241,10 +241,10 @@
   "size": 186,
   "jp": "{scale12}メモリーカード（PS2）には「ティンクルスタースプラ{br}イツ」のゲームデータがありません。ゲームデータを作成{br}するには３７ＫＢ以上の空き容量が必要です。{br}{br}ゲームデータを作成しますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}There is no \"Twinkle Star Sprites\" game data on the{br}memory card (PS2). At least 37 KB of free space{br}is required to create game data.{br}{br}Do you want to create game data?"
  },
  {
   "id": "1744029_019",
@@ -254,10 +254,10 @@
   "size": 114,
   "jp": "{scale12}「ティンクルスタースプライツ」のゲームデータが壊れ{br}ています。{br}{br}セーブを行い、ゲームデータを上書きしますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The \"Twinkle Star Sprites\" game data is corrupted.{br}{br}Do you want to save and overwrite the game data?"
  },
  {
   "id": "1744029_020",
@@ -267,10 +267,10 @@
   "size": 26,
   "jp": "{scale12}セーブを中断しますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Do you want to cancel saving?"
  },
  {
   "id": "1744029_021",
@@ -280,10 +280,10 @@
   "size": 202,
   "jp": "{scale12}「ティンクルスタースプライツ」のゲームデータをロード{br}しています。“PlayStation 2”本体の電源ＯＦＦ、{br}リセット、メモリーカード（PS2）やコントローラの{br}抜き差しを行わないでください。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Loading \"Twinkle Star Sprites\" game data.{br}Do not turn off or reset the \"PlayStation 2\" console,{br}or insert or remove memory cards (PS2){br}or controllers."
  },
  {
   "id": "1744029_022",
@@ -293,10 +293,10 @@
   "size": 26,
   "jp": "{scale12}ロードが成功しました。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Load completed."
  },
  {
   "id": "1744029_023",
@@ -306,10 +306,10 @@
   "size": 202,
   "jp": "{scale12}メモリーカード（PS2）の「ティンクルスタースプライ{br}ツ」のゲームデータをロードします。今までのゲームデー{br}タの保存が必要な場合はセーブを行ってください。{br}{br}ゲームデータをロードしてよろしいですか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}\"Twinkle Star Sprites\" game data will be loaded from{br}the memory card (PS2). If you need to keep your{br}current game data, save it first.{br}{br}Is it OK to load the game data?"
  },
  {
   "id": "1744029_024",
@@ -319,10 +319,10 @@
   "size": 68,
   "jp": "{scale12}「ティンクルスタースプライツ」のゲームデータが壊れ{br}ています。{br}",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The \"Twinkle Star Sprites\" game data is corrupted."
  },
  {
   "id": "1744029_025",
@@ -332,10 +332,10 @@
   "size": 174,
   "jp": "{scale12}メモリーカード（PS2）には「ティンクルスタースプラ{br}イツ」のゲームデータがありません。{br}ロードする場合はゲームデータが入った{br}メモリーカード（PS2）を差してください。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}There is no \"Twinkle Star Sprites\" game data on the{br}memory card (PS2).{br}To load, insert a memory card (PS2){br}that contains game data."
  },
  {
   "id": "1744029_026",
@@ -345,10 +345,10 @@
   "size": 26,
   "jp": "{scale12}ロードを中断しますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Do you want to cancel loading?"
  },
  {
   "id": "1744029_027",
@@ -358,10 +358,10 @@
   "size": 188,
   "jp": "{scale12}メモリーカード（PS2）の空き容量が不足しています。{br}「ティンクルスタースプライツ」のゲームデータを保存す{br}るには３７ＫＢ以上の空き容量が必要です。{br}{br}このまま、ゲームを開始しますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}There is not enough free space on the memory card{br}(PS2). At least 37 KB of free space is required to{br}save \"Twinkle Star Sprites\" game data.{br}{br}Do you want to start the game anyway?"
  },
  {
   "id": "1744029_028",
@@ -371,10 +371,10 @@
   "size": 184,
   "jp": "{scale12}メモリーカード（PS2）が差されていません。「ティン{br}クルスタースプライツ」のゲームデータを作成するために{br}は３７ＫＢ以上の空き容量が必要です。{br}{br}このまま、ゲームを開始しますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}No memory card (PS2) is inserted. At least 37 KB of{br}free space is required to create{br}\"Twinkle Star Sprites\" game data.{br}{br}Do you want to start the game anyway?"
  },
  {
   "id": "1744029_029",
@@ -384,10 +384,10 @@
   "size": 240,
   "jp": "{scale12}「ティンクルスタースプライツ」は、オートセーブ機能が{br}あります。オートセーブ機能がオンの場合は、{br}メモリーカード（PS2）に入っている「ティンクルスタ{br}ースプライツ」のゲームデータに自動で上書き保存を行い{br}ますので、注意してください。{br}",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}\"Twinkle Star Sprites\" has an autosave feature.{br}Please note that when autosave is on, the{br}\"Twinkle Star Sprites\" game data on the{br}memory card (PS2) is overwritten automatically."
  },
  {
   "id": "1744029_030",
@@ -397,10 +397,10 @@
   "size": 152,
   "jp": "{scale12}メモリーカード（PS2）が差し替えられています。{br}{br}メモリーカード（PS2）内にゲームデータがある場合は{br}上書き保存が行われますが、よろしいですか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The memory card (PS2) has been replaced.{br}{br}If there is game data on the memory card (PS2),{br}it will be overwritten. Is this OK?"
  },
  {
   "id": "1744029_031",
@@ -410,10 +410,10 @@
   "size": 72,
   "jp": "{scale12}「ティンクルスタースプライツ」のゲームデータを上書き{br}保存しますか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Do you want to overwrite the{br}\"Twinkle Star Sprites\" game data?"
  },
  {
   "id": "1744029_032",
@@ -423,10 +423,10 @@
   "size": 26,
   "jp": "{scale12}セーブを中断しました。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Saving was canceled."
  },
  {
   "id": "1744029_033",
@@ -436,10 +436,10 @@
   "size": 26,
   "jp": "{scale12}ロードを中断しました。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Loading was canceled."
  },
  {
   "id": "1744029_034",
@@ -449,10 +449,10 @@
   "size": 26,
   "jp": "{scale12}セーブに失敗しました。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Save failed."
  },
  {
   "id": "1744029_035",
@@ -462,10 +462,10 @@
   "size": 184,
   "jp": "{scale12}「ＳＮＫ　ＮｅｔＦｉｌｅ」をロードしています。{br}“PlayStation 2”本体の電源ＯＦＦ、リセット、{br}メモリーカード（PS2）やコントローラの抜き差しを{br}行わないでください。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Loading \"SNK NetFile\".{br}Do not turn off or reset the \"PlayStation 2\" console,{br}or insert or remove memory cards (PS2){br}or controllers."
  },
  {
   "id": "1744029_036",
@@ -475,10 +475,10 @@
   "size": 170,
   "jp": "{scale12}メモリーカード（PS2）には「ＳＮＫ　ＮｅｔＦｉｌｅ」{br}がありません。ロードする場合は{br}「ＳＮＫ　ＮｅｔＦｉｌｅ」が入ったメモリーカード（PS2）{br}を差してください。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}There is no \"SNK NetFile\"{br}on the memory card (PS2).{br}To load, insert a memory card (PS2){br}that contains \"SNK NetFile\"."
  },
  {
   "id": "1744029_037",
@@ -488,10 +488,10 @@
   "size": 46,
   "jp": "{scale12}「ＳＮＫ　ＮｅｔＦｉｌｅ」が壊れています。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The \"SNK NetFile\" is corrupted."
  },
  {
   "id": "1744029_038",
@@ -501,10 +501,10 @@
   "size": 222,
   "jp": "{scale12}「NEOGEO GAME」を開始すると保存されていない{br}ゲームデータが失われます。{br}ゲームデータを保存するには「OPTION」で「SAVE」を{br}行ってください。{br}{br}「NEOGEO GAME」を開始してもよろしいですか？",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}If you start \"NEOGEO GAME\", any unsaved game data{br}will be lost. To save your game data,{br}use \"SAVE\" in \"OPTION\".{br}{br}Is it OK to start \"NEOGEO GAME\"?"
  },
  {
   "id": "1744029_039",
@@ -514,10 +514,10 @@
   "size": 390,
   "jp": "{scale12}対応している接続機器が“PlayStation 2”本体に正しく{br}接続されていません。{br}ティンクルスタースプライツのネットワークモードを{br}プレイするには“PlayStation 2”本体の電源を切った{br}状態で“PlayStation 2”専用ネットワークアダプター{br}（Ethernet）（EXPANSION BAY タイプ/PC CARD タイプ）{br}を正しく接続し直す必要があります。{br}",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "tall",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}No supported network hardware is correctly{br}connected to the \"PlayStation 2\" console.{br}To play the network mode of Twinkle Star Sprites,{br}turn off the \"PlayStation 2\" console and reconnect{br}the Network Adaptor (Ethernet) (for \"PlayStation 2\"){br}(EXPANSION BAY type / PC CARD type) correctly."
  },
  {
   "id": "1744029_040",
@@ -527,10 +527,10 @@
   "size": 144,
   "jp": "{scale12}メモリーカード（PS2）が差されていません。{br}「ティンクルスタースプライツ」のゲームデータを保存す{br}るには３７ＫＢ以上の空き容量が必要です。",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}No memory card (PS2) is inserted.{br}At least 37 KB of free space is required to{br}save \"Twinkle Star Sprites\" game data."
  },
  {
   "id": "1744029_041",
@@ -540,10 +540,10 @@
   "size": 50,
   "jp": "{scale12}メモリーカード（PS2）が差されていません。{br}",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}No memory card (PS2) is inserted."
  },
  {
   "id": "1744029_042",
@@ -553,9 +553,9 @@
   "size": 132,
   "jp": "{scale12}メモリーカード（PS2）に「ティンクルスタースプライツ」{br}のゲームデータが見つかりました。{br}このゲームデータをロードしますか？{br}",
   "max": null,
-  "box": "mc_dialog",
-  "status": "todo",
+  "box": "card",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}\"Twinkle Star Sprites\" game data was found{br}on the memory card (PS2).{br}Do you want to load this game data?"
  }
 ]

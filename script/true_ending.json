@@ -59,10 +59,11 @@
   "size": 62,
   "jp": "{color3}{scale2}波動が膨張する！！{br}このままじゃ世界がバラバラになるぞ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}{scale2}The waves are swelling!!{br}At this rate, the world's gonna shatter!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1740726_005",
@@ -72,10 +73,11 @@
   "size": 40,
   "jp": "魔法で・・・{br}{scale3}魔法でおさえなきゃ！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "With magic...{br}{scale3}I've got to hold it back with magic!!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_006",
@@ -85,10 +87,11 @@
   "size": 42,
   "jp": "{color2}{scale2}みなさん！{br}タイムさんに魔力と・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale2}Everyone!{br}Send Time-san your magic, and...",
+  "speaker": ""
  },
  {
   "id": "1740726_007",
@@ -98,10 +101,11 @@
   "size": 30,
   "jp": "{color2}{scale2}澄んだ願いを送るのです！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale2}your purest wishes!",
+  "speaker": ""
  },
  {
   "id": "1740726_008",
@@ -111,10 +115,11 @@
   "size": 34,
   "jp": "あ、みんな・・{br}{scale2}ありがとう！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ah, everybody...{br}{scale2}Thank you!!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_009",
@@ -124,10 +129,11 @@
   "size": 34,
   "jp": "{color4}お・・俺は、魔力が使えないので",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}I... I can't use magic, so...",
+  "speaker": ""
  },
  {
   "id": "1740726_010",
@@ -137,10 +143,11 @@
   "size": 54,
   "jp": "{color4}{scale2}気合を送るぜ！！{br}{color4}{scale3}うおおおおぉぉぉぉぉ！！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale2}I'll send you my FIGHTING SPIRIT!!{br}{color4}{scale3}UWOOOOOOOOOOOOOH!!!",
+  "speaker": ""
  },
  {
   "id": "1740726_011",
@@ -150,10 +157,11 @@
   "size": 18,
   "jp": "{color9}{scale5}邪魔でしゅ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}{scale5}You're in the way, pleash!",
+  "speaker": ""
  },
  {
   "id": "1740726_012",
@@ -163,10 +171,11 @@
   "size": 14,
   "jp": "{color4}うう・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Urgh...",
+  "speaker": ""
  },
  {
   "id": "1740726_013",
@@ -176,10 +185,11 @@
   "size": 24,
   "jp": "{color7}す・・すごい波動だ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}Wh... What incredible waves!",
+  "speaker": ""
  },
  {
   "id": "1740726_014",
@@ -189,10 +199,11 @@
   "size": 68,
   "jp": "{color4}スター・ディストーション・・{br}俺たちで力を合わせてもダメなのか？",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Star Distortion...{br}Even all of us together can't stop it?",
+  "speaker": ""
  },
  {
   "id": "1740726_015",
@@ -202,10 +213,11 @@
   "size": 36,
   "jp": "{color9}{scale3}タイム！！{br}がんばるでしゅー！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}{scale3}Time!!{br}Do your besht!",
+  "speaker": ""
  },
  {
   "id": "1740726_016",
@@ -215,10 +227,11 @@
   "size": 68,
   "jp": "{color4}ワタシの予想では、{br}この波動は消滅しま{scale2}ス{scale0}　１たす３は{scale4}１３！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}By my predictions,{br}these waves will disapp{scale2}ear.{scale0} 1 plus 3 is {scale4}13!",
+  "speaker": ""
  },
  {
   "id": "1740726_017",
@@ -228,10 +241,11 @@
   "size": 44,
   "jp": "{scale5}{color2}そ{color3}の{color4}予{color2}測{color6}や{color7}め{color8}ろ～！！！！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale5}{color2}STOP {color3}PRE{color4}DIC{color2}TIN{color6}G TH{color7}AT!{color8}!!!!!",
+  "speaker": ""
  },
  {
   "id": "1740726_018",
@@ -241,10 +255,11 @@
   "size": 28,
   "jp": "{scale13}も・・・{scale0}もうダメ・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale13}I ca...{scale0} I can't hold on...",
+  "speaker": "Time"
  },
  {
   "id": "1740726_019",
@@ -254,10 +269,11 @@
   "size": 26,
   "jp": "{color7}{scale3}あきらめちゃ、ダメ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale3}No! Don't you give up!",
+  "speaker": ""
  },
  {
   "id": "1740726_020",
@@ -267,10 +283,11 @@
   "size": 38,
   "jp": "{color7}{scale3}私も手伝うわ、星の王女さん・・！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale3}I'll help you, Star Princess...!",
+  "speaker": ""
  },
  {
   "id": "1740726_021",
@@ -280,10 +297,11 @@
   "size": 20,
   "jp": "{scale3}あ・・あなたは？",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}Wh... Who are you?",
+  "speaker": "Time"
  },
  {
   "id": "1740726_022",
@@ -293,10 +311,11 @@
   "size": 56,
   "jp": "{color3}波動が・・・{br}スター・ディストーションが消えた・・！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}The waves...{br}The Star Distortion is gone...!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1740726_023",
@@ -306,10 +325,11 @@
   "size": 24,
   "jp": "や・・・{scale3}やったあ！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "W-We...{scale3} We did it!!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_024",
@@ -319,10 +339,11 @@
   "size": 30,
   "jp": "・・ありがとう！　みんな！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...Thank you! Everyone!!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_025",
@@ -332,10 +353,11 @@
   "size": 34,
   "jp": "ありがとう！{br}ス・・スプライツ？",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Thank you!{br}Are you... Sprites?",
+  "speaker": "Time"
  },
  {
   "id": "1740726_026",
@@ -345,10 +367,11 @@
   "size": 58,
   "jp": "{color2}いいえ・・{br}あの方は“スプライツ”ではありませんわ・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}No...{br}That was not \"Sprites\"...",
+  "speaker": ""
  },
  {
   "id": "1740726_027",
@@ -358,10 +381,11 @@
   "size": 46,
   "jp": "{color2}私たち、妖精族の先祖{br}“アルテア”様ですわ",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}She is the ancestor of us fairies...{br}Altea-sama.",
+  "speaker": ""
  },
  {
   "id": "1740726_028",
@@ -371,10 +395,11 @@
   "size": 72,
   "jp": "{color2}アルテア様は永きにわたって、{br}“スプライツ”として私たちに転生し・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}For ages upon ages, Altea-sama has been{br}reborn among us as \"Sprites\"...",
+  "speaker": ""
  },
  {
   "id": "1740726_029",
@@ -384,10 +409,11 @@
   "size": 54,
   "jp": "{color2}世界の危機のため、{br}力を貸してくださいましたが・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}lending us her strength whenever{br}the world was in danger...",
+  "speaker": ""
  },
  {
   "id": "1740726_030",
@@ -397,10 +423,11 @@
   "size": 44,
   "jp": "{color2}さすがに{br}限界がきてしまったんですの・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}but in the end,{br}even she reached her limit...",
+  "speaker": ""
  },
  {
   "id": "1740726_031",
@@ -410,10 +437,11 @@
   "size": 56,
   "jp": "{color2}そして、もう一回{br}妖精としての力を取り戻すために・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}And so, to regain her power{br}as a fairy once more...",
+  "speaker": ""
  },
  {
   "id": "1740726_032",
@@ -423,10 +451,11 @@
   "size": 54,
   "jp": "{color2}１０年前に{br}ある女の子に生まれ変わったんですの・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}she was reborn ten years ago{br}as a certain little girl...",
+  "speaker": ""
  },
  {
   "id": "1740726_033",
@@ -436,10 +465,11 @@
   "size": 44,
   "jp": "その女の子って、{br}ひょっとして・・・・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "That little girl...{br}You don't mean......",
+  "speaker": "Time"
  },
  {
   "id": "1740726_034",
@@ -449,10 +479,11 @@
   "size": 76,
   "jp": "{color2}いつかその日がくると、{br}自分に気づく時が来ると・・{br}思っていましたわ・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}I always knew that someday,{br}the time would come{br}when she'd realize who she is...",
+  "speaker": ""
  },
  {
   "id": "1740726_035",
@@ -462,10 +493,11 @@
   "size": 18,
   "jp": "ロードラン・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Load Ran...",
+  "speaker": "Time"
  },
  {
   "id": "1740726_036",
@@ -475,10 +507,11 @@
   "size": 28,
   "jp": "あ、あなたが ロードラン？",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A-Are you Load Ran?",
+  "speaker": "Time"
  },
  {
   "id": "1740726_037",
@@ -488,10 +521,11 @@
   "size": 52,
   "jp": "{color7}うん！　・・・あなたは？{br}すごいチカラだったよ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}Yup! ...And you are?{br}That was some amazing power!",
+  "speaker": ""
  },
  {
   "id": "1740726_038",
@@ -501,10 +535,11 @@
   "size": 42,
   "jp": "{scale2}わたしタイム！{br}タイム・バターミット！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale2}I'm Time!{br}Time Buttermit!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_039",
@@ -514,10 +549,11 @@
   "size": 42,
   "jp": "あなたと、{br}トモダチになりたかったんだ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I've always wanted{br}to be friends with you!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_040",
@@ -527,10 +563,11 @@
   "size": 26,
   "jp": "トモダチになってくれる？",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Will you be my friend?",
+  "speaker": "Time"
  },
  {
   "id": "1740726_041",
@@ -540,10 +577,11 @@
   "size": 16,
   "jp": "{color7}{scale3}もちろん！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale3}Of course!",
+  "speaker": ""
  },
  {
   "id": "1740726_042",
@@ -553,10 +591,11 @@
   "size": 26,
   "jp": "{color2}今わかったのです・・{br}",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Now I understand...",
+  "speaker": ""
  },
  {
   "id": "1740726_043",
@@ -566,10 +605,11 @@
   "size": 64,
   "jp": "{color2}ティンクルスターは{br}“人々の欲望を生んでいる”のではなく・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}The Twinkle Star was never{br}\"giving birth to people's desires\"...",
+  "speaker": ""
  },
  {
   "id": "1740726_044",
@@ -579,10 +619,11 @@
   "size": 50,
   "jp": "{color2}“欲望を押さえる”役割を{br}していたのですね・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Its role was{br}to \"hold those desires back\"...",
+  "speaker": ""
  },
  {
   "id": "1740726_045",
@@ -592,10 +633,11 @@
   "size": 70,
   "jp": "{color6}・・だとしたら{br}私は皆に対し、{br}いったい何というバカなことを・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}...If that is so,{br}then what a foolish thing...{br}have I done to everyone...",
+  "speaker": "Mikoto"
  },
  {
   "id": "1740726_046",
@@ -605,10 +647,11 @@
   "size": 52,
   "jp": "{color6}願い星を作った方に、{br}なんと、お詫びをしたら・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}How can I ever apologize{br}to the one who made the wishing star...",
+  "speaker": "Mikoto"
  },
  {
   "id": "1740726_047",
@@ -618,10 +661,11 @@
   "size": 16,
   "jp": "別に いーよ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Eh, don't worry about it!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_048",
@@ -631,10 +675,11 @@
   "size": 10,
   "jp": "{color6}{scale5}！？",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}{scale5}!?",
+  "speaker": "Mikoto"
  },
  {
   "id": "1740726_049",
@@ -644,10 +689,11 @@
   "size": 64,
   "jp": "{color3}タイムは、ティンクルスターを作った、{br}ティンクルスター人・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Time here comes from the Twinkle Star.{br}She's the one who made it...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1740726_050",
@@ -657,10 +703,11 @@
   "size": 70,
   "jp": "{color3}星の王女様（La Petite Princesse）{br}・・なのさ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}The Star Princess,{br}\"La Petite Princesse\"...{br}That's who she is!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1740726_051",
@@ -670,10 +717,11 @@
   "size": 10,
   "jp": "{color6}{scale5}！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}{scale5}!!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1740726_052",
@@ -683,10 +731,11 @@
   "size": 34,
   "jp": "{color6}{scale2}ははー！{br}それとは知らずに！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}{scale2}Ahhh!{br}I had no idea! Forgive me!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1740726_053",
@@ -696,10 +745,11 @@
   "size": 60,
   "jp": "この星は・・　いい人たちが・・{br}ううん、悪い人たちだって！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "This star is full... of good people...{br}no, the bad people count, too!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_054",
@@ -709,10 +759,11 @@
   "size": 54,
   "jp": "いろんな世界の・・{br}いろんな人たちが持つ“夢”を・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "All kinds of people{br}in all kinds of worlds have \"dreams\"...",
+  "speaker": "Time"
  },
  {
   "id": "1740726_055",
@@ -722,10 +773,11 @@
   "size": 38,
   "jp": "その夢に向かって、{br}がんばるのを・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "And while they're working hard{br}to reach those dreams...",
+  "speaker": "Time"
  },
  {
   "id": "1740726_056",
@@ -735,10 +787,11 @@
   "size": 70,
   "jp": "・・ほんのちょっぴりだけ、{br}後押しできればと思って{br}作ったんだ・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...I wanted to give them a push,{br}just a teeny-tiny one.{br}That's why I made it...",
+  "speaker": "Time"
  },
  {
   "id": "1740726_057",
@@ -748,10 +801,11 @@
   "size": 56,
   "jp": "{color7}しかし・・{br}世界こそバラバラには、ならなかったが・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}Still...{br}The world may not have shattered...",
+  "speaker": ""
  },
  {
   "id": "1740726_058",
@@ -761,10 +815,11 @@
   "size": 52,
   "jp": "{color4}いろんな世界に{br}波動の悪影響が出たみたいだな・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}but those waves did a number{br}on all sorts of worlds...",
+  "speaker": ""
  },
  {
   "id": "1740726_059",
@@ -774,10 +829,11 @@
   "size": 74,
   "jp": "{color2}こんなコトがあって なんだけど・・{br}いま、ティンクルスターがあればね～",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}I know it's a bad time to say it, but...{br}if only we had the Twinkle Star now...",
+  "speaker": ""
  },
  {
   "id": "1740726_060",
@@ -787,10 +843,11 @@
   "size": 30,
   "jp": "{scale3}大丈夫！タイムにおまかせ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}No problem! Leave it to Time!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_061",
@@ -800,10 +857,11 @@
   "size": 62,
   "jp": "{color3}おい タイム！{br}オマエ・・これ以上魔力を使うと、体が・・！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Hey, Time!{br}If you... use any more magic, your body...!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1740726_062",
@@ -813,10 +871,11 @@
   "size": 44,
   "jp": "{scale3}・・力が！{br}力が湧いてきたでええええ！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}...The power!{br}Hoo boy, I'm feelin' the powerrr!!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_063",
@@ -826,10 +885,11 @@
   "size": 36,
   "jp": "{scale3}ティンクルスター復活やでえ～！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}The Twinkle Star is back{br}in business, folks!!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_064",
@@ -839,10 +899,11 @@
   "size": 56,
   "jp": "{scale3}暗黒、崩壊、異常{br}全て大サービスで元に戻したる～！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}Darkness, destruction, disorder...{br}Everything must go! Back to normal!!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_065",
@@ -852,10 +913,11 @@
   "size": 34,
   "jp": "{scale5}平和よ、かえってこーーーい！！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale5}Peace, come on hoooome!!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_066",
@@ -865,10 +927,11 @@
   "size": 76,
   "jp": "{color2}あ～あぁ・・{br}平和でも・・つまらない日常に逆戻りかぁ{br}ガビーンって感じ～",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Awww...{br}Peace is nice, but it's back to boring old{br}everyday life... Talk about a KA-BUMMER...",
+  "speaker": ""
  },
  {
   "id": "1740726_067",
@@ -878,10 +941,11 @@
   "size": 52,
   "jp": "{color4}そんなことないです・・{br}平和って・・ステキです！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}That's not true at all...{br}Peace is... a wonderful thing!",
+  "speaker": ""
  },
  {
   "id": "1740726_068",
@@ -891,10 +955,11 @@
   "size": 34,
   "jp": "{color2}ラン・・{br}心配しましたわ・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Ran...{br}I was so worried...",
+  "speaker": ""
  },
  {
   "id": "1740726_069",
@@ -904,10 +969,11 @@
   "size": 10,
   "jp": "{color7}ママ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}Mama!",
+  "speaker": ""
  },
  {
   "id": "1740726_070",
@@ -917,10 +983,11 @@
   "size": 50,
   "jp": "{color7}・・これからも・・{br}ママって呼んでもいいよね？",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}...From now on...{br}can I still call you Mama?",
+  "speaker": ""
  },
  {
   "id": "1740726_071",
@@ -930,10 +997,11 @@
   "size": 24,
   "jp": "{color2}もちろんですわ・・！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}But of course...!",
+  "speaker": ""
  },
  {
   "id": "1740726_072",
@@ -943,10 +1011,11 @@
   "size": 58,
   "jp": "{color2}どんな存在でも・・{br}あなたは、私の大事な娘ですもの・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}No matter what you are...{br}you are my precious daughter...",
+  "speaker": ""
  },
  {
   "id": "1740726_073",
@@ -956,10 +1025,11 @@
   "size": 14,
   "jp": "{color7}{scale3}ママ～！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale3}Mamaaa!",
+  "speaker": ""
  },
  {
   "id": "1740726_074",
@@ -969,10 +1039,11 @@
   "size": 58,
   "jp": "{color4}{scale3}くう～！感動だ～っ！{scale0}{br}これは魔界王に報告しないと！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}*sob* I'm so moooved!{scale0}{br}I've got to report this to the Demon King!",
+  "speaker": ""
  },
  {
   "id": "1740726_075",
@@ -982,10 +1053,11 @@
   "size": 50,
   "jp": "{color8}そういえば・・{br}タイムはドコに行ったんだモン？",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}Hey...{br}where did Time go, where?",
+  "speaker": ""
  },
  {
   "id": "1740726_076",
@@ -995,10 +1067,11 @@
   "size": 28,
   "jp": "{color4}今回の大功労者なのに・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}And after saving us all, too...",
+  "speaker": ""
  },
  {
   "id": "1740726_077",
@@ -1008,10 +1081,11 @@
   "size": 60,
   "jp": "{color2}星の王女様は・・{br}星の世界へ、お帰りになったんですわ・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}The Star Princess...{br}has returned to the world of stars...",
+  "speaker": ""
  },
  {
   "id": "1740726_078",
@@ -1021,10 +1095,11 @@
   "size": 48,
   "jp": "{color7}星の王女・・・{scale3}ううん！{br}わたしのともだち！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}The Star Princess...{scale3} No!{br}My friend!",
+  "speaker": ""
  },
  {
   "id": "1740726_079",
@@ -1034,10 +1109,11 @@
   "size": 36,
   "jp": "{color7}{scale3}タイム・・{br}絶対に忘れないよ！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale3}Time...{br}I'll never, ever forget you!",
+  "speaker": ""
  },
  {
   "id": "1740726_080",
@@ -1047,10 +1123,11 @@
   "size": 66,
   "jp": "{color3}まったく、しょうがないなタイムは～{br}魔力を全部使っちまって・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Honestly, Time, you're hopeless!{br}You went and used up all your magic...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1740726_081",
@@ -1060,10 +1137,11 @@
   "size": 38,
   "jp": "{color3}元の姿に、戻っちまったじゃんか・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}And now you're back{br}to your old form...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1740726_082",
@@ -1073,10 +1151,11 @@
   "size": 48,
   "jp": "いいってこと！{br}トモダチもたくさんできたしね！",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It's all good!{br}I made lots of friends, too!",
+  "speaker": "Time"
  },
  {
   "id": "1740726_083",
@@ -1086,10 +1165,11 @@
   "size": 60,
   "jp": "・・ねえ、パウンドドック・・・{br}またこの世界に来たいな・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...Hey, Pound Dog...{br}I'd like to come to this world again...",
+  "speaker": "Time"
  },
  {
   "id": "1740726_084",
@@ -1099,10 +1179,11 @@
   "size": 78,
   "jp": "夢も希望も・・　良い心も悪い心も・・{br}なんでもある、このすてきな世界に・・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Dreams and hopes... good hearts and bad...{br}This wonderful world has it all...",
+  "speaker": "Time"
  },
  {
   "id": "1740726_085",
@@ -1112,10 +1193,11 @@
   "size": 130,
   "jp": "{color1}この世界に伝わる・・{br}伝説の星“ティンクルスター”{br}{br}この星を手に入れたものは、{br}どんな願いでも、かなえられると言われています",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "epilogue",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}The legendary star of this world,{br}the \"Twinkle Star\"...{br}{br}They say that whoever obtains it{br}will have any wish they make granted.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740726_086",
@@ -1125,9 +1207,10 @@
   "size": 140,
   "jp": "{color1}きらめく星、ティンクルスター・・{br}{br}それは・・{br}誰もが持っている「夢のきらめき」の{br}ほんの小さなひとカケラのことなのかも{br}知れません・・",
   "max": null,
-  "box": "true_ending",
-  "status": "todo",
+  "box": "epilogue",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}The shining Twinkle Star...{br}{br}Perhaps it is...{br}just one tiny little fragment{br}of the \"glimmer of dreams\"{br}that everybody carries inside...",
+  "speaker": "Narrator"
  }
 ]

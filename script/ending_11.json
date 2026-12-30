@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743677_005",
@@ -72,10 +72,10 @@
   "size": 64,
   "jp": "{color1}ソワン姉さん、やりましたね{br}なにか願いをかなえたらどうです？",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Sister Sowan, we did it!{br}Why don't you make a wish?"
  },
  {
   "id": "1743677_006",
@@ -85,10 +85,10 @@
   "size": 102,
   "jp": "{color1}なーに言ってるのよマルゥ{br}あんた願い事があったでしょ？{br}ババーンと大サービスで{br}ゆ・ず・る・わ・よ",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}What are you saying, Maru?{br}You had a wish, right?{br}KAPOW, special offer just for you!{br}It's... all... yours!"
  },
  {
   "id": "1743677_007",
@@ -98,10 +98,10 @@
   "size": 22,
   "jp": "{color1}ソワン姉さん・・・",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Sister Sowan..."
  },
  {
   "id": "1743677_008",
@@ -111,10 +111,10 @@
   "size": 88,
   "jp": "{color1}ぼく・・怖がりだし、小さいし・・{br}・・ソワン姉さんも守ってやれない{br}情けない天使です",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I'm... a scaredy-cat, and small...{br}...and I can't even protect you,{br}Sister Sowan. I'm a pathetic angel."
  },
  {
   "id": "1743677_009",
@@ -124,10 +124,10 @@
   "size": 32,
   "jp": "{color1}悪魔じゃなかったっけ・・・？",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Weren't you a demon...?"
  },
  {
   "id": "1743677_010",
@@ -137,10 +137,10 @@
   "size": 44,
   "jp": "{color1}だから・・・{br}立派なおとなになりたいです",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}So...{br}I want to be a fine grown-up!"
  },
  {
   "id": "1743677_011",
@@ -150,10 +150,10 @@
   "size": 56,
   "jp": "{color1}わかったで！かなえまひょ！{br}立派なおとなになーれ～！",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}You got it! Comin' right up!{br}Become a fine grown-uuup!"
  },
  {
   "id": "1743677_012",
@@ -163,10 +163,10 @@
   "size": 62,
   "jp": "{color1}グワオオォォォ！{br}おれは、あーくーまーだー！{br}モンギャー！",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}GROOOAAAR!{br}I'm... a... DEEEMON!{br}RAAAWR!"
  },
  {
   "id": "1743677_013",
@@ -176,10 +176,10 @@
   "size": 84,
   "jp": "{color1}ギャガーン！{br}やっぱり“立派なおとなの悪魔”に{br}なったみたいね、かっこいい・・・",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}KABOOOM!{br}Looks like you turned into a \"fine{br}grown-up demon\"... How dreamy..."
  },
  {
   "id": "1743677_014",
@@ -189,9 +189,9 @@
   "size": 42,
   "jp": "{color1}ひーん{br}もーどーしーてーくーだーさーい",
   "max": null,
-  "box": "ending_11",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Waaah!{br}Pleeease... turn... me... baaack!"
  }
 ]

@@ -59,10 +59,11 @@
   "size": 40,
   "jp": "綺麗なところだね～{br}このまま泳げそう！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "It's so beautiful!{br}Makes you wanna jump right in!",
+  "speaker": "Time"
  },
  {
   "id": "1737383_005",
@@ -72,10 +73,11 @@
   "size": 50,
   "jp": "{color3}{scale3}コラ！{scale1}水をかけるな！{br}しけるじゃねーか！！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}{scale3}Hey! {scale1}Quit splashing me!{br}I'll get soggy!!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1737383_006",
@@ -85,10 +87,11 @@
   "size": 38,
   "jp": "{color4}ラン・・？{br}そこにいるのはラン！？",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Ran...?{br}Is that you, Ran!?",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_007",
@@ -98,10 +101,11 @@
   "size": 42,
   "jp": "{color4}あら、人違いだったわ・・{br}{scale13}ふう・・・",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Oh, I had the wrong girl...{br}{scale13}Haah...",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_008",
@@ -111,10 +115,11 @@
   "size": 58,
   "jp": "ラン？　ひょっとしてあなた・・{br}ロードランを知ってるの？",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ran? Wait, do you...{br}know Load Ran?",
+  "speaker": "Time"
  },
  {
   "id": "1737383_009",
@@ -124,10 +129,11 @@
   "size": 74,
   "jp": "{color4}知ってるもなにも・・{br}妖精族とわたしたち龍族は、{br}昔から敵どうしなの！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Do I know her?{br}The fairies and us dragons...{br}have been enemies for ages!",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_010",
@@ -137,10 +143,11 @@
   "size": 44,
   "jp": "{color4}それなのに、{br}突然いなくなっちゃって・・",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}And then she just goes{br}and vanishes on me...",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_011",
@@ -150,10 +157,11 @@
   "size": 52,
   "jp": "{color4}全く人騒がせなんだから！！{br}はやく探さないと・・",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Honestly, she's such a nuisance!!{br}I've got to hurry up and find her...",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_012",
@@ -163,10 +171,11 @@
   "size": 54,
   "jp": "心配なんだ・・{br}あなた、ロードランが大好きなんだね！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You're worried about her...{br}You really love Load Ran, don't you!",
+  "speaker": "Time"
  },
  {
   "id": "1737383_013",
@@ -176,10 +185,11 @@
   "size": 86,
   "jp": "{color4}なななな・・！{br}{scale3}もう！{scale0}なに言ってるのよ！！{br}ライバルだからに決まってるでしょ！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Wh-Wh-Wha...!{br}{scale3}Hey! {scale0}What are you saying!?{br}It's only because we're rivals!",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_014",
@@ -189,10 +199,11 @@
   "size": 22,
   "jp": "{color8}ピーピー！ピッピ！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}Pip pip! Pippip!",
+  "speaker": "Drapy"
  },
  {
   "id": "1737383_015",
@@ -202,10 +213,11 @@
   "size": 18,
   "jp": "{color4}そ・・そうね！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}R-Right...!",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_016",
@@ -215,10 +227,11 @@
   "size": 74,
   "jp": "{color4}あなたひょっとして・・わたしみたいに、{br}ランと勝負したいんじゃないの？",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Wait, don't tell me you...{br}want to battle Ran, too, just like me?",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_017",
@@ -228,10 +241,11 @@
   "size": 44,
   "jp": "{color4}そーは行かないわー！{br}ランは私のもの！！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Well, forget it!{br}Ran is mine!!",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_018",
@@ -241,10 +255,11 @@
   "size": 36,
   "jp": "{color4}{scale3}ダ・レ・に・も　渡さないわ！！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}NO... ONE... ELSE... can have her!!",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_019",
@@ -254,10 +269,11 @@
   "size": 36,
   "jp": "{scale3}やっぱり～、うひゅひゅひゅひゅ～",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}I knew it! Eheheheheh!",
+  "speaker": "Time"
  },
  {
   "id": "1737383_020",
@@ -267,10 +283,11 @@
   "size": 44,
   "jp": "{color3}なんだタイム、{br}そういうの好きなのかよ～",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}What, Time,{br}you're into that sort of thing?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1737383_021",
@@ -280,10 +297,11 @@
   "size": 30,
   "jp": "{color4}{scale5}だ～！ なんなのよ～！！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale5}Aaargh! What's with you two!?",
+  "speaker": "Really Till"
  },
  {
   "id": "1737383_022",
@@ -293,9 +311,10 @@
   "size": 64,
   "jp": "{color4}{scale3}違うったら違うわよ！！{scale0}{br}と、いうわけで・・・{scale5}勝負よ！！",
   "max": null,
-  "box": "story_ch10",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}I said it's NOT like that!!{scale0}{br}And so...{scale5} we fight!!",
+  "speaker": "Really Till"
  }
 ]

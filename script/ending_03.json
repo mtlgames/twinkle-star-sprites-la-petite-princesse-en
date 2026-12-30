@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743115_005",
@@ -72,10 +72,10 @@
   "size": 78,
   "jp": "{color1}・・・とは言ったものの{br}ワテを作ったお方に{br}願いをかなえるもなにもないがな",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...Is what I'd usually say, but how{br}am I s'posed to grant a wish{br}for the one who made me?"
  },
  {
   "id": "1743115_006",
@@ -85,10 +85,10 @@
   "size": 32,
   "jp": "{color1}うーん、まさしくそうなるる～",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Hmmm, you've got a point-oint-oint~"
  },
  {
   "id": "1743115_007",
@@ -98,10 +98,10 @@
   "size": 36,
   "jp": "{color1}この旅、かんっぺきに“無駄”だな",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}This whole trip was{br}a complete and utter \"waste.\""
  },
  {
   "id": "1743115_008",
@@ -111,10 +111,10 @@
   "size": 50,
   "jp": "{color1}そうだ、ここまでつきあってくれた{br}そこのあなた",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I know! You over there,{br}who stuck with us all this way!"
  },
  {
   "id": "1743115_009",
@@ -124,10 +124,10 @@
   "size": 28,
   "jp": "{color1}なにか願い事、夢はない？",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Don't you have a wish, or a dream?"
  },
  {
   "id": "1743115_010",
@@ -137,10 +137,10 @@
   "size": 56,
   "jp": "{color1}お礼にタイムが{br}かなえてあげる{scale11}る{scale12}る{scale13}る{scale14}る{scale0}～！",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}To thank you, Time will make it{br}come true{scale11}-oo{scale12}-oo{scale13}-oo{scale14}-oo{scale0}~!"
  },
  {
   "id": "1743115_011",
@@ -150,10 +150,10 @@
   "size": 26,
   "jp": "{color1}あれ・・・真っ白・・・",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Huh... It's all white..."
  },
  {
   "id": "1743115_012",
@@ -163,10 +163,10 @@
   "size": 102,
   "jp": "{color1}もともと他人の夢はこっちからじゃ{br}見えないし、若い子はこれから“夢”{br}を作るんだから、まだ白いのさ",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}You can't see other folks' dreams{br}from here, and young people are only{br}just starting on their \"dreams,\"{br}so it's still blank."
  },
  {
   "id": "1743115_013",
@@ -176,10 +176,10 @@
   "size": 26,
   "jp": "{color1}そっか、そうなんだ～！",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oh, I see! So that's it!"
  },
  {
   "id": "1743115_014",
@@ -189,10 +189,10 @@
   "size": 106,
   "jp": "{color1}でも、今あなたが見た“夢”は{br}とーっても大事なものなの{br}ずーっと大事にしてね！{br}タイムも応援してるよ！",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}But the \"dream\" you saw just now{br}is a very, very precious thing.{br}Take good care of it, always!{br}Time's cheering for you, too!"
  },
  {
   "id": "1743115_015",
@@ -202,10 +202,10 @@
   "size": 28,
   "jp": "{color1}・・・・・・・・・・・・",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}............"
  },
  {
   "id": "1743115_016",
@@ -215,10 +215,10 @@
   "size": 30,
   "jp": "{color1}ちょっと・・くさいな・・・",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}That was a little... cheesy..."
  },
  {
   "id": "1743115_017",
@@ -228,9 +228,9 @@
   "size": 14,
   "jp": "{color1}えへっ・・",
   "max": null,
-  "box": "ending_03",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Eheh..."
  }
 ]

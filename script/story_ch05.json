@@ -59,10 +59,11 @@
   "size": 68,
   "jp": "{color3}いよいよスター・ディストーションの影響が{br}大きくなってきたな・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}The Star Distortion's effects{br}are really starting to show...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1733731_005",
@@ -72,10 +73,11 @@
   "size": 24,
   "jp": "いそがないとね！・・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Then we'd better hurry!...",
+  "speaker": "Time"
  },
  {
   "id": "1733731_006",
@@ -85,10 +87,11 @@
   "size": 6,
   "jp": "お？",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Huh?",
+  "speaker": "Time"
  },
  {
   "id": "1733731_007",
@@ -98,10 +101,11 @@
   "size": 60,
   "jp": "ここが天使界・・・？{br}すごい建物がいっぱいあるあるあるる～",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Is this the angel world...?{br}There are tons of amazing buildings-ings-ings!",
+  "speaker": "Time"
  },
  {
   "id": "1733731_008",
@@ -111,10 +115,11 @@
   "size": 36,
   "jp": "{color3}そうか？{br}たいしたことないな・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}You think so?{br}They don't look like much...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1733731_009",
@@ -124,10 +129,11 @@
   "size": 56,
   "jp": "{color3}こんなのオレには{br}ちっちゃな小屋にしか見えないがね！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}To me, they look like nothing{br}but itty-bitty shacks!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1733731_010",
@@ -137,10 +143,11 @@
   "size": 12,
   "jp": "・・・・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": ".....",
+  "speaker": "Time"
  },
  {
   "id": "1733731_011",
@@ -150,10 +157,11 @@
   "size": 12,
   "jp": "{scale5}お漬物？",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale5}Pickles?",
+  "speaker": "Time"
  },
  {
   "id": "1733731_012",
@@ -163,10 +171,11 @@
   "size": 22,
   "jp": "{color2}{scale5}ずるぅうううっ！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale5}Whoooooooops!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_013",
@@ -176,10 +185,11 @@
   "size": 66,
   "jp": "{color2}あいたたた・・・もう！{br}せっかくシャキっとかっこつけたのにー！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Owowow... Oh, come on!{br}And after I struck such a crisp pose!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_014",
@@ -189,10 +199,11 @@
   "size": 12,
   "jp": "{color2}{scale3}は！！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}Ah!!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_015",
@@ -202,10 +213,11 @@
   "size": 36,
   "jp": "{color2}で・・・{br}では、あらたまって・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}A-Ahem...{br}Let's take it from the top...",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_016",
@@ -215,10 +227,11 @@
   "size": 20,
   "jp": "{color2}{scale3}ほら！マルゥ！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}Come on! Maru!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_017",
@@ -228,10 +241,11 @@
   "size": 62,
   "jp": "{color2}{scale3}ジャジャーンと登場！！{br}天使族のソワンと！{scale13}・・・ほら！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}Ta-daaah! Here we are!!{br}I'm the angel Sowan, and!{scale13} ...Go on!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_018",
@@ -241,10 +255,11 @@
   "size": 74,
   "jp": "{color4}双子の弟　マルゥ・・です・・{br}{scale12}・・ふぐぐう・・みっともないです・・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Her twin brother, Maru... here, ma'am...{br}{scale12}...Sniffle... This is so embarrassing...",
+  "speaker": "Maru"
  },
  {
   "id": "1733731_019",
@@ -254,10 +269,11 @@
   "size": 48,
   "jp": "{scale3}こんにちわー{br}{scale0}なんだか不思議な人たちだね！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}Hellooo!{br}{scale0}You two are kinda strange!",
+  "speaker": "Time"
  },
  {
   "id": "1733731_020",
@@ -267,10 +283,11 @@
   "size": 26,
   "jp": "{color3}ふむ・・天使族の双子か",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Hmm... angel twins, huh?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1733731_021",
@@ -280,10 +297,11 @@
   "size": 48,
   "jp": "{color3}そういや、{br}不思議な話を聞いたことあるな・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Come to think of it,{br}I've heard a strange story...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1733731_022",
@@ -293,10 +311,11 @@
   "size": 46,
   "jp": "{color3}天使族の双子で{br}悪魔の子が生まれたって・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}About a pair of angel twins,{br}where one was born a demon...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1733731_023",
@@ -306,10 +325,11 @@
   "size": 74,
   "jp": "{color3}で・・天使は暴れん坊で{br}悪魔のほうがいいやつらしいんだよ！{br}ヒャヒャ！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}And... they say the angel's a hellion,{br}and the demon's the nice one!{br}Hya ha!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1733731_024",
@@ -319,10 +339,11 @@
   "size": 22,
   "jp": "{color2}{scale3}ウラア！！！！{br}",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}WHAT WAS THAT!?",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_025",
@@ -332,10 +353,11 @@
   "size": 50,
   "jp": "{color2}人・・じゃなくて{br}天使の噂を勝手にするなあ！{br}",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Don't go gossiping about people...{br}I mean, about angels!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_026",
@@ -345,10 +367,11 @@
   "size": 34,
   "jp": "{color2}しかも{scale3}ゲラッ{scale0}と笑うなあ！！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}And don't go{scale3} GYAHAHA{scale0} about it, either!!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_027",
@@ -358,10 +381,11 @@
   "size": 22,
   "jp": "{color2}・・・まあいいわ{br}",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}...Well, whatever.",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_028",
@@ -371,10 +395,11 @@
   "size": 56,
   "jp": "{color2}まずは、そこの不法侵入者を{br}{scale3}ババン{scale0}と退治して・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}First, we go{scale3} KAPOW{scale0}{br}and exterminate these trespassers...",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_029",
@@ -384,10 +409,11 @@
   "size": 50,
   "jp": "{color2}{scale3}ガガン{scale0}と{br}天使ポイントを貯めるのが先決ね！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}KABOOM!{scale0}{br}Racking up Angel Points comes first!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_030",
@@ -397,10 +423,11 @@
   "size": 70,
   "jp": "{color4}ソワン・・僕はそんなことで{br}立派な天使になれるなんて思わないです！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Sowan... I'm afraid I don't believe{br}that will make us proper angels!",
+  "speaker": "Maru"
  },
  {
   "id": "1733731_031",
@@ -410,10 +437,11 @@
   "size": 50,
   "jp": "{color4}僕にはわかります・・{br}この方々は悪くないです！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}I can tell...{br}These people aren't bad!",
+  "speaker": "Maru"
  },
  {
   "id": "1733731_032",
@@ -423,10 +451,11 @@
   "size": 54,
   "jp": "{color2}・・・・うっるさいわねぇ～！！{br}{scale13}こうなったら・・",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}....Oh, shut uuuup!!{br}{scale13}If that's how it is...",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_033",
@@ -436,10 +465,11 @@
   "size": 36,
   "jp": "{color2}この・・{br}{scale3}悪魔！！ニセ天使！！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}You...{br}{scale3}demon!! You fake angel!!",
+  "speaker": "Sowan"
  },
  {
   "id": "1733731_034",
@@ -449,10 +479,11 @@
   "size": 14,
   "jp": "{color6}・・むが！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}...Grk!",
+  "speaker": "Maru (demon)"
  },
  {
   "id": "1733731_035",
@@ -462,10 +493,11 @@
   "size": 56,
   "jp": "{color4}{scale13}ぼ・・{scale0}　{color6}いや、オレを・・{br}{scale3}悪魔と呼ぶなァ！{br}",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale13}I... {scale0}{color6}No... Nobody...{br}{scale3}calls ME a DEMON!",
+  "speaker": "Maru"
  },
  {
   "id": "1733731_036",
@@ -475,10 +507,11 @@
   "size": 22,
   "jp": "{color6}{scale5}グガアアアア！！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}{scale5}GRAAAAAAAH!!",
+  "speaker": "Maru (demon)"
  },
  {
   "id": "1733731_037",
@@ -488,10 +521,11 @@
   "size": 30,
   "jp": "{scale2}うわー！{br}悪魔化したぁ！！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale2}Whoa!{br}He turned into a demon!!",
+  "speaker": "Time"
  },
  {
   "id": "1733731_038",
@@ -501,9 +535,10 @@
   "size": 62,
   "jp": "{color2}これで、うむを言わさず{br}{scale3}ダダン{scale0}と戦闘にはいるってワケ！",
   "max": null,
-  "box": "story_ch05",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}And now, like it or not,{br}{scale3}KABLAM{scale0}, it's time to fight!",
+  "speaker": "Sowan"
  }
 ]

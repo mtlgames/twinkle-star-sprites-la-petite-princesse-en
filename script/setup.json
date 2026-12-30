@@ -7,8 +7,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n\"PlayStation BB Unit\"がフォーマットされていません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1573732
@@ -17,7 +17,7 @@
    "1641": 3437144,
    "13196": 3436760
   },
-  "en": ""
+  "en": "Error\nOK\n\"PlayStation BB Unit\" is not\nformatted."
  },
  {
   "id": "setup_1803b8",
@@ -27,8 +27,8 @@
   "prefix": "",
   "jp": "コピーが完了するまでメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573724,
@@ -38,7 +38,7 @@
    "1641": 3437224,
    "13196": 3436840
   },
-  "en": ""
+  "en": "Do not remove the memory card (PS2) until copying is complete."
  },
  {
   "id": "setup_180418",
@@ -49,7 +49,7 @@
   "jp": "コピー元を選択してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573708
@@ -58,7 +58,7 @@
    "1641": 3437320,
    "13196": 3436936
   },
-  "en": ""
+  "en": "Select the copy source."
  },
  {
   "id": "setup_180448",
@@ -69,7 +69,7 @@
   "jp": "コピー元選択",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573704
@@ -78,7 +78,7 @@
    "1641": 3437368,
    "13196": 3436984
   },
-  "en": ""
+  "en": "Select Copy Source"
  },
  {
   "id": "setup_180460",
@@ -88,8 +88,8 @@
   "prefix": "",
   "jp": "メモリーカード(PS2)に保存されている\"あなたのネットワーク設定ファイル\"全体を別のメモリーカード(PS2)にコピーします。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573700
@@ -98,7 +98,7 @@
    "1641": 3437392,
    "13196": 3437008
   },
-  "en": ""
+  "en": "Copies all of \"Your Network Configuration file\" on the memory card (PS2) to another memory card (PS2)."
  },
  {
   "id": "setup_180508",
@@ -108,8 +108,8 @@
   "prefix": "",
   "jp": "メモリーカード(PS2)に保存されている\"あなたのネットワーク設定ファイル\"全体を別のメモリーカード(PS2)にコピーします。\"PlayStation BB Unit\"からはコピーできません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573692
@@ -118,7 +118,7 @@
    "1641": 3437560,
    "13196": 3437176
   },
-  "en": ""
+  "en": "Copies all of \"Your Network Configuration file\" on the memory card (PS2) to another memory card (PS2). Copying from the \"PlayStation BB Unit\" is not possible."
  },
  {
   "id": "setup_1805e8",
@@ -128,8 +128,8 @@
   "prefix": "",
   "jp": "\"PlayStation BB Navigator\"のネットワーク設定を基に自動設定を行います。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573688,
@@ -139,7 +139,7 @@
    "1641": 3437784,
    "13196": 3437400
   },
-  "en": ""
+  "en": "Performs automatic setup based on the \"PlayStation BB Navigator\" network settings."
  },
  {
   "id": "setup_180648",
@@ -150,7 +150,7 @@
   "jp": "バックアップ",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573684
@@ -159,7 +159,7 @@
    "1641": 3437880,
    "13196": 3437496
   },
-  "en": ""
+  "en": "Backup"
  },
  {
   "id": "setup_180660",
@@ -170,7 +170,7 @@
   "jp": "自動設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573680
@@ -179,7 +179,7 @@
    "1641": 3437904,
    "13196": 3437520
   },
-  "en": ""
+  "en": "Auto Setup"
  },
  {
   "id": "setup_180670",
@@ -190,7 +190,7 @@
   "jp": "オプションメニュー",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573676
@@ -199,7 +199,7 @@
    "1641": 3437920,
    "13196": 3437536
   },
-  "en": ""
+  "en": "Options Menu"
  },
  {
   "id": "setup_180690",
@@ -210,7 +210,7 @@
   "jp": "接続テストを開始します。%sボタンを押してくだ",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573664
@@ -219,7 +219,7 @@
    "1641": 3437952,
    "13196": 3437568
   },
-  "en": ""
+  "en": "Press %s to start the test"
  },
  {
   "id": "setup_1806d8",
@@ -230,7 +230,7 @@
   "jp": "接続テストの開始",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573660
@@ -239,7 +239,7 @@
    "1641": 3438024,
    "13196": 3437640
   },
-  "en": ""
+  "en": "Start Connection Test"
  },
  {
   "id": "setup_1806f8",
@@ -250,7 +250,7 @@
   "jp": "接続機器の動作モード",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573652
@@ -259,7 +259,7 @@
    "1641": 3438056,
    "13196": 3437672
   },
-  "en": ""
+  "en": "Hardware Operating Mode"
  },
  {
   "id": "setup_180718",
@@ -270,7 +270,7 @@
   "jp": "DNSサーバー",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573648
@@ -279,7 +279,7 @@
    "1641": 3438088,
    "13196": 3437704
   },
-  "en": ""
+  "en": "DNS Server"
  },
  {
   "id": "setup_180728",
@@ -290,7 +290,7 @@
   "jp": "ダイアル方法",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573644
@@ -299,7 +299,7 @@
    "1641": 3438104,
    "13196": 3437720
   },
-  "en": ""
+  "en": "Dialing Method"
  },
  {
   "id": "setup_180740",
@@ -310,7 +310,7 @@
   "jp": "未設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573636,
@@ -320,7 +320,7 @@
    "1641": 3438128,
    "13196": 3437744
   },
-  "en": ""
+  "en": "Not set"
  },
  {
   "id": "setup_180750",
@@ -331,7 +331,7 @@
   "jp": "接続機器",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573632
@@ -340,7 +340,7 @@
    "1641": 3438144,
    "13196": 3437760
   },
-  "en": ""
+  "en": "Hardware"
  },
  {
   "id": "setup_180760",
@@ -351,7 +351,7 @@
   "jp": "接続テストを行う接続プロバイダー設定を選択して",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573624
@@ -360,7 +360,7 @@
    "1641": 3438160,
    "13196": 3437776
   },
-  "en": ""
+  "en": "Provider setting to test:"
  },
  {
   "id": "setup_1807a8",
@@ -371,7 +371,7 @@
   "jp": "削除する接続プロバイダー設定を選択してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573616
@@ -380,7 +380,7 @@
    "1641": 3438232,
    "13196": 3437848
   },
-  "en": ""
+  "en": "Provider setting to delete:"
  },
  {
   "id": "setup_1807f8",
@@ -391,7 +391,7 @@
   "jp": "確認・変更を行う接続プロバイダー設定を選択して",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573608
@@ -400,7 +400,7 @@
    "1641": 3438312,
    "13196": 3437928
   },
-  "en": ""
+  "en": "Provider setting to view/change:"
  },
  {
   "id": "setup_180840",
@@ -411,7 +411,7 @@
   "jp": "設定の選択",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573604
@@ -420,7 +420,7 @@
    "1641": 3438384,
    "13196": 3438000
   },
-  "en": ""
+  "en": "Select Setting"
  },
  {
   "id": "setup_180850",
@@ -431,7 +431,7 @@
   "jp": "よろしければ%sボタンを押してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573600
@@ -440,7 +440,7 @@
    "1641": 3438400,
    "13196": 3438016
   },
-  "en": ""
+  "en": "If this is OK, press %s."
  },
  {
   "id": "setup_180890",
@@ -451,7 +451,7 @@
   "jp": "以下の設定で保存します。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573596
@@ -460,7 +460,7 @@
    "1641": 3438464,
    "13196": 3438080
   },
-  "en": ""
+  "en": "These settings will be saved."
  },
  {
   "id": "setup_1808b8",
@@ -471,7 +471,7 @@
   "jp": "設定の確認と保存",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573592
@@ -480,7 +480,7 @@
    "1641": 3438504,
    "13196": 3438120
   },
-  "en": ""
+  "en": "Check and Save Settings"
  },
  {
   "id": "setup_1808d8",
@@ -491,7 +491,7 @@
   "jp": "デフォルトルータ",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573576
@@ -500,7 +500,7 @@
    "1641": 3438536,
    "13196": 3438152
   },
-  "en": ""
+  "en": "Default Router"
  },
  {
   "id": "setup_1808f8",
@@ -511,7 +511,7 @@
   "jp": "ネットマスク",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573572
@@ -520,7 +520,7 @@
    "1641": 3438568,
    "13196": 3438184
   },
-  "en": ""
+  "en": "Netmask"
  },
  {
   "id": "setup_180910",
@@ -531,7 +531,7 @@
   "jp": "IPアドレス",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573568
@@ -540,7 +540,7 @@
    "1641": 3438592,
    "13196": 3438208
   },
-  "en": ""
+  "en": "IP Address"
  },
  {
   "id": "setup_180920",
@@ -551,7 +551,7 @@
   "jp": "以下の項目を入力してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573560
@@ -560,7 +560,7 @@
    "1641": 3438608,
    "13196": 3438224
   },
-  "en": ""
+  "en": "Enter the following items."
  },
  {
   "id": "setup_180950",
@@ -571,7 +571,7 @@
   "jp": "IPアドレスの入力",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573556
@@ -580,7 +580,7 @@
    "1641": 3438656,
    "13196": 3438272
   },
-  "en": ""
+  "en": "Enter IP Address"
  },
  {
   "id": "setup_180968",
@@ -591,7 +591,7 @@
   "jp": "DHCP自動取得の詳細設定を終了します。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573544
@@ -600,7 +600,7 @@
    "1641": 3438680,
    "13196": 3438296
   },
-  "en": ""
+  "en": "Exiting advanced DHCP setup."
  },
  {
   "id": "setup_1809a0",
@@ -611,7 +611,7 @@
   "jp": "DHCP用ホスト名",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573532
@@ -620,7 +620,7 @@
    "1641": 3438736,
    "13196": 3438352
   },
-  "en": ""
+  "en": "DHCP Host Name"
  },
  {
   "id": "setup_1809b8",
@@ -631,7 +631,7 @@
   "jp": "DHCP用ホスト名を入力してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573524
@@ -640,7 +640,7 @@
    "1641": 3438760,
    "13196": 3438376
   },
-  "en": ""
+  "en": "Enter the DHCP host name."
  },
  {
   "id": "setup_1809f0",
@@ -651,7 +651,7 @@
   "jp": "設定する",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573508
@@ -660,7 +660,7 @@
    "1641": 3438816,
    "13196": 3438432
   },
-  "en": ""
+  "en": "Set"
  },
  {
   "id": "setup_180a00",
@@ -671,7 +671,7 @@
   "jp": "設定しない",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573504
@@ -680,7 +680,7 @@
    "1641": 3438832,
    "13196": 3438448
   },
-  "en": ""
+  "en": "Do not set"
  },
  {
   "id": "setup_180a10",
@@ -691,7 +691,7 @@
   "jp": "DHCP用ホスト名を設定しますか？",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573496
@@ -700,7 +700,7 @@
    "1641": 3438848,
    "13196": 3438464
   },
-  "en": ""
+  "en": "Set a DHCP host name?"
  },
  {
   "id": "setup_180a40",
@@ -711,7 +711,7 @@
   "jp": "DHCP自動取得の詳細設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573492,
@@ -722,7 +722,7 @@
    "1641": 3438896,
    "13196": 3438512
   },
-  "en": ""
+  "en": "Advanced DHCP Setup"
  },
  {
   "id": "setup_180a60",
@@ -732,8 +732,8 @@
   "prefix": "",
   "jp": "DHCP用ホスト名は現在\"\n%s\n\"と設定されています。変更する場合は詳細設定を行ってください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1573488
@@ -742,7 +742,7 @@
    "1641": 3438928,
    "13196": 3438544
   },
-  "en": ""
+  "en": "The DHCP host name is now set to\n\"%s\".\nTo change it, go to\nAdvanced Setup."
  },
  {
   "id": "setup_180ae0",
@@ -752,8 +752,8 @@
   "prefix": "",
   "jp": "IPアドレスを手動で指定する場合はこちらを選択してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573484
@@ -762,7 +762,7 @@
    "1641": 3439056,
    "13196": 3438672
   },
-  "en": ""
+  "en": "Select this to enter the IP address manually."
  },
  {
   "id": "setup_180b38",
@@ -772,8 +772,8 @@
   "prefix": "",
   "jp": "DHCP用ホスト名を設定する場合は詳細設定を行ってください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573480
@@ -782,7 +782,7 @@
    "1641": 3439144,
    "13196": 3438760
   },
-  "en": ""
+  "en": "To set a DHCP host name, go to Advanced Setup."
  },
  {
   "id": "setup_180b90",
@@ -792,8 +792,8 @@
   "prefix": "",
   "jp": "IPアドレスを自動設定しますか？（DHCPを使用）",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573464
@@ -802,7 +802,7 @@
    "1641": 3439232,
    "13196": 3438848
   },
-  "en": ""
+  "en": "Use DHCP to set the IP address?"
  },
  {
   "id": "setup_180bd0",
@@ -813,7 +813,7 @@
   "jp": "IPアドレスの自動設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573460
@@ -822,7 +822,7 @@
    "1641": 3439296,
    "13196": 3438912
   },
-  "en": ""
+  "en": "Automatic IP Address Setup"
  },
  {
   "id": "setup_180bf0",
@@ -832,8 +832,8 @@
   "prefix": "",
   "jp": "ユーザーIDの設定が不要な接続プロバイダーや、ルータを使用する場合（ルータ側にユーザーIDやパスワードを設定する場合）は、こちらを選択してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573456
@@ -842,7 +842,7 @@
    "1641": 3439328,
    "13196": 3438944
   },
-  "en": ""
+  "en": "Select this if your provider does not require a user ID, or if you use a router (with the user ID and password set on the router)."
  },
  {
   "id": "setup_180cc8",
@@ -853,7 +853,7 @@
   "jp": "必要ではない",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573448
@@ -862,7 +862,7 @@
    "1641": 3439544,
    "13196": 3439160
   },
-  "en": ""
+  "en": "Not needed"
  },
  {
   "id": "setup_180ce0",
@@ -873,7 +873,7 @@
   "jp": "必要なタイプですか？（PPPoEを使用）",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573440
@@ -882,7 +882,7 @@
    "1641": 3439568,
    "13196": 3439184
   },
-  "en": ""
+  "en": "user ID and password? (PPPoE)"
  },
  {
   "id": "setup_180d18",
@@ -893,7 +893,7 @@
   "jp": "接続プロバイダーは、ユーザーIDとパスワードが",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573436
@@ -902,7 +902,7 @@
    "1641": 3439624,
    "13196": 3439240
   },
-  "en": ""
+  "en": "Does your provider require a"
  },
  {
   "id": "setup_180d60",
@@ -913,7 +913,7 @@
   "jp": "PPPoEの使用確認",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573432
@@ -922,7 +922,7 @@
    "1641": 3439696,
    "13196": 3439312
   },
-  "en": ""
+  "en": "Confirm PPPoE Use"
  },
  {
   "id": "setup_180d78",
@@ -933,7 +933,7 @@
   "jp": "せってい%s",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573428
@@ -942,7 +942,7 @@
    "1641": 3439720,
    "13196": 3439336
   },
-  "en": ""
+  "en": "Setting %s"
  },
  {
   "id": "setup_180d88",
@@ -953,7 +953,7 @@
   "jp": "%sのせってい",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573424
@@ -962,7 +962,7 @@
    "1641": 3439736,
    "13196": 3439352
   },
-  "en": ""
+  "en": "%s Setting"
  },
  {
   "id": "setup_180da0",
@@ -973,7 +973,7 @@
   "jp": "設定名",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573416
@@ -982,7 +982,7 @@
    "1641": 3439760,
    "13196": 3439376
   },
-  "en": ""
+  "en": "Setting Name"
  },
  {
   "id": "setup_180db0",
@@ -993,7 +993,7 @@
   "jp": "設定名を変更したい場合は、ここで編集してくだ",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573408
@@ -1002,7 +1002,7 @@
    "1641": 3439776,
    "13196": 3439392
   },
-  "en": ""
+  "en": "You can change the setting name"
  },
  {
   "id": "setup_180df8",
@@ -1013,7 +1013,7 @@
   "jp": "さい。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573404,
@@ -1024,7 +1024,7 @@
    "1641": 3439848,
    "13196": 3439464
   },
-  "en": ""
+  "en": "here."
  },
  {
   "id": "setup_180e08",
@@ -1035,7 +1035,7 @@
   "jp": "作成した接続プロバイダー設定に名前をつけてくだ",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573400
@@ -1044,7 +1044,7 @@
    "1641": 3439864,
    "13196": 3439480
   },
-  "en": ""
+  "en": "Name the new provider setting"
  },
  {
   "id": "setup_180e50",
@@ -1055,7 +1055,7 @@
   "jp": "設定名の入力",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573396
@@ -1064,7 +1064,7 @@
    "1641": 3439936,
    "13196": 3439552
   },
-  "en": ""
+  "en": "Enter Setting Name"
  },
  {
   "id": "setup_180e68",
@@ -1075,7 +1075,7 @@
   "jp": "セカンダリDNS",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573384
@@ -1084,7 +1084,7 @@
    "1641": 3439960,
    "13196": 3439576
   },
-  "en": ""
+  "en": "Secondary DNS"
  },
  {
   "id": "setup_180e80",
@@ -1095,7 +1095,7 @@
   "jp": "プライマリDNS",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573380
@@ -1104,7 +1104,7 @@
    "1641": 3439984,
    "13196": 3439600
   },
-  "en": ""
+  "en": "Primary DNS"
  },
  {
   "id": "setup_180e98",
@@ -1115,7 +1115,7 @@
   "jp": "DNSサーバーアドレスを入力してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573372
@@ -1124,7 +1124,7 @@
    "1641": 3440008,
    "13196": 3439624
   },
-  "en": ""
+  "en": "Enter the DNS server addresses."
  },
  {
   "id": "setup_180ed8",
@@ -1135,7 +1135,7 @@
   "jp": "DNSサーバーアドレスの入力",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573368
@@ -1144,7 +1144,7 @@
    "1641": 3440072,
    "13196": 3439688
   },
-  "en": ""
+  "en": "Enter DNS Server Addresses"
  },
  {
   "id": "setup_180f00",
@@ -1154,8 +1154,8 @@
   "prefix": "",
   "jp": "DNSサーバーアドレスを手動で指定する場合はこちらを選択してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573364
@@ -1164,7 +1164,7 @@
    "1641": 3440112,
    "13196": 3439728
   },
-  "en": ""
+  "en": "Select this to enter the DNS server addresses manually."
  },
  {
   "id": "setup_180f68",
@@ -1174,8 +1174,8 @@
   "prefix": "",
   "jp": "DNSサーバーアドレスを特に指定されていない場合はこちらを選択してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573360
@@ -1184,7 +1184,7 @@
    "1641": 3440216,
    "13196": 3439832
   },
-  "en": ""
+  "en": "Select this if you have not been given specific DNS server addresses."
  },
  {
   "id": "setup_180fd8",
@@ -1195,7 +1195,7 @@
   "jp": "自動設定しない",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573356,
@@ -1205,7 +1205,7 @@
    "1641": 3440328,
    "13196": 3439944
   },
-  "en": ""
+  "en": "Set manually"
  },
  {
   "id": "setup_180ff0",
@@ -1216,7 +1216,7 @@
   "jp": "自動設定する",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573352,
@@ -1226,7 +1226,7 @@
    "1641": 3440352,
    "13196": 3439968
   },
-  "en": ""
+  "en": "Set automatically"
  },
  {
   "id": "setup_181008",
@@ -1237,7 +1237,7 @@
   "jp": "通常は自動設定を選択してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573348,
@@ -1247,7 +1247,7 @@
    "1641": 3440376,
    "13196": 3439992
   },
-  "en": ""
+  "en": "Normally, set it automatically."
  },
  {
   "id": "setup_181040",
@@ -1258,7 +1258,7 @@
   "jp": "DNSサーバーを自動設定しますか？",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573344
@@ -1267,7 +1267,7 @@
    "1641": 3440432,
    "13196": 3440048
   },
-  "en": ""
+  "en": "Set DNS servers automatically?"
  },
  {
   "id": "setup_181070",
@@ -1278,7 +1278,7 @@
   "jp": "DNSサーバーの自動設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573340
@@ -1287,7 +1287,7 @@
    "1641": 3440480,
    "13196": 3440096
   },
-  "en": ""
+  "en": "Automatic DNS Server Setup"
  },
  {
   "id": "setup_181090",
@@ -1297,8 +1297,8 @@
   "prefix": "",
   "jp": "例として 03-XXXX-XXXX のように入力してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573328,
@@ -1309,7 +1309,7 @@
    "1641": 3440512,
    "13196": 3440128
   },
-  "en": ""
+  "en": "Enter it like this example: 03-XXXX-XXXX"
  },
  {
   "id": "setup_1810d8",
@@ -1320,7 +1320,7 @@
   "jp": "接続先電話番号3",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573324
@@ -1329,7 +1329,7 @@
    "1641": 3440584,
    "13196": 3440200
   },
-  "en": ""
+  "en": "Phone Number 3"
  },
  {
   "id": "setup_1810f0",
@@ -1340,7 +1340,7 @@
   "jp": "接続先電話番号2",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573320
@@ -1349,7 +1349,7 @@
    "1641": 3440608,
    "13196": 3440224
   },
-  "en": ""
+  "en": "Phone Number 2"
  },
  {
   "id": "setup_181108",
@@ -1360,7 +1360,7 @@
   "jp": "接続先電話番号1",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573316
@@ -1369,7 +1369,7 @@
    "1641": 3440632,
    "13196": 3440248
   },
-  "en": ""
+  "en": "Phone Number 1"
  },
  {
   "id": "setup_181120",
@@ -1380,7 +1380,7 @@
   "jp": "さい。電話番号は3つまで設定可能です。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573312
@@ -1389,7 +1389,7 @@
    "1641": 3440656,
    "13196": 3440272
   },
-  "en": ""
+  "en": "numbers. You can set up to 3."
  },
  {
   "id": "setup_181158",
@@ -1400,7 +1400,7 @@
   "jp": "接続プロバイダーの接続先電話番号を入力してくだ",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573308
@@ -1409,7 +1409,7 @@
    "1641": 3440712,
    "13196": 3440328
   },
-  "en": ""
+  "en": "Enter your provider's phone"
  },
  {
   "id": "setup_1811a0",
@@ -1420,7 +1420,7 @@
   "jp": "接続先電話番号の入力",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573304
@@ -1429,7 +1429,7 @@
    "1641": 3440784,
    "13196": 3440400
   },
-  "en": ""
+  "en": "Enter Phone Numbers"
  },
  {
   "id": "setup_1811c0",
@@ -1439,8 +1439,8 @@
   "prefix": "",
   "jp": "入力したパスワードは、画面上では\"＊\"で表示されます。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573300
@@ -1449,7 +1449,7 @@
    "1641": 3440816,
    "13196": 3440432
   },
-  "en": ""
+  "en": "The password you enter is shown as \"*\" on the screen."
  },
  {
   "id": "setup_181210",
@@ -1459,8 +1459,8 @@
   "prefix": "",
   "jp": "ユーザーIDは接続プロバイダーによってはアクセスIDやログインIDなど、呼び方が違う場合があります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573296
@@ -1469,7 +1469,7 @@
    "1641": 3440896,
    "13196": 3440512
   },
-  "en": ""
+  "en": "Some providers use another name for the user ID, such as access ID or login ID."
  },
  {
   "id": "setup_1812a0",
@@ -1480,7 +1480,7 @@
   "jp": "パスワード",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573292
@@ -1489,7 +1489,7 @@
    "1641": 3441040,
    "13196": 3440656
   },
-  "en": ""
+  "en": "Password"
  },
  {
   "id": "setup_1812b0",
@@ -1500,7 +1500,7 @@
   "jp": "ユーザーID",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573288
@@ -1509,7 +1509,7 @@
    "1641": 3441056,
    "13196": 3440672
   },
-  "en": ""
+  "en": "User ID"
  },
  {
   "id": "setup_1812c0",
@@ -1520,7 +1520,7 @@
   "jp": "入力してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573284
@@ -1529,7 +1529,7 @@
    "1641": 3441072,
    "13196": 3440688
   },
-  "en": ""
+  "en": "for your provider."
  },
  {
   "id": "setup_1812e0",
@@ -1540,7 +1540,7 @@
   "jp": "接続プロバイダーの、ユーザーIDとパスワードを",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573280
@@ -1549,7 +1549,7 @@
    "1641": 3441104,
    "13196": 3440720
   },
-  "en": ""
+  "en": "Enter the user ID and password"
  },
  {
   "id": "setup_181328",
@@ -1560,7 +1560,7 @@
   "jp": "ユーザーIDの入力",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573276
@@ -1569,7 +1569,7 @@
    "1641": 3441176,
    "13196": 3440792
   },
-  "en": ""
+  "en": "Enter User ID"
  },
  {
   "id": "setup_181340",
@@ -1580,7 +1580,7 @@
   "jp": "%sボタンを押してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573268,
@@ -1590,7 +1590,7 @@
    "1641": 3441200,
    "13196": 3440816
   },
-  "en": ""
+  "en": "Press the %s button."
  },
  {
   "id": "setup_181368",
@@ -1601,7 +1601,7 @@
   "jp": "接続機器の詳細設定を終了します。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573264
@@ -1610,7 +1610,7 @@
    "1641": 3441240,
    "13196": 3440856
   },
-  "en": ""
+  "en": "Exiting advanced hardware setup."
  },
  {
   "id": "setup_1813a0",
@@ -1621,7 +1621,7 @@
   "jp": "MACアドレス",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573256
@@ -1630,7 +1630,7 @@
    "1641": 3441296,
    "13196": 3440912
   },
-  "en": ""
+  "en": "MAC Address"
  },
  {
   "id": "setup_1813b0",
@@ -1641,7 +1641,7 @@
   "jp": "100BaseTX Full-Duplex",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573232
@@ -1650,7 +1650,7 @@
    "1641": 3441312,
    "13196": 3440928
   },
-  "en": ""
+  "en": "100BaseTX Full-Duplex"
  },
  {
   "id": "setup_1813c8",
@@ -1661,7 +1661,7 @@
   "jp": "100BaseTX Half-Duplex",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573228
@@ -1670,7 +1670,7 @@
    "1641": 3441336,
    "13196": 3440952
   },
-  "en": ""
+  "en": "100BaseTX Half-Duplex"
  },
  {
   "id": "setup_1813e0",
@@ -1681,7 +1681,7 @@
   "jp": "10BaseT Full-Duplex",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573224
@@ -1690,7 +1690,7 @@
    "1641": 3441360,
    "13196": 3440976
   },
-  "en": ""
+  "en": "10BaseT Full-Duplex"
  },
  {
   "id": "setup_1813f8",
@@ -1701,7 +1701,7 @@
   "jp": "10BaseT Half-Duplex",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573220
@@ -1710,7 +1710,7 @@
    "1641": 3441384,
    "13196": 3441000
   },
-  "en": ""
+  "en": "10BaseT Half-Duplex"
  },
  {
   "id": "setup_181410",
@@ -1721,7 +1721,7 @@
   "jp": "自動認識",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573216
@@ -1730,7 +1730,7 @@
    "1641": 3441408,
    "13196": 3441024
   },
-  "en": ""
+  "en": "Auto Detect"
  },
  {
   "id": "setup_181420",
@@ -1741,7 +1741,7 @@
   "jp": "ください。通常は自動認識を選択してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573212
@@ -1750,7 +1750,7 @@
    "1641": 3441424,
    "13196": 3441040
   },
-  "en": ""
+  "en": "Normally, select Auto Detect."
  },
  {
   "id": "setup_181468",
@@ -1761,7 +1761,7 @@
   "jp": "イーサネット接続機器の動作モードを選択して",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573208
@@ -1770,7 +1770,7 @@
    "1641": 3441496,
    "13196": 3441112
   },
-  "en": ""
+  "en": "Set the Ethernet operating mode."
  },
  {
   "id": "setup_1814a8",
@@ -1780,8 +1780,8 @@
   "prefix": "",
   "jp": "回線に接続できなかった時、自動的に切断するまでの時間です。0～90を設定してください。0に設定すると自動切断しません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573200
@@ -1790,7 +1790,7 @@
    "1641": 3441560,
    "13196": 3441176
   },
-  "en": ""
+  "en": "Time until automatic disconnection when a connection cannot be made. Enter 0 to 90. If set to 0, the line is not disconnected automatically."
  },
  {
   "id": "setup_181558",
@@ -1800,8 +1800,8 @@
   "prefix": "",
   "jp": "オフィスなどで、外線に電話するために特別な番号を押すことが必要な場合は、ここで指定してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573196
@@ -1810,7 +1810,7 @@
    "1641": 3441736,
    "13196": 3441352
   },
-  "en": ""
+  "en": "If you must dial a special number for an outside line, such as in an office, enter it here."
  },
  {
   "id": "setup_1815f0",
@@ -1820,8 +1820,8 @@
   "prefix": "",
   "jp": "この設定に関して詳しい知識をお持ちでない方は何も入力しないで下さい。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573192
@@ -1830,7 +1830,7 @@
    "1641": 3441888,
    "13196": 3441504
   },
-  "en": ""
+  "en": "If you are not familiar with this setting, do not enter anything."
  },
  {
   "id": "setup_181658",
@@ -1841,7 +1841,7 @@
   "jp": "回線切断(単位:分)",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573188
@@ -1850,7 +1850,7 @@
    "1641": 3441992,
    "13196": 3441608
   },
-  "en": ""
+  "en": "Disconnect After (minutes)"
  },
  {
   "id": "setup_181678",
@@ -1861,7 +1861,7 @@
   "jp": "外線発信番号",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573184
@@ -1870,7 +1870,7 @@
    "1641": 3442024,
    "13196": 3441640
   },
-  "en": ""
+  "en": "Outside Line Number"
  },
  {
   "id": "setup_181690",
@@ -1881,7 +1881,7 @@
   "jp": "追加ATコマンド",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573180
@@ -1890,7 +1890,7 @@
    "1641": 3442048,
    "13196": 3441664
   },
-  "en": ""
+  "en": "Additional AT Commands"
  },
  {
   "id": "setup_1816a8",
@@ -1901,7 +1901,7 @@
   "jp": "ください。通常は、詳細設定の必要はありません。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573176
@@ -1910,7 +1910,7 @@
    "1641": 3442072,
    "13196": 3441688
   },
-  "en": ""
+  "en": "needed. Press right to skip it."
  },
  {
   "id": "setup_1816f0",
@@ -1921,7 +1921,7 @@
   "jp": "設定の必要の無い場合は、方向キーの右を押して",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573172
@@ -1930,7 +1930,7 @@
    "1641": 3442144,
    "13196": 3441760
   },
-  "en": ""
+  "en": "Advanced setup is not normally"
  },
  {
   "id": "setup_181738",
@@ -1940,8 +1940,8 @@
   "prefix": "",
   "jp": "ダイアル時に\"カチカチカチ\"と音がする場合はパルス回線です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573164
@@ -1950,7 +1950,7 @@
    "1641": 3442216,
    "13196": 3441832
   },
-  "en": ""
+  "en": "If you hear clicking when dialing, it is a pulse line."
  },
  {
   "id": "setup_181790",
@@ -1960,8 +1960,8 @@
   "prefix": "",
   "jp": "ダイアル時に\"ピポパ\"と音がする場合はトーン回線です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573160
@@ -1970,7 +1970,7 @@
    "1641": 3442304,
    "13196": 3441920
   },
-  "en": ""
+  "en": "If you hear tones when dialing, it is a tone line."
  },
  {
   "id": "setup_1817e0",
@@ -1981,7 +1981,7 @@
   "jp": "パルス",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573156
@@ -1990,7 +1990,7 @@
    "1641": 3442384,
    "13196": 3442000
   },
-  "en": ""
+  "en": "Pulse"
  },
  {
   "id": "setup_1817f0",
@@ -2001,7 +2001,7 @@
   "jp": "トーン",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573152
@@ -2010,7 +2010,7 @@
    "1641": 3442400,
    "13196": 3442016
   },
-  "en": ""
+  "en": "Tone"
  },
  {
   "id": "setup_181800",
@@ -2021,7 +2021,7 @@
   "jp": "接続機器の動作モード（ダイアル方法）を設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573144
@@ -2030,7 +2030,7 @@
    "1641": 3442416,
    "13196": 3442032
   },
-  "en": ""
+  "en": "Operating mode (dialing method):"
  },
  {
   "id": "setup_181840",
@@ -2041,7 +2041,7 @@
   "jp": "接続機器の詳細設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573140,
@@ -2053,7 +2053,7 @@
    "1641": 3442480,
    "13196": 3442096
   },
-  "en": ""
+  "en": "Advanced Hardware Setup"
  },
  {
   "id": "setup_181860",
@@ -2063,8 +2063,8 @@
   "prefix": "",
   "jp": "この機器は対応していないか、現在接続されていません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573136
@@ -2073,7 +2073,7 @@
    "1641": 3442512,
    "13196": 3442128
   },
-  "en": ""
+  "en": "This hardware is not supported or is not currently connected."
  },
  {
   "id": "setup_1818b0",
@@ -2084,7 +2084,7 @@
   "jp": "接続機器を選択してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573128
@@ -2093,7 +2093,7 @@
    "1641": 3442592,
    "13196": 3442208
   },
-  "en": ""
+  "en": "Select your network hardware."
  },
  {
   "id": "setup_1818e0",
@@ -2104,7 +2104,7 @@
   "jp": "接続機器の設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573124
@@ -2113,7 +2113,7 @@
    "1641": 3442640,
    "13196": 3442256
   },
-  "en": ""
+  "en": "Hardware Setup"
  },
  {
   "id": "setup_1818f8",
@@ -2124,7 +2124,7 @@
   "jp": "の右で次の画面に進んでください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573108
@@ -2133,7 +2133,7 @@
    "1641": 3442664,
    "13196": 3442280
   },
-  "en": ""
+  "en": "then press right to continue."
  },
  {
   "id": "setup_181930",
@@ -2144,7 +2144,7 @@
   "jp": "画面の指示に従って選択や入力を行い、方向キー",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573104
@@ -2153,7 +2153,7 @@
    "1641": 3442720,
    "13196": 3442336
   },
-  "en": ""
+  "en": "Follow the on-screen directions,"
  },
  {
   "id": "setup_181978",
@@ -2164,7 +2164,7 @@
   "jp": "ここから設定ガイドモードに入ります。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573100
@@ -2173,7 +2173,7 @@
    "1641": 3442792,
    "13196": 3442408
   },
-  "en": ""
+  "en": "Setup Guide Mode starts here."
  },
  {
   "id": "setup_1819b0",
@@ -2184,7 +2184,7 @@
   "jp": "設定ガイドモード入り口",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573096
@@ -2193,7 +2193,7 @@
    "1641": 3442848,
    "13196": 3442464
   },
-  "en": ""
+  "en": "Start Setup Guide Mode"
  },
  {
   "id": "setup_1819d8",
@@ -2203,8 +2203,8 @@
   "prefix": "",
   "jp": "接続テストが完了するまでメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573092
@@ -2213,7 +2213,7 @@
    "1641": 3442888,
    "13196": 3442504
   },
-  "en": ""
+  "en": "Do not remove the memory card (PS2) until the connection test is complete."
  },
  {
   "id": "setup_181a38",
@@ -2223,8 +2223,8 @@
   "prefix": "",
   "jp": "削除が完了するまでメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573088
@@ -2233,7 +2233,7 @@
    "1641": 3442984,
    "13196": 3442600
   },
-  "en": ""
+  "en": "Do not remove the memory card (PS2) until deletion is complete."
  },
  {
   "id": "setup_181a90",
@@ -2243,8 +2243,8 @@
   "prefix": "",
   "jp": "設定が完了するまでメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573072,
@@ -2255,7 +2255,7 @@
    "1641": 3443072,
    "13196": 3442688
   },
-  "en": ""
+  "en": "Do not remove the memory card (PS2) until setup is complete."
  },
  {
   "id": "setup_181ae8",
@@ -2266,7 +2266,7 @@
   "jp": "\"PlayStation BB Unit\"",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573068
@@ -2275,7 +2275,7 @@
    "1641": 3443160,
    "13196": 3442776
   },
-  "en": ""
+  "en": "\"PlayStation BB Unit\""
  },
  {
   "id": "setup_181b00",
@@ -2286,7 +2286,7 @@
   "jp": "MEMORY CARD差込口2",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573064,
@@ -2296,7 +2296,7 @@
    "1641": 3443184,
    "13196": 3442800
   },
-  "en": ""
+  "en": "MEMORY CARD slot 2"
  },
  {
   "id": "setup_181b18",
@@ -2307,7 +2307,7 @@
   "jp": "MEMORY CARD差込口1",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573060,
@@ -2317,7 +2317,7 @@
    "1641": 3443208,
    "13196": 3442824
   },
-  "en": ""
+  "en": "MEMORY CARD slot 1"
  },
  {
   "id": "setup_181b30",
@@ -2328,7 +2328,7 @@
   "jp": "テストする接続プロバイダー設定の読込先を選択",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573052
@@ -2337,7 +2337,7 @@
    "1641": 3443232,
    "13196": 3442848
   },
-  "en": ""
+  "en": "Test a provider setting from:"
  },
  {
   "id": "setup_181b78",
@@ -2348,7 +2348,7 @@
   "jp": "ください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573048,
@@ -2359,7 +2359,7 @@
    "1641": 3443304,
    "13196": 3442920
   },
-  "en": ""
+  "en": "Select one."
  },
  {
   "id": "setup_181b88",
@@ -2370,7 +2370,7 @@
   "jp": "削除する接続プロバイダー設定の読込先を選択して",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573044
@@ -2379,7 +2379,7 @@
    "1641": 3443320,
    "13196": 3442936
   },
-  "en": ""
+  "en": "Delete a provider setting from:"
  },
  {
   "id": "setup_181bd0",
@@ -2390,7 +2390,7 @@
   "jp": "選択してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573040
@@ -2399,7 +2399,7 @@
    "1641": 3443392,
    "13196": 3443008
   },
-  "en": ""
+  "en": "Select where to load it from."
  },
  {
   "id": "setup_181bf0",
@@ -2410,7 +2410,7 @@
   "jp": "確認・変更する接続プロバイダー設定の読込先を",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573036
@@ -2419,7 +2419,7 @@
    "1641": 3443424,
    "13196": 3443040
   },
-  "en": ""
+  "en": "Provider setting to view/change:"
  },
  {
   "id": "setup_181c38",
@@ -2430,7 +2430,7 @@
   "jp": "してください。",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573032,
@@ -2441,7 +2441,7 @@
    "1641": 3443496,
    "13196": 3443112
   },
-  "en": ""
+  "en": "Select one."
  },
  {
   "id": "setup_181c50",
@@ -2452,7 +2452,7 @@
   "jp": "はじめに、接続プロバイダー設定の保存先を選択",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573028
@@ -2461,7 +2461,7 @@
    "1641": 3443520,
    "13196": 3443136
   },
-  "en": ""
+  "en": "Save the provider setting to:"
  },
  {
   "id": "setup_181c98",
@@ -2472,7 +2472,7 @@
   "jp": "読込先選択",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573024
@@ -2481,7 +2481,7 @@
    "1641": 3443592,
    "13196": 3443208
   },
-  "en": ""
+  "en": "Load Location"
  },
  {
   "id": "setup_181ca8",
@@ -2492,7 +2492,7 @@
   "jp": "保存先選択",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573020
@@ -2501,7 +2501,7 @@
    "1641": 3443608,
    "13196": 3443224
   },
-  "en": ""
+  "en": "Save Location"
  },
  {
   "id": "setup_181cb8",
@@ -2511,8 +2511,8 @@
   "prefix": "",
   "jp": "メモリーカード(PS2)に保存されている接続プロバイダー設定を使って、接続テストを行います。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573016
@@ -2521,7 +2521,7 @@
    "1641": 3443624,
    "13196": 3443240
   },
-  "en": ""
+  "en": "Tests the connection using a provider setting saved on the memory card (PS2)."
  },
  {
   "id": "setup_181d40",
@@ -2531,8 +2531,8 @@
   "prefix": "",
   "jp": "メモリーカード(PS2)に保存されている接続プロバイダー設定の削除を行います。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573012
@@ -2541,7 +2541,7 @@
    "1641": 3443760,
    "13196": 3443376
   },
-  "en": ""
+  "en": "Deletes a provider setting saved on the memory card (PS2)."
  },
  {
   "id": "setup_181db0",
@@ -2551,8 +2551,8 @@
   "prefix": "",
   "jp": "メモリーカード(PS2)に保存されている接続プロバイダー設定の、内容の確認や変更を行います。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573008
@@ -2561,7 +2561,7 @@
    "1641": 3443872,
    "13196": 3443488
   },
-  "en": ""
+  "en": "Displays or changes a provider setting saved on the memory card (PS2)."
  },
  {
   "id": "setup_181e38",
@@ -2571,8 +2571,8 @@
   "prefix": "",
   "jp": "メモリーカード(PS2)または\"PlayStation BB Unit\"に保存されている接続プロバイダー設定を使って、接続テストを行います。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1573000
@@ -2581,7 +2581,7 @@
    "1641": 3444008,
    "13196": 3443624
   },
-  "en": ""
+  "en": "Tests the connection using a provider setting saved on the memory card (PS2) or the \"PlayStation BB Unit\"."
  },
  {
   "id": "setup_181ed8",
@@ -2591,8 +2591,8 @@
   "prefix": "",
   "jp": "メモリーカード(PS2)または\"PlayStation BB Unit\"に保存されている接続プロバイダー設定の削除を行います。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1572996
@@ -2601,7 +2601,7 @@
    "1641": 3444168,
    "13196": 3443784
   },
-  "en": ""
+  "en": "Deletes a provider setting saved on the memory card (PS2) or the \"PlayStation BB Unit\"."
  },
  {
   "id": "setup_181f68",
@@ -2611,8 +2611,8 @@
   "prefix": "",
   "jp": "メモリーカード(PS2)または\"PlayStation BB Unit\"に保存されている接続プロバイダー設定の、内容の確認や変更を行います。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1572992
@@ -2621,7 +2621,7 @@
    "1641": 3444312,
    "13196": 3443928
   },
-  "en": ""
+  "en": "Displays or changes a provider setting saved on the memory card (PS2) or the \"PlayStation BB Unit\"."
  },
  {
   "id": "setup_182008",
@@ -2631,8 +2631,8 @@
   "prefix": "",
   "jp": "新しい接続プロバイダー設定を作成します。一度も設定を行ったことが無い場合は、まずここを選択してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "ticker",
+  "status": "done",
   "notes": "",
   "slots": [
    1572988,
@@ -2642,7 +2642,7 @@
    "1641": 3444472,
    "13196": 3444088
   },
-  "en": ""
+  "en": "Creates a new provider setting. If you have never set up a connection, select this first."
  },
  {
   "id": "setup_1820a8",
@@ -2652,8 +2652,8 @@
   "prefix": "",
   "jp": "接続テスト",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "menu",
+  "status": "done",
   "notes": "",
   "slots": [
    1572984
@@ -2662,7 +2662,7 @@
    "1641": 3444632,
    "13196": 3444248
   },
-  "en": ""
+  "en": "Connection Test"
  },
  {
   "id": "setup_1820b8",
@@ -2672,8 +2672,8 @@
   "prefix": "",
   "jp": "設定の削除",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "menu",
+  "status": "done",
   "notes": "",
   "slots": [
    1572980
@@ -2682,7 +2682,7 @@
    "1641": 3444648,
    "13196": 3444264
   },
-  "en": ""
+  "en": "Delete Setting"
  },
  {
   "id": "setup_1820c8",
@@ -2692,8 +2692,8 @@
   "prefix": "",
   "jp": "設定の確認・変更",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "menu",
+  "status": "done",
   "notes": "",
   "slots": [
    1572976
@@ -2702,7 +2702,7 @@
    "1641": 3444664,
    "13196": 3444280
   },
-  "en": ""
+  "en": "View or Change Setting"
  },
  {
   "id": "setup_1820e8",
@@ -2712,8 +2712,8 @@
   "prefix": "",
   "jp": "新規作成・追加",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "menu",
+  "status": "done",
   "notes": "",
   "slots": [
    1572972
@@ -2722,7 +2722,7 @@
    "1641": 3444696,
    "13196": 3444312
   },
-  "en": ""
+  "en": "Create or Add Setting"
  },
  {
   "id": "setup_182100",
@@ -2732,8 +2732,8 @@
   "prefix": "",
   "jp": "ネットワーク設定メニュー",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "menu",
+  "status": "done",
   "notes": "",
   "slots": [
    1572968
@@ -2742,7 +2742,7 @@
    "1641": 3444720,
    "13196": 3444336
   },
-  "en": ""
+  "en": "Network Settings Menu"
  },
  {
   "id": "setup_182128",
@@ -2752,8 +2752,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nコピーに失敗しました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572964
@@ -2762,7 +2762,7 @@
    "1641": 3444760,
    "13196": 3444376
   },
-  "en": ""
+  "en": "Error\nOK\nCopy failed.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_182190",
@@ -2772,8 +2772,8 @@
   "prefix": "",
   "jp": "確認\nOK\nコピーが完了しました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572960
@@ -2782,7 +2782,7 @@
    "1641": 3444864,
    "13196": 3444480
   },
-  "en": ""
+  "en": "Confirm\nOK\nCopy completed.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_1821f8",
@@ -2792,8 +2792,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口2にメモリーカード(PS2)が\n接続されていません。\nメモリーカード(PS2)を接続してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572956
@@ -2802,7 +2802,7 @@
    "1641": 3444968,
    "13196": 3444584
   },
-  "en": ""
+  "en": "Error\nOK\nNo memory card (PS2) is\ninserted in MEMORY CARD slot 2.\nInsert a memory card (PS2)."
  },
  {
   "id": "setup_182298",
@@ -2812,8 +2812,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口1にメモリーカード(PS2)が\n接続されていません。\nメモリーカード(PS2)を接続してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572952
@@ -2822,7 +2822,7 @@
    "1641": 3445128,
    "13196": 3444744
   },
-  "en": ""
+  "en": "Error\nOK\nNo memory card (PS2) is\ninserted in MEMORY CARD slot 1.\nInsert a memory card (PS2)."
  },
  {
   "id": "setup_182338",
@@ -2832,8 +2832,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)には\n\"あなたのネットワーク設定ファイル\"が存在します。\nこれを削除しないとコピーできませんが、削除しても\nよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572948
@@ -2842,7 +2842,7 @@
    "1641": 3445288,
    "13196": 3444904
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nThe memory card (PS2) in\nMEMORY CARD slot 2 already has\n\"Your Network Configuration\nfile\". It must be deleted before\nyou can copy.\nDo you want to delete it?"
  },
  {
   "id": "setup_182438",
@@ -2852,8 +2852,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)には\n\"あなたのネットワーク設定ファイル\"が存在します。\nこれを削除しないとコピーできませんが、削除しても\nよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572944
@@ -2862,7 +2862,7 @@
    "1641": 3445544,
    "13196": 3445160
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nThe memory card (PS2) in\nMEMORY CARD slot 1 already has\n\"Your Network Configuration\nfile\". It must be deleted before\nyou can copy.\nDo you want to delete it?"
  },
  {
   "id": "setup_182538",
@@ -2872,8 +2872,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)には\n\"あなたのネットワーク設定ファイル\"がありません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572940
@@ -2882,7 +2882,7 @@
    "1641": 3445800,
    "13196": 3445416
   },
-  "en": ""
+  "en": "Error\nOK\nThe memory card (PS2) in\nMEMORY CARD slot 2 does not have\n\"Your Network Configuration\nfile\"."
  },
  {
   "id": "setup_1825c8",
@@ -2892,8 +2892,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口1のメモリーカード(PS2)には\n\"あなたのネットワーク設定ファイル\"がありません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572936
@@ -2902,7 +2902,7 @@
    "1641": 3445944,
    "13196": 3445560
   },
-  "en": ""
+  "en": "Error\nOK\nThe memory card (PS2) in\nMEMORY CARD slot 1 does not have\n\"Your Network Configuration\nfile\"."
  },
  {
   "id": "setup_182658",
@@ -2912,8 +2912,8 @@
   "prefix": "",
   "jp": "コピー中\nMEMORY CARD差込口2のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"を\nMEMORY CARD差込口1のメモリーカード(PS2)に\nコピー中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572932
@@ -2922,7 +2922,7 @@
    "1641": 3446088,
    "13196": 3445704
   },
-  "en": ""
+  "en": "Copying\nCopying \"Your Network\nConfiguration file\" from\nMEMORY CARD slot 2 to\nMEMORY CARD slot 1.\nDo not remove the\nmemory cards (PS2)."
  },
  {
   "id": "setup_182770",
@@ -2932,8 +2932,8 @@
   "prefix": "",
   "jp": "コピー中\nMEMORY CARD差込口1のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"を\nMEMORY CARD差込口2のメモリーカード(PS2)に\nコピー中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572928
@@ -2942,7 +2942,7 @@
    "1641": 3446368,
    "13196": 3445984
   },
-  "en": ""
+  "en": "Copying\nCopying \"Your Network\nConfiguration file\" from\nMEMORY CARD slot 1 to\nMEMORY CARD slot 2.\nDo not remove the\nmemory cards (PS2)."
  },
  {
   "id": "setup_182888",
@@ -2952,8 +2952,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"を\nMEMORY CARD差込口1のメモリーカード(PS2)に\nコピーします。よろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572924
@@ -2962,7 +2962,7 @@
    "1641": 3446648,
    "13196": 3446264
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" will be copied from\nMEMORY CARD slot 2 to\nMEMORY CARD slot 1.\nIs this OK?"
  },
  {
   "id": "setup_182988",
@@ -2972,8 +2972,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"を\nMEMORY CARD差込口2のメモリーカード(PS2)に\nコピーします。よろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572920
@@ -2982,7 +2982,7 @@
    "1641": 3446904,
    "13196": 3446520
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" will be copied from\nMEMORY CARD slot 1 to\nMEMORY CARD slot 2.\nIs this OK?"
  },
  {
   "id": "setup_182a88",
@@ -2992,8 +2992,8 @@
   "prefix": "",
   "jp": "確認\nOK\nメモリーカード(PS2)に保存されている\"あなたのネットワ\nーク設定ファイル\"を別のメモリーカード(PS2)にコピーし\nます。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572916
@@ -3002,7 +3002,7 @@
    "1641": 3447160,
    "13196": 3446776
   },
-  "en": ""
+  "en": "Confirm\nOK\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nwill be copied to another\nmemory card (PS2)."
  },
  {
   "id": "setup_182b38",
@@ -3012,8 +3012,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nこのユーザーIDは使用禁止です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572912
@@ -3022,7 +3022,7 @@
    "1641": 3447336,
    "13196": 3446952
   },
-  "en": ""
+  "en": "Error\nOK\nThis user ID cannot be used."
  },
  {
   "id": "setup_182b78",
@@ -3032,8 +3032,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nこの設定はAOLの設定なので、AOL対応の設定アプリケー\nション以外では削除できません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572908
@@ -3042,7 +3042,7 @@
    "1641": 3447400,
    "13196": 3447016
   },
-  "en": ""
+  "en": "Error\nOK\nThis is an AOL setting. It can\nonly be deleted with a setup\napplication that supports AOL."
  },
  {
   "id": "setup_182c00",
@@ -3052,8 +3052,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nこの設定はAOLの設定なので、AOL対応の設定アプリケー\nション以外では変更できません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572904
@@ -3062,7 +3062,7 @@
    "1641": 3447536,
    "13196": 3447152
   },
-  "en": ""
+  "en": "Error\nOK\nThis is an AOL setting. It can\nonly be changed with a setup\napplication that supports AOL."
  },
  {
   "id": "setup_182c88",
@@ -3072,8 +3072,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n自動設定に失敗しました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572900
@@ -3082,7 +3082,7 @@
    "1641": 3447672,
    "13196": 3447288
   },
-  "en": ""
+  "en": "Error\nOK\nAutomatic setup failed.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_182cf8",
@@ -3092,8 +3092,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n自動設定に失敗しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572896
@@ -3102,7 +3102,7 @@
    "1641": 3447784,
    "13196": 3447400
   },
-  "en": ""
+  "en": "Error\nOK\nAutomatic setup failed."
  },
  {
   "id": "setup_182d30",
@@ -3112,8 +3112,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n機器設定がいっぱいのため、自動設定は行えません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572892
@@ -3122,7 +3122,7 @@
    "1641": 3447840,
    "13196": 3447456
   },
-  "en": ""
+  "en": "Error\nOK\nAutomatic setup is not possible\nbecause the hardware settings\nare full."
  },
  {
   "id": "setup_182d88",
@@ -3132,8 +3132,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n\"PlayStation BB Unit\"に保存されている\n\"PlayStation BB Navigator\"のネットワーク設定の\n読込みに失敗しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572888
@@ -3142,7 +3142,7 @@
    "1641": 3447928,
    "13196": 3447544
   },
-  "en": ""
+  "en": "Error\nOK\nFailed to load the\n\"PlayStation BB Navigator\"\nnetwork settings saved on the\n\"PlayStation BB Unit\"."
  },
  {
   "id": "setup_182e20",
@@ -3152,8 +3152,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n\"PlayStation BB Unit\"に保存されている\n\"PlayStation BB Navigator\"のネットワーク設定は\n他の\"PlayStation 2\"本体で作成されたものであるため\n使用できません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572884
@@ -3162,7 +3162,7 @@
    "1641": 3448080,
    "13196": 3447696
   },
-  "en": ""
+  "en": "Error\nOK\nThe \"PlayStation BB Navigator\"\nnetwork settings saved on the\n\"PlayStation BB Unit\" cannot be\nused. They were created on\nanother \"PlayStation 2\" console."
  },
  {
   "id": "setup_182ef0",
@@ -3172,8 +3172,8 @@
   "prefix": "",
   "jp": "確認\n設定を行う\n終了する\n更にネットワーク設定の追加や変更を行いますか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572880
@@ -3182,7 +3182,7 @@
    "1641": 3448288,
    "13196": 3447904
   },
-  "en": ""
+  "en": "Confirm\nSet up\nExit\nDo you want to add or change\nmore network settings?"
  },
  {
   "id": "setup_182f60",
@@ -3192,8 +3192,8 @@
   "prefix": "",
   "jp": "確認\nOK\n自動設定が完了しました。\n\"あなたのネットワーク設定ファイル\"に\n\"%s\"\nという名前で保存しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572876
@@ -3202,7 +3202,7 @@
    "1641": 3448400,
    "13196": 3448016
   },
-  "en": ""
+  "en": "Confirm\nOK\nAutomatic setup completed.\nSaved in \"Your Network\nConfiguration file\" as\n\"%s\"."
  },
  {
   "id": "setup_182ff8",
@@ -3212,8 +3212,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"の中に\n\"%s\"\nという名前の設定が存在しますが、これを変更してよろし\nいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572872
@@ -3222,7 +3222,7 @@
    "1641": 3448552,
    "13196": 3448168
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nA setting named\n\"%s\"\nalready exists in \"Your Network\nConfiguration file\" on the\n\"PlayStation BB Unit\".\nDo you want to change it?"
  },
  {
   "id": "setup_1830e0",
@@ -3232,8 +3232,8 @@
   "prefix": "",
   "jp": "確認\nOK\n\"PlayStation BB Navigator\"のネットワーク設定は\n\"%s\"\nという名前で\"PlayStation BB Unit\"の\"あなたのネット\nワーク設定ファイル\"に保存されます。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572868
@@ -3242,7 +3242,7 @@
    "1641": 3448784,
    "13196": 3448400
   },
-  "en": ""
+  "en": "Confirm\nOK\nThe \"PlayStation BB Navigator\"\nnetwork settings will be saved\nas \"%s\"\nin \"Your Network Configuration\nfile\" on the\n\"PlayStation BB Unit\"."
  },
  {
   "id": "setup_1831a0",
@@ -3252,8 +3252,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n\"PlayStation BB Unit\"に\"PlayStation BB Navigator\"\nのネットワーク設定が存在するので、これを基に自動設定\nが可能です。\n自動設定を行いますか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572864
@@ -3262,7 +3262,7 @@
    "1641": 3448976,
    "13196": 3448592
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\n\"PlayStation BB Navigator\"\nnetwork settings were found on\nthe \"PlayStation BB Unit\".\nThey can be used for automatic\nsetup. Do you want to run\nautomatic setup?"
  },
  {
   "id": "setup_183270",
@@ -3272,8 +3272,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n設定ガイドモードを完了しました。\n引き続き、接続テストを行いますか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572860
@@ -3282,7 +3282,7 @@
    "1641": 3449184,
    "13196": 3448800
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nSetup Guide Mode is complete.\nDo you want to go on to the\nconnection test?"
  },
  {
   "id": "setup_1832f0",
@@ -3292,8 +3292,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n接続プロバイダー設定の変更を行うため、設定ガイドモ\nードに移ります。よろしいですか？\n設定ガイドモードの最後で保存を行わなければ、変更は\n有効になりません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572856
@@ -3302,7 +3302,7 @@
    "1641": 3449312,
    "13196": 3448928
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nTo change the provider setting,\nyou will enter Setup Guide Mode.\nIs this OK?\nChanges do not take effect\nunless you save them at the end\nof Setup Guide Mode."
  },
  {
   "id": "setup_1833f0",
@@ -3312,8 +3312,8 @@
   "prefix": "",
   "jp": "確認\nOK\n接続先電話番号1は必ず設定してください。\n複数の電話番号を設定した場合、接続先電話番号１から順\nにダイアルします。その電話番号でネットワーク接続を試\nみて、回線が混雑していた場合、次の電話番号にダイアル\nし同じユーザーID、パスワードを用いて接続を試みます。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572852
@@ -3322,7 +3322,7 @@
    "1641": 3449568,
    "13196": 3449184
   },
-  "en": ""
+  "en": "Confirm\nOK\nPhone Number 1 must be set.\nIf you set several numbers, they\nare dialed in order from No. 1.\nIf a line is busy, the next\nnumber is dialed with the same\nuser ID and password."
  },
  {
   "id": "setup_183570",
@@ -3332,8 +3332,8 @@
   "prefix": "",
   "jp": "確認\nOK\n接続プロバイダーの設定を行います。\nあなたの契約されている接続プロバイダーの資料を手元に\n置いてください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572848
@@ -3342,7 +3342,7 @@
    "1641": 3449952,
    "13196": 3449568
   },
-  "en": ""
+  "en": "Confirm\nOK\nYou will now set up your\nprovider. Have the documents\nfrom your provider at hand."
  },
  {
   "id": "setup_183618",
@@ -3352,8 +3352,8 @@
   "prefix": "",
   "jp": "確認\nOK\n『パルス回線（ダイアル中に\"カチカチカチ\"と音がする）\n』の場合は、詳細設定で変更してください。\n接続機器を選んで△ボタンを押すと詳細設定画面に移り\nます。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572844
@@ -3362,7 +3362,7 @@
    "1641": 3450120,
    "13196": 3449736
   },
-  "en": ""
+  "en": "Confirm\nOK\nFor a pulse line (you hear\nclicking when dialing), change\nthis in Advanced Setup.\nSelect the hardware and press\nthe Triangle button to open\nthe Advanced Setup screen."
  },
  {
   "id": "setup_183708",
@@ -3372,8 +3372,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n現在は『トーン回線』に設定されています。よろしい\nですか？\nダイアル中に\"ピポパ\"と音がすればトーン回線です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572840
@@ -3382,7 +3382,7 @@
    "1641": 3450360,
    "13196": 3449976
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nThe line is now set to tone.\nIs this OK?\nIf you hear tones when dialing,\nit is a tone line."
  },
  {
   "id": "setup_1837c0",
@@ -3392,8 +3392,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n追加ATコマンドが長すぎます。\n不要なコマンドを削除してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572836
@@ -3402,7 +3402,7 @@
    "1641": 3450544,
    "13196": 3450160
   },
-  "en": ""
+  "en": "Error\nOK\nThe additional AT commands are\ntoo long.\nDelete unnecessary commands."
  },
  {
   "id": "setup_183830",
@@ -3412,8 +3412,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n入力に誤りがあります。\n0.0.0.0よりも大きく255.255.255.255までの値を\n入力してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572832
@@ -3422,7 +3422,7 @@
    "1641": 3450656,
    "13196": 3450272
   },
-  "en": ""
+  "en": "Error\nOK\nThe value is not valid.\nEnter a value above 0.0.0.0 and\nup to 255.255.255.255."
  },
  {
   "id": "setup_1838b8",
@@ -3432,8 +3432,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nタイムアウトしました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572828
@@ -3442,7 +3442,7 @@
    "1641": 3450792,
    "13196": 3450408
   },
-  "en": ""
+  "en": "Error\nOK\nTimed out.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_183920",
@@ -3452,8 +3452,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n認証に失敗しました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572824
@@ -3462,7 +3462,7 @@
    "1641": 3450896,
    "13196": 3450512
   },
-  "en": ""
+  "en": "Error\nOK\nAuthentication failed.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_183988",
@@ -3472,8 +3472,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n回線が混雑しています。\nしばらく待ってから再度接続してください。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572820
@@ -3482,7 +3482,7 @@
    "1641": 3451000,
    "13196": 3450616
   },
-  "en": ""
+  "en": "Error\nOK\nThe line is busy.\nWait a while, then try again.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_183a30",
@@ -3492,8 +3492,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n接続に失敗しました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572816
@@ -3502,7 +3502,7 @@
    "1641": 3451168,
    "13196": 3450784
   },
-  "en": ""
+  "en": "Error\nOK\nConnection failed.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_183a98",
@@ -3512,8 +3512,8 @@
   "prefix": "",
   "jp": "確認\nOK\n接続テストを中断しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572812
@@ -3522,7 +3522,7 @@
    "1641": 3451272,
    "13196": 3450888
   },
-  "en": ""
+  "en": "Confirm\nOK\nConnection test canceled."
  },
  {
   "id": "setup_183ad0",
@@ -3532,8 +3532,8 @@
   "prefix": "",
   "jp": "確認\nOK\n接続に成功しました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572808
@@ -3542,7 +3542,7 @@
    "1641": 3451328,
    "13196": 3450944
   },
-  "en": ""
+  "en": "Confirm\nOK\nConnection successful.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_183b30",
@@ -3552,8 +3552,8 @@
   "prefix": "",
   "jp": "接続中\n回線が混雑しています。\n次の接続先にダイアルします。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572804
@@ -3562,7 +3562,7 @@
    "1641": 3451424,
    "13196": 3451040
   },
-  "en": ""
+  "en": "Dialing\nThe line is busy.\nDialing the next number."
  },
  {
   "id": "setup_183b88",
@@ -3572,8 +3572,8 @@
   "prefix": "",
   "jp": "接続中\n中断\n接続テストを行っています。\nしばらくお待ちください。\n\nダイアルアップ中：%s",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572800
@@ -3582,7 +3582,7 @@
    "1641": 3451512,
    "13196": 3451128
   },
-  "en": ""
+  "en": "Dialing\nCancel\nTesting the connection.\nPlease wait.\n\nDialing: %s"
  },
  {
   "id": "setup_183c08",
@@ -3592,8 +3592,8 @@
   "prefix": "",
   "jp": "接続中\n中断\n接続テストを行っています。\nしばらくお待ちください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572796
@@ -3602,7 +3602,7 @@
    "1641": 3451640,
    "13196": 3451256
   },
-  "en": ""
+  "en": "Testing\nCancel\nTesting the connection.\nPlease wait."
  },
  {
   "id": "setup_183c68",
@@ -3612,8 +3612,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n接続機器がありません。接続を確認してください。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572792
@@ -3622,7 +3622,7 @@
    "1641": 3451736,
    "13196": 3451352
   },
-  "en": ""
+  "en": "Error\nOK\nNo hardware was found.\nCheck the connection.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_183cf8",
@@ -3632,8 +3632,8 @@
   "prefix": "",
   "jp": "確認\nOK\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572788
@@ -3642,7 +3642,7 @@
    "1641": 3451880,
    "13196": 3451496
   },
-  "en": ""
+  "en": "Confirm\nOK\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_183d40",
@@ -3652,8 +3652,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nこの\"PlayStation BB Unit\"には有効な\"あなたのネット\nワーク設定ファイル\"がありません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572784
@@ -3662,7 +3662,7 @@
    "1641": 3451952,
    "13196": 3451568
   },
-  "en": ""
+  "en": "Error\nOK\nThis \"PlayStation BB Unit\" has\nno valid \"Your Network\nConfiguration file\"."
  },
  {
   "id": "setup_183dc0",
@@ -3672,8 +3672,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nこのメモリーカード(PS2)には有効な\"あなたのネット\nワーク設定ファイル\"がありません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572780
@@ -3682,7 +3682,7 @@
    "1641": 3452080,
    "13196": 3451696
   },
-  "en": ""
+  "en": "Error\nOK\nThis memory card (PS2) has\nno valid \"Your Network\nConfiguration file\"."
  },
  {
   "id": "setup_183e48",
@@ -3692,8 +3692,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nこの\"PlayStation BB Unit\"には有効な\"あなたのネット\nワーク設定ファイル\"がありません。\n別の読込先を選択するか、\"新規作成・追加\"で作成して\nください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572776
@@ -3702,7 +3702,7 @@
    "1641": 3452216,
    "13196": 3451832
   },
-  "en": ""
+  "en": "Error\nOK\nThis \"PlayStation BB Unit\" has\nno valid \"Your Network\nConfiguration file\".\nSelect another load location, or\ncreate one with\n\"Create or Add Setting\"."
  },
  {
   "id": "setup_183f28",
@@ -3712,8 +3712,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nこのメモリーカード(PS2)には有効な\"あなたのネット\nワーク設定ファイル\"がありません。\n\"新規作成・追加\"で作成してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572772
@@ -3722,7 +3722,7 @@
    "1641": 3452440,
    "13196": 3452056
   },
-  "en": ""
+  "en": "Error\nOK\nThis memory card (PS2) has\nno valid \"Your Network\nConfiguration file\".\nCreate one with\n\"Create or Add Setting\"."
  },
  {
   "id": "setup_183fe8",
@@ -3732,8 +3732,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nこのメモリーカード(PS2)には有効な\"あなたのネット\nワーク設定ファイル\"がありません。\n別の読込先を選択するか、\"新規作成・追加\"で作成して\nください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572768
@@ -3742,7 +3742,7 @@
    "1641": 3452632,
    "13196": 3452248
   },
-  "en": ""
+  "en": "Error\nOK\nThis memory card (PS2) has\nno valid \"Your Network\nConfiguration file\".\nSelect another load location, or\ncreate one with\n\"Create or Add Setting\"."
  },
  {
   "id": "setup_1840c8",
@@ -3752,8 +3752,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n組み合わせが10個あるため、この接続プロバイダー設定の\n変更はできません。\n\"設定の削除\"で既存の設定を削除してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572764
@@ -3762,7 +3762,7 @@
    "1641": 3452856,
    "13196": 3452472
   },
-  "en": ""
+  "en": "Error\nOK\nThere are 10 combinations, so\nthis provider setting cannot be\nchanged.\nDelete an existing setting with\n\"Delete Setting\"."
  },
  {
   "id": "setup_184188",
@@ -3772,8 +3772,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n組み合わせが6個あるため、この接続プロバイダー設定の\n変更はできません。\n\"設定の削除\"で既存の設定を削除してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572760
@@ -3782,7 +3782,7 @@
    "1641": 3453048,
    "13196": 3452664
   },
-  "en": ""
+  "en": "Error\nOK\nThere are 6 combinations, so\nthis provider setting cannot be\nchanged.\nDelete an existing setting with\n\"Delete Setting\"."
  },
  {
   "id": "setup_184240",
@@ -3792,8 +3792,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n組み合わせが10個ある場合、追加作成はできません。\n\"設定の削除\"で既存の設定を削除してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572756
@@ -3802,7 +3802,7 @@
    "1641": 3453232,
    "13196": 3452848
   },
-  "en": ""
+  "en": "Error\nOK\nThere are 10 combinations, so\nno more can be created.\nDelete an existing setting with\n\"Delete Setting\"."
  },
  {
   "id": "setup_1842d8",
@@ -3812,8 +3812,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n組み合わせが6個ある場合、追加作成はできません。\n\"設定の削除\"で既存の設定を削除してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572752
@@ -3822,7 +3822,7 @@
    "1641": 3453384,
    "13196": 3453000
   },
-  "en": ""
+  "en": "Error\nOK\nThere are 6 combinations, so\nno more can be created.\nDelete an existing setting with\n\"Delete Setting\"."
  },
  {
   "id": "setup_184370",
@@ -3832,8 +3832,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n接続プロバイダー設定が30個ある場合、追加作成は\nできません。\n\"設定の削除\"で既存の設定を削除してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572748
@@ -3842,7 +3842,7 @@
    "1641": 3453536,
    "13196": 3453152
   },
-  "en": ""
+  "en": "Error\nOK\nThere are 30 provider settings,\nso no more can be created.\nDelete an existing setting with\n\"Delete Setting\"."
  },
  {
   "id": "setup_184418",
@@ -3852,8 +3852,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n接続プロバイダー設定が4個ある場合、追加作成は\nできません。\n\"設定の削除\"で既存の設定を削除してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572744
@@ -3862,7 +3862,7 @@
    "1641": 3453704,
    "13196": 3453320
   },
-  "en": ""
+  "en": "Error\nOK\nThere are 4 provider settings,\nso no more can be created.\nDelete an existing setting with\n\"Delete Setting\"."
  },
  {
   "id": "setup_1844c0",
@@ -3872,8 +3872,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n接続プロバイダー設定が規定の数を超えているので、\n追加作成はできません。\n\"設定の削除\"で既存の設定を削除してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572740
@@ -3882,7 +3882,7 @@
    "1641": 3453872,
    "13196": 3453488
   },
-  "en": ""
+  "en": "Error\nOK\nThe number of provider settings\nis over the limit, so no more\ncan be created.\nDelete an existing setting with\n\"Delete Setting\"."
  },
  {
   "id": "setup_184580",
@@ -3892,8 +3892,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n\"PlayStation BB Unit\"には\n削除に必要な空き容量が不足しています。\n削除を行うには244KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572736
@@ -3902,7 +3902,7 @@
    "1641": 3454064,
    "13196": 3453680
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\n\"PlayStation BB Unit\" to delete.\nAt least 244 KB of free space\nis required."
  },
  {
   "id": "setup_184628",
@@ -3912,8 +3912,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)には\n削除に必要な空き容量が不足しています。\n削除を行うには94KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572732
@@ -3922,7 +3922,7 @@
    "1641": 3454232,
    "13196": 3453848
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 2 to delete.\nAt least 94 KB of free space\nis required."
  },
  {
   "id": "setup_1846f0",
@@ -3932,8 +3932,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口1のメモリーカード(PS2)には\n削除に必要な空き容量が不足しています。\n削除を行うには94KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572728
@@ -3942,7 +3942,7 @@
    "1641": 3454432,
    "13196": 3454048
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 1 to delete.\nAt least 94 KB of free space\nis required."
  },
  {
   "id": "setup_1847b8",
@@ -3952,8 +3952,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n\"PlayStation BB Unit\"には\n変更に必要な空き容量が不足しています。\n変更を行うには244KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572724
@@ -3962,7 +3962,7 @@
    "1641": 3454632,
    "13196": 3454248
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\n\"PlayStation BB Unit\" to change.\nAt least 244 KB of free space\nis required."
  },
  {
   "id": "setup_184860",
@@ -3972,8 +3972,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)には\n変更に必要な空き容量が不足しています。\n変更を行うには94KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572720
@@ -3982,7 +3982,7 @@
    "1641": 3454800,
    "13196": 3454416
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 2 to change.\nAt least 94 KB of free space\nis required."
  },
  {
   "id": "setup_184928",
@@ -3992,8 +3992,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口1のメモリーカード(PS2)には\n変更に必要な空き容量が不足しています。\n変更を行うには94KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572716
@@ -4002,7 +4002,7 @@
    "1641": 3455000,
    "13196": 3454616
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 1 to change.\nAt least 94 KB of free space\nis required."
  },
  {
   "id": "setup_1849f0",
@@ -4012,8 +4012,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n\"PlayStation BB Unit\"には\n保存に必要な空き容量が不足しています。\n保存を行うには244KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572712
@@ -4022,7 +4022,7 @@
    "1641": 3455200,
    "13196": 3454816
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\n\"PlayStation BB Unit\" to save.\nAt least 244 KB of free space\nis required."
  },
  {
   "id": "setup_184a98",
@@ -4032,8 +4032,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)には\n保存に必要な空き容量が不足しています。\n保存を行うには94KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572708
@@ -4042,7 +4042,7 @@
    "1641": 3455368,
    "13196": 3454984
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 2 to save.\nAt least 94 KB of free space\nis required."
  },
  {
   "id": "setup_184b60",
@@ -4052,8 +4052,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nMEMORY CARD差込口１のメモリーカード(PS2)には\n保存に必要な空き容量が不足しています。\n保存を行うには94KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572704
@@ -4062,7 +4062,7 @@
    "1641": 3455568,
    "13196": 3455184
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) in\nMEMORY CARD slot 1 to save.\nAt least 94 KB of free space\nis required."
  },
  {
   "id": "setup_184c28",
@@ -4072,8 +4072,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n保存に必要な空き容量が不足しています。\nこのデータを保存するには244KB以上の空き容量\nが必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572700
@@ -4082,7 +4082,7 @@
    "1641": 3455768,
    "13196": 3455384
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space to save.\nAt least 244 KB of free space\nis required to save this data."
  },
  {
   "id": "setup_184cc8",
@@ -4092,8 +4092,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n\"あなたのネットワーク設定ファイル\"を保存するために\n必要なメモリーカード(PS2)の空き容量が不足しています。\n94KB以上の空き容量が必要です。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572696
@@ -4102,7 +4102,7 @@
    "1641": 3455928,
    "13196": 3455544
   },
-  "en": ""
+  "en": "Error\nOK\nNot enough free space on the\nmemory card (PS2) to save\n\"Your Network Configuration\nfile\".\nAt least 94 KB of free space\nis required."
  },
  {
   "id": "setup_184da0",
@@ -4112,8 +4112,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n処理中のメモリーカード(PS2)が抜かれました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572692
@@ -4122,7 +4122,7 @@
    "1641": 3456144,
    "13196": 3455760
   },
-  "en": ""
+  "en": "Error\nOK\nThe memory card (PS2) was\nremoved during processing."
  },
  {
   "id": "setup_184df0",
@@ -4132,8 +4132,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n処理中のメモリーカード(PS2)が抜かれました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572688
@@ -4142,7 +4142,7 @@
    "1641": 3456224,
    "13196": 3455840
   },
-  "en": ""
+  "en": "Error\nOK\nThe memory card (PS2) was\nremoved during processing.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_184e78",
@@ -4152,8 +4152,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nメモリーカード(PS2)が接続されていません。\nメモリーカード(PS2)を接続してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572684
@@ -4162,7 +4162,7 @@
    "1641": 3456360,
    "13196": 3455976
   },
-  "en": ""
+  "en": "Error\nOK\nNo memory card (PS2) is\ninserted.\nInsert a memory card (PS2)."
  },
  {
   "id": "setup_184f00",
@@ -4172,8 +4172,8 @@
   "prefix": "",
   "jp": "確認\nOK\nMEMORY CARD差込口１に、別のメモリーカード(PS2)\nを接続してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572680
@@ -4182,7 +4182,7 @@
    "1641": 3456496,
    "13196": 3456112
   },
-  "en": ""
+  "en": "Confirm\nOK\nInsert another memory card (PS2)\ninto MEMORY CARD slot 1."
  },
  {
   "id": "setup_184f68",
@@ -4192,8 +4192,8 @@
   "prefix": "",
   "jp": "確認\nOK\n別の読込先を選択してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572676
@@ -4202,7 +4202,7 @@
    "1641": 3456600,
    "13196": 3456216
   },
-  "en": ""
+  "en": "Confirm\nOK\nSelect another load location."
  },
  {
   "id": "setup_184fa0",
@@ -4212,8 +4212,8 @@
   "prefix": "",
   "jp": "確認\nOK\n別の保存先を選択してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572672
@@ -4222,7 +4222,7 @@
    "1641": 3456656,
    "13196": 3456272
   },
-  "en": ""
+  "en": "Confirm\nOK\nSelect another save location."
  },
  {
   "id": "setup_184fd8",
@@ -4232,8 +4232,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nフォーマットに失敗しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572668
@@ -4242,7 +4242,7 @@
    "1641": 3456712,
    "13196": 3456328
   },
-  "en": ""
+  "en": "Error\nOK\nFormat failed."
  },
  {
   "id": "setup_185010",
@@ -4252,8 +4252,8 @@
   "prefix": "",
   "jp": "確認\nOK\nメモリーカード(PS2)のフォーマットが完了しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572664
@@ -4262,7 +4262,7 @@
    "1641": 3456768,
    "13196": 3456384
   },
-  "en": ""
+  "en": "Confirm\nOK\nThe memory card (PS2) has been\nformatted."
  },
  {
   "id": "setup_185068",
@@ -4272,8 +4272,8 @@
   "prefix": "",
   "jp": "フォーマット中\nフォーマット中です。\nMEMORY CARD差込口2のメモリーカード(PS2)を抜か\nないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572660
@@ -4282,7 +4282,7 @@
    "1641": 3456856,
    "13196": 3456472
   },
-  "en": ""
+  "en": "Format\nFormatting.\nDo not remove the\nmemory card (PS2) in\nMEMORY CARD slot 2."
  },
  {
   "id": "setup_1850f8",
@@ -4292,8 +4292,8 @@
   "prefix": "",
   "jp": "フォーマット中\nフォーマット中です。\nMEMORY CARD差込口1のメモリーカード(PS2)を抜か\nないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572656
@@ -4302,7 +4302,7 @@
    "1641": 3457000,
    "13196": 3456616
   },
-  "en": ""
+  "en": "Format\nFormatting.\nDo not remove the\nmemory card (PS2) in\nMEMORY CARD slot 1."
  },
  {
   "id": "setup_185188",
@@ -4312,8 +4312,8 @@
   "prefix": "",
   "jp": "確認\nする\nしない\nMEMORY CARD差込口2のメモリーカード(PS2)は\nフォーマットされていません。\nフォーマットしてよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572652
@@ -4322,7 +4322,7 @@
    "1641": 3457144,
    "13196": 3456760
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nThe memory card (PS2) in\nMEMORY CARD slot 2 is not\nformatted.\nDo you want to format it?"
  },
  {
   "id": "setup_185238",
@@ -4332,8 +4332,8 @@
   "prefix": "",
   "jp": "確認\nする\nしない\nMEMORY CARD差込口1のメモリーカード(PS2)は\nフォーマットされていません。\nフォーマットしてよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572648
@@ -4342,7 +4342,7 @@
    "1641": 3457320,
    "13196": 3456936
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nThe memory card (PS2) in\nMEMORY CARD slot 1 is not\nformatted.\nDo you want to format it?"
  },
  {
   "id": "setup_1852e8",
@@ -4352,8 +4352,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nその設定は存在しません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572644
@@ -4362,7 +4362,7 @@
    "1641": 3457496,
    "13196": 3457112
   },
-  "en": ""
+  "en": "Error\nOK\nThat setting does not exist."
  },
  {
   "id": "setup_185320",
@@ -4372,8 +4372,8 @@
   "prefix": "",
   "jp": "エラー\nOK\nすでに同じ名前の接続プロバイダー設定が存在します。\n設定名を異なるものに変更してください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572640
@@ -4382,7 +4382,7 @@
    "1641": 3457552,
    "13196": 3457168
   },
-  "en": ""
+  "en": "Error\nOK\nA provider setting with the same\nname already exists.\nChange the setting name."
  },
  {
   "id": "setup_1853b8",
@@ -4392,8 +4392,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n接続機器設定がいっぱいのため、\nこの接続機器の設定は行えません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572636
@@ -4402,7 +4402,7 @@
    "1641": 3457704,
    "13196": 3457320
   },
-  "en": ""
+  "en": "Error\nOK\nThe hardware settings are full,\nso this hardware cannot be\nset up."
  },
  {
   "id": "setup_185428",
@@ -4412,8 +4412,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n保存に失敗しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572632
@@ -4422,7 +4422,7 @@
    "1641": 3457816,
    "13196": 3457432
   },
-  "en": ""
+  "en": "Error\nOK\nSave failed."
  },
  {
   "id": "setup_185458",
@@ -4432,8 +4432,8 @@
   "prefix": "",
   "jp": "確認\nOK\n保存が完了しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572628
@@ -4442,7 +4442,7 @@
    "1641": 3457864,
    "13196": 3457480
   },
-  "en": ""
+  "en": "Confirm\nOK\nSave completed."
  },
  {
   "id": "setup_185488",
@@ -4452,8 +4452,8 @@
   "prefix": "",
   "jp": "保存中\n\"PlayStation BB Unit\"に保存中です。\n\"PlayStation 2\"本体の電源を切らないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572624
@@ -4462,7 +4462,7 @@
    "1641": 3457912,
    "13196": 3457528
   },
-  "en": ""
+  "en": "Saving\nSaving to the\n\"PlayStation BB Unit\".\nDo not turn off the\n\"PlayStation 2\" console."
  },
  {
   "id": "setup_185500",
@@ -4472,8 +4472,8 @@
   "prefix": "",
   "jp": "保存中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\n中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572620
@@ -4482,7 +4482,7 @@
    "1641": 3458032,
    "13196": 3457648
   },
-  "en": ""
+  "en": "Saving\nSaving to the memory card (PS2)\nin MEMORY CARD slot 2.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_185590",
@@ -4492,8 +4492,8 @@
   "prefix": "",
   "jp": "保存中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\n中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572616
@@ -4502,7 +4502,7 @@
    "1641": 3458176,
    "13196": 3457792
   },
-  "en": ""
+  "en": "Saving\nSaving to the memory card (PS2)\nin MEMORY CARD slot 1.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_185620",
@@ -4512,8 +4512,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n削除に失敗しました。\nこの接続機器の設定は行えません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572612
@@ -4522,7 +4522,7 @@
    "1641": 3458320,
    "13196": 3457936
   },
-  "en": ""
+  "en": "Error\nOK\nDeletion failed.\nThis hardware cannot be set up."
  },
  {
   "id": "setup_185680",
@@ -4532,8 +4532,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n削除に失敗しました。\n接続プロバイダー設定に異常があります。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572608
@@ -4542,7 +4542,7 @@
    "1641": 3458416,
    "13196": 3458032
   },
-  "en": ""
+  "en": "Error\nOK\nDeletion failed.\nThere is a problem with the\nprovider setting.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_185720",
@@ -4552,8 +4552,8 @@
   "prefix": "",
   "jp": "エラー\nOK\n削除に失敗しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572604
@@ -4562,7 +4562,7 @@
    "1641": 3458576,
    "13196": 3458192
   },
-  "en": ""
+  "en": "Error\nOK\nDeletion failed."
  },
  {
   "id": "setup_185750",
@@ -4572,8 +4572,8 @@
   "prefix": "",
   "jp": "確認\nOK\n削除が完了しました。\n新しい接続機器の設定が可能になりました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572600
@@ -4582,7 +4582,7 @@
    "1641": 3458624,
    "13196": 3458240
   },
-  "en": ""
+  "en": "Confirm\nOK\nDeletion completed.\nNew hardware can now be set up."
  },
  {
   "id": "setup_1857b8",
@@ -4592,8 +4592,8 @@
   "prefix": "",
   "jp": "確認\nOK\n削除が完了しました。\nネットワーク設定メニューに戻ります。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572596
@@ -4602,7 +4602,7 @@
    "1641": 3458728,
    "13196": 3458344
   },
-  "en": ""
+  "en": "Confirm\nOK\nDeletion completed.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_185818",
@@ -4612,8 +4612,8 @@
   "prefix": "",
   "jp": "確認\nOK\n削除が完了しました。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572592
@@ -4622,7 +4622,7 @@
    "1641": 3458824,
    "13196": 3458440
   },
-  "en": ""
+  "en": "Confirm\nOK\nDeletion completed."
  },
  {
   "id": "setup_185848",
@@ -4632,8 +4632,8 @@
   "prefix": "",
   "jp": "削除中\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"の使用できない組み合わせを削除中\nです。\n\"PlayStation 2\"本体の電源を切らないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572588
@@ -4642,7 +4642,7 @@
    "1641": 3458872,
    "13196": 3458488
   },
-  "en": ""
+  "en": "Deleting\nDeleting unusable combinations\nfrom \"Your Network Configuration\nfile\" on the\n\"PlayStation BB Unit\".\nDo not turn off the\n\"PlayStation 2\" console."
  },
  {
   "id": "setup_185930",
@@ -4652,8 +4652,8 @@
   "prefix": "",
   "jp": "削除中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"の使用で\nきない組み合わせを削除中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572584
@@ -4662,7 +4662,7 @@
    "1641": 3459104,
    "13196": 3458720
   },
-  "en": ""
+  "en": "Deleting\nDeleting unusable combinations\nfrom \"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 2.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_185a30",
@@ -4672,8 +4672,8 @@
   "prefix": "",
   "jp": "削除中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"の使用で\nきない組み合わせを削除中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572580
@@ -4682,7 +4682,7 @@
    "1641": 3459360,
    "13196": 3458976
   },
-  "en": ""
+  "en": "Deleting\nDeleting unusable combinations\nfrom \"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 1.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_185b30",
@@ -4692,8 +4692,8 @@
   "prefix": "",
   "jp": "削除中\n\"PlayStation BB Unit\"に保存されている接続機器設定\nを削除中です。\n\"PlayStation 2\"本体の電源を切らないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572576
@@ -4702,7 +4702,7 @@
    "1641": 3459616,
    "13196": 3459232
   },
-  "en": ""
+  "en": "Deleting\nDeleting the hardware setting\non the \"PlayStation BB Unit\".\nDo not turn off the\n\"PlayStation 2\" console."
  },
  {
   "id": "setup_185bd0",
@@ -4712,8 +4712,8 @@
   "prefix": "",
   "jp": "削除中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている接続機器設定を削除中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572572
@@ -4722,7 +4722,7 @@
    "1641": 3459776,
    "13196": 3459392
   },
-  "en": ""
+  "en": "Deleting\nDeleting the hardware setting\non the memory card (PS2)\nin MEMORY CARD slot 2.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_185c90",
@@ -4732,8 +4732,8 @@
   "prefix": "",
   "jp": "削除中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている接続機器設定を削除中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572568
@@ -4742,7 +4742,7 @@
    "1641": 3459968,
    "13196": 3459584
   },
-  "en": ""
+  "en": "Deleting\nDeleting the hardware setting\non the memory card (PS2)\nin MEMORY CARD slot 1.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_185d50",
@@ -4752,8 +4752,8 @@
   "prefix": "",
   "jp": "削除中\n\"PlayStation BB Unit\"に保存されている接続プロバイ\nダー設定を削除中です。\n\"PlayStation 2\"本体の電源を切らないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572564
@@ -4762,7 +4762,7 @@
    "1641": 3460160,
    "13196": 3459776
   },
-  "en": ""
+  "en": "Deleting\nDeleting the provider setting\non the \"PlayStation BB Unit\".\nDo not turn off the\n\"PlayStation 2\" console."
  },
  {
   "id": "setup_185e00",
@@ -4772,8 +4772,8 @@
   "prefix": "",
   "jp": "削除中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている接続プロバイダー設定を削除中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572560
@@ -4782,7 +4782,7 @@
    "1641": 3460336,
    "13196": 3459952
   },
-  "en": ""
+  "en": "Deleting\nDeleting the provider setting\non the memory card (PS2)\nin MEMORY CARD slot 2.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_185ec8",
@@ -4792,8 +4792,8 @@
   "prefix": "",
   "jp": "削除中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている接続プロバイダー設定を削除中です。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572556
@@ -4802,7 +4802,7 @@
    "1641": 3460536,
    "13196": 3460152
   },
-  "en": ""
+  "en": "Deleting\nDeleting the provider setting\non the memory card (PS2)\nin MEMORY CARD slot 1.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_185f90",
@@ -4812,8 +4812,8 @@
   "prefix": "",
   "jp": "削除中\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"を削除中です。\n\"PlayStation 2\"本体の電源を切らないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572552
@@ -4822,7 +4822,7 @@
    "1641": 3460736,
    "13196": 3460352
   },
-  "en": ""
+  "en": "Deleting\nDeleting \"Your Network\nConfiguration file\"\non the \"PlayStation BB Unit\".\nDo not turn off the\n\"PlayStation 2\" console."
  },
  {
   "id": "setup_186050",
@@ -4832,8 +4832,8 @@
   "prefix": "",
   "jp": "削除中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"を削除中\nです。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572548
@@ -4842,7 +4842,7 @@
    "1641": 3460928,
    "13196": 3460544
   },
-  "en": ""
+  "en": "Deleting\nDeleting \"Your Network\nConfiguration file\"\non the memory card (PS2)\nin MEMORY CARD slot 2.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_186130",
@@ -4852,8 +4852,8 @@
   "prefix": "",
   "jp": "削除中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"を削除中\nです。\nメモリーカード(PS2)を抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572544
@@ -4862,7 +4862,7 @@
    "1641": 3461152,
    "13196": 3460768
   },
-  "en": ""
+  "en": "Deleting\nDeleting \"Your Network\nConfiguration file\"\non the memory card (PS2)\nin MEMORY CARD slot 1.\nDo not remove the\nmemory card (PS2)."
  },
  {
   "id": "setup_186210",
@@ -4872,8 +4872,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n接続機器設定がいっぱいです。\n\"%s\"\nこの機器は対応していないか、現在接続されていません。\n削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572540
@@ -4882,7 +4882,7 @@
    "1641": 3461376,
    "13196": 3460992
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nThe hardware settings are full.\n\"%s\"\nThis hardware is not supported\nor is not currently connected.\nDo you want to delete it?"
  },
  {
   "id": "setup_1862d0",
@@ -4892,8 +4892,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n接続機器設定がいっぱいです。\n\"%s\"\nこの接続機器設定は現在使用されていません。\n削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572536
@@ -4902,7 +4902,7 @@
    "1641": 3461568,
    "13196": 3461184
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nThe hardware settings are full.\n\"%s\"\nThis hardware setting is not\ncurrently in use.\nDo you want to delete it?"
  },
  {
   "id": "setup_186380",
@@ -4912,8 +4912,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\nこの接続プロバイダー設定の削除を実行しますか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572532
@@ -4922,7 +4922,7 @@
    "1641": 3461744,
    "13196": 3461360
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nDo you want to delete this\nprovider setting?"
  },
  {
   "id": "setup_1863e0",
@@ -4932,8 +4932,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"は完全に削除されます。\n本当に削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572528
@@ -4942,7 +4942,7 @@
    "1641": 3461840,
    "13196": 3461456
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" on the\n\"PlayStation BB Unit\" will be\ncompletely deleted.\nDo you really want to delete it?"
  },
  {
   "id": "setup_1864a8",
@@ -4952,8 +4952,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は完全に\n削除されます。\n本当に削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572524
@@ -4962,7 +4962,7 @@
    "1641": 3462040,
    "13196": 3461656
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 2 will be\ncompletely deleted.\nDo you really want to delete it?"
  },
  {
   "id": "setup_186590",
@@ -4972,8 +4972,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は完全に\n削除されます。\n本当に削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572520
@@ -4982,7 +4982,7 @@
    "1641": 3462272,
    "13196": 3461888
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 1 will be\ncompletely deleted.\nDo you really want to delete it?"
  },
  {
   "id": "setup_186678",
@@ -4992,8 +4992,8 @@
   "prefix": "",
   "jp": "確認\nOK\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"は使用できません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572516
@@ -5002,7 +5002,7 @@
    "1641": 3462504,
    "13196": 3462120
   },
-  "en": ""
+  "en": "Confirm\nOK\n\"Your Network Configuration\nfile\" on the\n\"PlayStation BB Unit\"\ncannot be used."
  },
  {
   "id": "setup_186700",
@@ -5012,8 +5012,8 @@
   "prefix": "",
   "jp": "確認\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は使用で\nきません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572512
@@ -5022,7 +5022,7 @@
    "1641": 3462640,
    "13196": 3462256
   },
-  "en": ""
+  "en": "Confirm\nOK\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 2\ncannot be used."
  },
  {
   "id": "setup_1867a8",
@@ -5032,8 +5032,8 @@
   "prefix": "",
   "jp": "確認\nOK\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は使用で\nきません。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572508
@@ -5042,7 +5042,7 @@
    "1641": 3462808,
    "13196": 3462424
   },
-  "en": ""
+  "en": "Confirm\nOK\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 1\ncannot be used."
  },
  {
   "id": "setup_186850",
@@ -5052,8 +5052,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"に使用できない組み合わせがあり\nます。\nこの組み合わせを削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572504
@@ -5062,7 +5062,7 @@
    "1641": 3462976,
    "13196": 3462592
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the\n\"PlayStation BB Unit\" contains\nunusable combinations.\nDo you want to delete them?"
  },
  {
   "id": "setup_186940",
@@ -5072,8 +5072,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"に使用で\nきない組み合わせがあります。\nこの組み合わせを削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572500
@@ -5082,7 +5082,7 @@
    "1641": 3463216,
    "13196": 3462832
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 2 contains\nunusable combinations.\nDo you want to delete them?"
  },
  {
   "id": "setup_186a50",
@@ -5092,8 +5092,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"に使用で\nきない組み合わせがあります。\nこの組み合わせを削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572496
@@ -5102,7 +5102,7 @@
    "1641": 3463488,
    "13196": 3463104
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 1 contains\nunusable combinations.\nDo you want to delete them?"
  },
  {
   "id": "setup_186b60",
@@ -5112,8 +5112,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネット\nワーク設定ファイル\"は壊れているため使用できません。\n削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572492
@@ -5122,7 +5122,7 @@
    "1641": 3463760,
    "13196": 3463376
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the\n\"PlayStation BB Unit\" is\ncorrupted and cannot be used.\nDo you want to delete it?"
  },
  {
   "id": "setup_186c38",
@@ -5132,8 +5132,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は壊れて\nいるため使用できません。\n削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572488
@@ -5142,7 +5142,7 @@
    "1641": 3463976,
    "13196": 3463592
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 2 is\ncorrupted and cannot be used.\nDo you want to delete it?"
  },
  {
   "id": "setup_186d28",
@@ -5152,8 +5152,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は壊れて\nいるため使用できません。\n削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572484
@@ -5162,7 +5162,7 @@
    "1641": 3464216,
    "13196": 3463832
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 1 is\ncorrupted and cannot be used.\nDo you want to delete it?"
  },
  {
   "id": "setup_186e18",
@@ -5172,8 +5172,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"は他の\"PlayStation 2\"本体で作成\nされたものであるため使用できません。\n削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572480
@@ -5182,7 +5182,7 @@
    "1641": 3464456,
    "13196": 3464072
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the\n\"PlayStation BB Unit\" cannot be\nused. It was created on another\n\"PlayStation 2\" console.\nDo you want to delete it?"
  },
  {
   "id": "setup_186f18",
@@ -5192,8 +5192,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"は\n他の\"PlayStation 2\"本体で作成されたものであるため\n使用できません。\n削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572476
@@ -5202,7 +5202,7 @@
    "1641": 3464712,
    "13196": 3464328
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 2 cannot be\nused. It was created on another\n\"PlayStation 2\" console.\nDo you want to delete it?"
  },
  {
   "id": "setup_187038",
@@ -5212,8 +5212,8 @@
   "prefix": "",
   "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"は\n他の\"PlayStation 2\"本体で作成されたものであるため\n使用できません。\n削除してよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572472
@@ -5222,7 +5222,7 @@
    "1641": 3465000,
    "13196": 3464616
   },
-  "en": ""
+  "en": "Error\nYes\nNo\n\"Your Network Configuration\nfile\" on the memory card (PS2)\nin MEMORY CARD slot 1 cannot be\nused. It was created on another\n\"PlayStation 2\" console.\nDo you want to delete it?"
  },
  {
   "id": "setup_187158",
@@ -5232,8 +5232,8 @@
   "prefix": "",
   "jp": "確認\n終了する\n終了しない\n終了してよろしいですか？\nメモリーカード(PS2)を接続している場合、終了中に\nメモリーカード(PS2)は抜かないでください。",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572468
@@ -5242,7 +5242,7 @@
    "1641": 3465288,
    "13196": 3464904
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nDo you want to exit?\nIf a memory card (PS2) is\ninserted, do not remove it while\nexiting."
  },
  {
   "id": "setup_187228",
@@ -5252,8 +5252,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n中断して元の画面に戻ります。よろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572464
@@ -5262,7 +5262,7 @@
    "1641": 3465496,
    "13196": 3465112
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nCancel and return to the\nprevious screen.\nIs this OK?"
  },
  {
   "id": "setup_187288",
@@ -5272,8 +5272,8 @@
   "prefix": "",
   "jp": "確認\nはい\nいいえ\n中断してネットワーク設定メニューに戻ります。\nよろしいですか？",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "prompt",
+  "status": "done",
   "notes": "",
   "slots": [
    1572460
@@ -5282,7 +5282,7 @@
    "1641": 3465592,
    "13196": 3465208
   },
-  "en": ""
+  "en": "Confirm\nYes\nNo\nCancel and return to the\nNetwork Settings Menu.\nIs this OK?"
  },
  {
   "id": "setup_187300",
@@ -5293,7 +5293,7 @@
   "jp": "オプション",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1572448
@@ -5302,7 +5302,7 @@
    "1641": 3465712,
    "13196": 3465328
   },
-  "en": ""
+  "en": "Options"
  },
  {
   "id": "setup_187310",
@@ -5313,7 +5313,7 @@
   "jp": "設定内容一覧",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1572428,
@@ -5323,7 +5323,7 @@
    "1641": 3465728,
    "13196": 3465344
   },
-  "en": ""
+  "en": "Settings List"
  },
  {
   "id": "setup_187328",
@@ -5334,7 +5334,7 @@
   "jp": "詳細設定",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1572424
@@ -5343,7 +5343,7 @@
    "1641": 3465752,
    "13196": 3465368
   },
-  "en": ""
+  "en": "Advanced Setup"
  },
  {
   "id": "setup_19d0d8",
@@ -5354,7 +5354,7 @@
   "jp": "必要",
   "max": null,
   "box": "setup",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    1573444
@@ -5363,7 +5363,7 @@
    "1641": 3529832,
    "13196": 3529456
   },
-  "en": ""
+  "en": "Needed"
  },
  {
   "id": "setup_19d0e0",
@@ -5373,8 +5373,8 @@
   "prefix": "",
   "jp": "×",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572456
@@ -5383,7 +5383,7 @@
    "1641": 3529840,
    "13196": 3529464
   },
-  "en": ""
+  "en": "Cross"
  },
  {
   "id": "setup_19d0e8",
@@ -5393,8 +5393,8 @@
   "prefix": "",
   "jp": "○",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572452
@@ -5403,7 +5403,7 @@
    "1641": 3529848,
    "13196": 3529472
   },
-  "en": ""
+  "en": "Circle"
  },
  {
   "id": "setup_19d0f0",
@@ -5413,8 +5413,8 @@
   "prefix": "",
   "jp": "表示",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572444
@@ -5423,7 +5423,7 @@
    "1641": 3529856,
    "13196": 3529480
   },
-  "en": ""
+  "en": "Display"
  },
  {
   "id": "setup_19d0f8",
@@ -5433,8 +5433,8 @@
   "prefix": "",
   "jp": "空白",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572440
@@ -5443,7 +5443,7 @@
    "1641": 3529864,
    "13196": 3529488
   },
-  "en": ""
+  "en": "Space"
  },
  {
   "id": "setup_19d100",
@@ -5453,8 +5453,8 @@
   "prefix": "",
   "jp": "変換",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572436
@@ -5463,7 +5463,7 @@
    "1641": 3529872,
    "13196": 3529496
   },
-  "en": ""
+  "en": "Convert"
  },
  {
   "id": "setup_19d108",
@@ -5473,8 +5473,8 @@
   "prefix": "",
   "jp": "次へ",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572432
@@ -5483,7 +5483,7 @@
    "1641": 3529880,
    "13196": 3529504
   },
-  "en": ""
+  "en": "Next"
  },
  {
   "id": "setup_19d110",
@@ -5493,8 +5493,8 @@
   "prefix": "",
   "jp": "削除",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572420
@@ -5503,7 +5503,7 @@
    "1641": 3529888,
    "13196": 3529512
   },
-  "en": ""
+  "en": "Delete"
  },
  {
   "id": "setup_19d118",
@@ -5513,8 +5513,8 @@
   "prefix": "",
   "jp": "入力",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572416
@@ -5523,7 +5523,7 @@
    "1641": 3529896,
    "13196": 3529520
   },
-  "en": ""
+  "en": "Enter"
  },
  {
   "id": "setup_19d120",
@@ -5533,8 +5533,8 @@
   "prefix": "",
   "jp": "決定",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572412
@@ -5543,7 +5543,7 @@
    "1641": 3529904,
    "13196": 3529528
   },
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "setup_19d128",
@@ -5553,8 +5553,8 @@
   "prefix": "",
   "jp": "戻る",
   "max": null,
-  "box": "setup",
-  "status": "todo",
+  "box": "button",
+  "status": "done",
   "notes": "",
   "slots": [
    1572408
@@ -5563,7 +5563,7 @@
    "1641": 3529912,
    "13196": 3529536
   },
-  "en": ""
+  "en": "Back"
  },
  {
   "id": "setup_19d130",

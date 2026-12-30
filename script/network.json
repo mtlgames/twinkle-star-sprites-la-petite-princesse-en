@@ -59,10 +59,10 @@
   "size": 24,
   "jp": "\"DNAS\"認証中です",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "status",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Authenticating \"DNAS\"..."
  },
  {
   "id": "1795244_005",
@@ -72,10 +72,10 @@
   "size": 74,
   "jp": "{scale15}\"DNAS\"は株式会社ソニー・コンピュータエンタテインメントの商標です",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "legal",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale15}\"DNAS\" is a trademark of Sony Computer Entertainment Inc."
  },
  {
   "id": "1795244_006",
@@ -85,10 +85,10 @@
   "size": 42,
   "jp": "{color5}×{color1}ボタンで中止してメニューに戻ります",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "cancel",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color5}X{color1} button: cancel, return to menu"
  },
  {
   "id": "1795244_007",
@@ -98,10 +98,10 @@
   "size": 34,
   "jp": "\"DNAS\"認証を中止しました.",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "cancelled",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"DNAS\" authentication stopped."
  },
  {
   "id": "1795244_008",
@@ -111,10 +111,10 @@
   "size": 68,
   "jp": "回線を切断しました。{br}ケーブルが接続されているか確認してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "offline",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The line was disconnected.{br}Check that the cable is connected."
  },
  {
   "id": "1795244_009",
@@ -124,10 +124,10 @@
   "size": 36,
   "jp": "\"DNAS\"初期化に失敗しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"DNAS\" initialization failed."
  },
  {
   "id": "1795244_010",
@@ -137,10 +137,10 @@
   "size": 34,
   "jp": "\"DNAS\"エラー(     )",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "number",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "DNAS error (     )"
  },
  {
   "id": "1795244_011",
@@ -150,10 +150,10 @@
   "size": 28,
   "jp": "通信エラー (     )",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "number",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Line error (     )"
  },
  {
   "id": "1795244_012",
@@ -163,10 +163,10 @@
   "size": 108,
   "jp": "現在\"DNAS\"サーバーが処理を受け付けることができません。{br}しばらく時間をおいてから再接続してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The \"DNAS\" server cannot process requests right now.{br}Please wait a while, then reconnect."
  },
  {
   "id": "1795244_013",
@@ -176,10 +176,10 @@
   "size": 50,
   "jp": "タイトルの\"DNAS\"認証サービス期間以前です。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"DNAS\" service for this title has not started yet."
  },
  {
   "id": "1795244_014",
@@ -189,10 +189,10 @@
   "size": 56,
   "jp": "タイトルの\"DNAS\"認証サービス期間が終了しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"DNAS\" service for this title has ended."
  },
  {
   "id": "1795244_015",
@@ -202,10 +202,10 @@
   "size": 44,
   "jp": "全ての\"DNAS\"サービスが終了しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "All \"DNAS\" services have ended."
  },
  {
   "id": "1795244_016",
@@ -215,10 +215,10 @@
   "size": 100,
   "jp": "\"DNAS\"サーバーとの接続がタイムアウトしました。{br}しばらく時間をおいてから再接続してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The connection to the \"DNAS\" server timed out.{br}Please wait a while, then reconnect."
  },
  {
   "id": "1795244_017",
@@ -228,10 +228,10 @@
   "size": 84,
   "jp": "サーバーが正常に動作しておりません。{br}しばらく時間をおいてから再接続してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The server is not operating normally.{br}Please wait a while, then reconnect."
  },
  {
   "id": "1795244_018",
@@ -241,10 +241,10 @@
   "size": 36,
   "jp": "\"DNAS\"エラーがおこりました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A \"DNAS\" error occurred."
  },
  {
   "id": "1795244_019",
@@ -254,10 +254,10 @@
   "size": 34,
   "jp": "\"DNAS\"サーバーエラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "\"DNAS\" server error."
  },
  {
   "id": "1795244_020",
@@ -267,10 +267,10 @@
   "size": 108,
   "jp": "現在\"DNAS\"サーバーが処理を受け付けることができません。{br}しばらく時間をおいてから再接続してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The \"DNAS\" server cannot process requests right now.{br}Please wait a while, then reconnect."
  },
  {
   "id": "1795244_021",
@@ -280,10 +280,10 @@
   "size": 22,
   "jp": "機器情報エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hardware information error."
  },
  {
   "id": "1795244_022",
@@ -293,10 +293,10 @@
   "size": 22,
   "jp": "機器情報エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hardware information error."
  },
  {
   "id": "1795244_023",
@@ -306,10 +306,10 @@
   "size": 22,
   "jp": "機器情報エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hardware information error."
  },
  {
   "id": "1795244_024",
@@ -319,10 +319,10 @@
   "size": 22,
   "jp": "機器情報エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hardware information error."
  },
  {
   "id": "1795244_025",
@@ -332,10 +332,10 @@
   "size": 34,
   "jp": "ネットワーク接続を中断しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The network connection was interrupted."
  },
  {
   "id": "1795244_026",
@@ -345,10 +345,10 @@
   "size": 36,
   "jp": "プロキシの設定にエラーがあります。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There is an error in the proxy settings."
  },
  {
   "id": "1795244_027",
@@ -358,10 +358,10 @@
   "size": 76,
   "jp": "通信がタイムアウトしました。{br}しばらく時間をおいてから再接続してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The connection timed out.{br}Please wait a while, then reconnect."
  },
  {
   "id": "1795244_028",
@@ -371,10 +371,10 @@
   "size": 46,
   "jp": "\"DNAS\"サーバーへの接続に失敗しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Could not connect to the \"DNAS\" server."
  },
  {
   "id": "1795244_029",
@@ -384,10 +384,10 @@
   "size": 80,
   "jp": "DNSサーバーの応答にエラーがあります。{br}ネットワーク設定を確認してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The DNS server returned an error.{br}Please check your network settings."
  },
  {
   "id": "1795244_030",
@@ -397,10 +397,10 @@
   "size": 78,
   "jp": "DNSサーバーからの応答がありません。{br}ネットワーク設定を確認してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "There was no response from the DNS server.{br}Please check your network settings."
  },
  {
   "id": "1795244_031",
@@ -410,10 +410,10 @@
   "size": 80,
   "jp": "DNSサーバーの応答にエラーがあります。{br}ネットワーク設定を確認してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The DNS server returned an error.{br}Please check your network settings."
  },
  {
   "id": "1795244_032",
@@ -423,10 +423,10 @@
   "size": 80,
   "jp": "DNSサーバーの応答にエラーがあります。{br}ネットワーク設定を確認してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The DNS server returned an error.{br}Please check your network settings."
  },
  {
   "id": "1795244_033",
@@ -436,10 +436,10 @@
   "size": 58,
   "jp": "DNSエラーです。{br}ネットワーク設定を確認してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "DNS error.{br}Please check your network settings."
  },
  {
   "id": "1795244_034",
@@ -449,10 +449,10 @@
   "size": 46,
   "jp": "\"DNAS\"サーバーへの接続に失敗しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Could not connect to the \"DNAS\" server."
  },
  {
   "id": "1795244_035",
@@ -462,10 +462,10 @@
   "size": 76,
   "jp": "通信がタイムアウトしました。{br}しばらく時間をおいてから再接続してください。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "The connection timed out.{br}Please wait a while, then reconnect."
  },
  {
   "id": "1795244_036",
@@ -475,10 +475,10 @@
   "size": 46,
   "jp": "\"DNAS\"サーバーへの接続に失敗しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Could not connect to the \"DNAS\" server."
  },
  {
   "id": "1795244_037",
@@ -488,10 +488,10 @@
   "size": 46,
   "jp": "\"DNAS\"サーバーへの接続に失敗しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Could not connect to the \"DNAS\" server."
  },
  {
   "id": "1795244_038",
@@ -501,10 +501,10 @@
   "size": 46,
   "jp": "\"DNAS\"サーバーへの接続に失敗しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Could not connect to the \"DNAS\" server."
  },
  {
   "id": "1795244_039",
@@ -514,10 +514,10 @@
   "size": 18,
   "jp": "通信エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Communication error."
  },
  {
   "id": "1795244_040",
@@ -527,10 +527,10 @@
   "size": 18,
   "jp": "通信エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Communication error."
  },
  {
   "id": "1795244_041",
@@ -540,10 +540,10 @@
   "size": 18,
   "jp": "通信エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Communication error."
  },
  {
   "id": "1795244_042",
@@ -553,10 +553,10 @@
   "size": 18,
   "jp": "通信エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Communication error."
  },
  {
   "id": "1795244_043",
@@ -566,10 +566,10 @@
   "size": 18,
   "jp": "通信エラーです。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Communication error."
  },
  {
   "id": "1795244_044",
@@ -579,10 +579,10 @@
   "size": 46,
   "jp": "\"DNAS\"サーバーへの接続に失敗しました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Could not connect to the \"DNAS\" server."
  },
  {
   "id": "1795244_045",
@@ -592,9 +592,9 @@
   "size": 36,
   "jp": "\"DNAS\"エラーがおこりました。",
   "max": null,
-  "box": "network",
-  "status": "todo",
+  "box": "dnas",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "A \"DNAS\" error occurred."
  }
 ]

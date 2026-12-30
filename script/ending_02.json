@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743042_005",
@@ -72,10 +72,10 @@
   "size": 54,
   "jp": "{color1}私の願いは決まってるってこと{br}・・はじめから・・・",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I've known what my wish would be{br}...right from the very start..."
  },
  {
   "id": "1743042_006",
@@ -85,10 +85,10 @@
   "size": 74,
   "jp": "{color1}私のライバルを返して！{br}元の関係に戻して！{br}こんな生活、たえられない！",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Give me back my rival!{br}Put things back the way they were!{br}I can't take living like this!"
  },
  {
   "id": "1743042_007",
@@ -98,10 +98,10 @@
   "size": 36,
   "jp": "{color1}わかったで！元の状態にもどれー！",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Gotcha! Back to how it waaas!"
  },
  {
   "id": "1743042_008",
@@ -111,10 +111,10 @@
   "size": 26,
   "jp": "{color1}ラン、待ちなさーい！！",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ran, get back here!!"
  },
  {
   "id": "1743042_009",
@@ -124,10 +124,10 @@
   "size": 56,
   "jp": "{color1}うわぁ！今日は戦うのはやめにして{br}競争でもしようよ～",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Whoa! Let's not fight today!{br}How about we have a race instead?"
  },
  {
   "id": "1743042_010",
@@ -137,10 +137,10 @@
   "size": 82,
   "jp": "{color1}なーに言ってるの！！{br}妖精族と竜族は敵同士なの！{br}かーくーごーしーなーさーい！",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}What are you talking about!!{br}Fairies and dragons are enemies!{br}Pre-pare! Your-self!"
  },
  {
   "id": "1743042_011",
@@ -150,10 +150,10 @@
   "size": 16,
   "jp": "{color1}ピッピピー！",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Pip pippip!"
  },
  {
   "id": "1743042_012",
@@ -163,10 +163,10 @@
   "size": 102,
   "jp": "{color1}え？・・うん、そうね、しかたない{br}今日は競争にしましょう！{br}ま、スピード勝負でも{br}負けないけどね！",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Huh? ...Yeah, okay. Guess I have to.{br}Today, we race!{br}Not that you'll beat me{br}on speed, either!"
  },
  {
   "id": "1743042_013",
@@ -176,10 +176,10 @@
   "size": 30,
   "jp": "{color1}わーい、ヤッピールッピー！",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Yay, yippee-lippee!"
  },
  {
   "id": "1743042_014",
@@ -189,9 +189,9 @@
   "size": 10,
   "jp": "{color1}ふふっ",
   "max": null,
-  "box": "ending_02",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Heehee."
  }
 ]

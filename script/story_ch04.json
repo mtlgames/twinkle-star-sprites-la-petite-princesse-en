@@ -59,10 +59,11 @@
   "size": 18,
   "jp": "{color4}よく来たな・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}So you've come...",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_005",
@@ -72,10 +73,11 @@
   "size": 58,
   "jp": "{color4}お前たちが来るのは{br}悪魔プロファイリングして予測済みだ",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}I knew you were on your way.{br}My demonic profiling foresaw it all.",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_006",
@@ -85,10 +87,11 @@
   "size": 18,
   "jp": "{color4}聞いて驚くな！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Try not to be too shocked!",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_007",
@@ -98,10 +101,11 @@
   "size": 44,
   "jp": "{color4}・・時の王様{br}「タイマ・バラミート」・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}...The King of Time,{br}\"Timer Buttermeat\"...",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_008",
@@ -111,10 +115,11 @@
   "size": 38,
   "jp": "{color4}年齢は５歳・・{br}体重は５０キロ・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Age: 5...{br}Weight: 50 kilos...",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_009",
@@ -124,10 +129,11 @@
   "size": 34,
   "jp": "{color4}お供に ゾウを連れている・・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Travels with an elephant...",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_010",
@@ -137,10 +143,11 @@
   "size": 24,
   "jp": "王様？{br}バラミート？？",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "King?{br}Buttermeat??",
+  "speaker": "Time"
  },
  {
   "id": "1732944_011",
@@ -150,10 +157,11 @@
   "size": 12,
   "jp": "私のこと？",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Does he mean me?",
+  "speaker": "Time"
  },
  {
   "id": "1732944_012",
@@ -163,10 +171,11 @@
   "size": 34,
   "jp": "{color3}らしいな{br}間違いだらけだが・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Looks like it.{br}He got just about everything wrong...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732944_013",
@@ -176,10 +185,11 @@
   "size": 62,
   "jp": "{color3}バラミートって・・肉か？{br}いーかげんな事ばかり言いやがって",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Buttermeat... Is that a cut of meat?{br}Quit making stuff up!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732944_014",
@@ -189,10 +199,11 @@
   "size": 34,
   "jp": "{color3}なにが！{br}プロファイリングだ！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Some profiler{br}you are!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732944_015",
@@ -202,10 +213,11 @@
   "size": 52,
   "jp": "そもそもタイム ５０キロもないし{br}５歳でもないよ？",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "For starters, Time isn't even close{br}to 50 kilos, and I'm not 5, either!",
+  "speaker": "Time"
  },
  {
   "id": "1732944_016",
@@ -215,10 +227,11 @@
   "size": 32,
   "jp": "合ってる個所がない感じだよね～",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Like, there's not one thing right in there!",
+  "speaker": "Time"
  },
  {
   "id": "1732944_017",
@@ -228,10 +241,11 @@
   "size": 16,
   "jp": "{color4}ううっ・・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Urrgh...",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_018",
@@ -241,10 +255,11 @@
   "size": 58,
   "jp": "{color4}{scale3}と、とぼけるんじゃーない！{br}ネタはあがってるんだ！！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}D-Don't play dumb!{br}I've got all the dirt on you!!",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_019",
@@ -254,10 +269,11 @@
   "size": 56,
   "jp": "{color4}{scale3}オレの名はガオガオ！{br}魔界では名をはせた名探偵だ！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}The name's Gaogao!{br}Ace detective, and a legend{br}in the demon world!",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_020",
@@ -267,10 +283,11 @@
   "size": 36,
   "jp": "{color6}自分はデビ・ポリスであります！{br}",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}And I am Devi Police, sir!",
+  "speaker": "Devi Police"
  },
  {
   "id": "1732944_021",
@@ -280,10 +297,11 @@
   "size": 64,
   "jp": "{color6}ガオガオ様は先輩であります！{br}間違いには目をつぶるであります",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}Gaogao-sama is my superior, sir!{br}Please overlook his mistakes, sir!",
+  "speaker": "Devi Police"
  },
  {
   "id": "1732944_022",
@@ -293,10 +311,11 @@
   "size": 22,
   "jp": "{color4}・・・・・・・・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}.........",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_023",
@@ -306,10 +325,11 @@
   "size": 52,
   "jp": "{color4}{scale3}よけいなこと言うなっ！{br}フォローになってない！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}Nobody asked you!{br}You're not helping!",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_024",
@@ -319,10 +339,11 @@
   "size": 24,
   "jp": "ねえ、ガオガオ探偵さん",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hey, Detective Gaogao-san?",
+  "speaker": "Time"
  },
  {
   "id": "1732944_025",
@@ -332,10 +353,11 @@
   "size": 64,
   "jp": "今、スター・ディストーションという{br}災いが訪れてるの知ってる？",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Did you know there's a disaster{br}called the Star Distortion going on?",
+  "speaker": "Time"
  },
  {
   "id": "1732944_026",
@@ -345,10 +367,11 @@
   "size": 54,
   "jp": "{color3}それを解決するには{br}ティンクルスターが必要なんだよ",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}And we need the Twinkle Star{br}to put a stop to it.",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732944_027",
@@ -358,10 +381,11 @@
   "size": 16,
   "jp": "{color4}{speed3}・・・・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{speed3}.....",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_028",
@@ -371,10 +395,11 @@
   "size": 14,
   "jp": "{color4}{speed6}！！！！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{speed6}!!!!",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_029",
@@ -384,10 +409,11 @@
   "size": 32,
   "jp": "{color4}フッ！{br}オレは予測してた・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Heh!{br}Just as I predicted...",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_030",
@@ -397,10 +423,11 @@
   "size": 58,
   "jp": "{color4}世にスター・ディストーションという{br}災いが訪れる時・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}\"When the disaster called{br}the Star Distortion befalls the world...",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_031",
@@ -410,10 +437,11 @@
   "size": 72,
   "jp": "{color4}ふたつのほうきに乗った少女が{br}イヌのぬいぐるみを連れてやってくる・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}\"A girl riding upon two brooms shall come,{br}and with her, a stuffed dog...",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_032",
@@ -423,10 +451,11 @@
   "size": 60,
   "jp": "{color4}その連中に、魔界探偵が勝つことで・・{br}災い晴れるべし！！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}\"And when the demon-world detective{br}defeats them...{br}the disaster shall be lifted!!\"",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_033",
@@ -436,10 +465,11 @@
   "size": 44,
   "jp": "なんだか{br}プロファイリングというよりは・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "That's less like{br}profiling...",
+  "speaker": "Time"
  },
  {
   "id": "1732944_034",
@@ -449,10 +479,11 @@
   "size": 32,
   "jp": "「大予言」みたいになってるね！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...and more like a \"Great Prophecy\"!",
+  "speaker": "Time"
  },
  {
   "id": "1732944_035",
@@ -462,10 +493,11 @@
   "size": 66,
   "jp": "{color3}結局、オレらを見たり{br}タイムが今言ったから知ったんじゃねーか！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}You only know that 'cause you saw us{br}and Time just told you!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732944_036",
@@ -475,10 +507,11 @@
   "size": 28,
   "jp": "{color3}いいかげんな探偵だな！！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}What a sloppy detective!!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732944_037",
@@ -488,10 +521,11 @@
   "size": 50,
   "jp": "{color6}確かに・・{br}ガオガオ様はいいかげんであります！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}It is true...{br}Gaogao-sama is sloppy, sir!",
+  "speaker": "Devi Police"
  },
  {
   "id": "1732944_038",
@@ -501,10 +535,11 @@
   "size": 56,
   "jp": "{color6}ですが腕のほうは・・・{br}やはりいいかげんであります！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}But as for his actual skills...{br}they are sloppy too, sir!",
+  "speaker": "Devi Police"
  },
  {
   "id": "1732944_039",
@@ -514,10 +549,11 @@
   "size": 46,
   "jp": "{color4}・・・・・・・・・・・{br}・・・・・・・・・",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}...........{br}.........",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_040",
@@ -527,10 +563,11 @@
   "size": 56,
   "jp": "{color4}{scale3}よけいなこと言うなっっっ！{br}フォローになってない！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}I said NOBODY ASKED YOUUU!{br}You're not helping!",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_041",
@@ -540,10 +577,11 @@
   "size": 28,
   "jp": "{color4}さあ、推理どおり勝負だ！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Now, just as I deduced, we fight!",
+  "speaker": "Gaogao"
  },
  {
   "id": "1732944_042",
@@ -553,9 +591,10 @@
   "size": 22,
   "jp": "よーし{br}負けないよ！",
   "max": null,
-  "box": "story_ch04",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "All right!{br}I'm not gonna lose!",
+  "speaker": "Time"
  }
 ]

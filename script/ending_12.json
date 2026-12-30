@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743749_005",
@@ -72,10 +72,10 @@
   "size": 36,
   "jp": "{color1}私の願いはひとつしかありませんわ",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I have only one wish."
  },
  {
   "id": "1743749_006",
@@ -85,10 +85,10 @@
   "size": 56,
   "jp": "{color1}一目でいいから、だいじな娘・・・{br}ランに会いたい・・",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}To see my precious daughter, Ran,{br}if only for a moment..."
  },
  {
   "id": "1743749_007",
@@ -98,10 +98,10 @@
   "size": 46,
   "jp": "{color1}それなら{br}願いをかなえるまでもないでんがな",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, if that's all it is,{br}you don't even need a wish for it!"
  },
  {
   "id": "1743749_008",
@@ -111,10 +111,10 @@
   "size": 26,
   "jp": "{color1}ママ！ ごめんなさい！",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Mama! I'm sorry!"
  },
  {
   "id": "1743749_009",
@@ -124,10 +124,10 @@
   "size": 74,
   "jp": "{color1}ラン、なにも言わなくていいのよ・・{br}これからも娘だと思っていいですか？",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ran, you needn't say a thing...{br}May I go on thinking of you{br}as my daughter?"
  },
  {
   "id": "1743749_010",
@@ -137,10 +137,10 @@
   "size": 58,
   "jp": "{color1}なに言ってるのママ！{br}ランのママは世界で一人だけだよ！",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}What are you saying, Mama!{br}You're the only mama{br}in the whole world for Ran!"
  },
  {
   "id": "1743749_011",
@@ -150,10 +150,10 @@
   "size": 52,
   "jp": "{color1}女王様！願い事を{br}かなえなくてもいいんですか～？",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Your Majesty! Are you sure{br}you don't want your wish?"
  },
  {
   "id": "1743749_012",
@@ -163,10 +163,10 @@
   "size": 74,
   "jp": "{color1}あら、忘れてましたわ・・・そうだ！{br}みなさんで楽しく“軽い”夕食を・・",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oh, I forgot all about it... I know!{br}Let's all enjoy a nice, \"light\"{br}dinner together..."
  },
  {
   "id": "1743749_013",
@@ -176,10 +176,10 @@
   "size": 30,
   "jp": "{color1}し、失礼しまーーーーーす！",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}E-Excuse uuuuuuus!"
  },
  {
   "id": "1743749_014",
@@ -189,10 +189,10 @@
   "size": 20,
   "jp": "{color1}あら・・ランは？",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oh my... Where is Ran?"
  },
  {
   "id": "1743749_015",
@@ -202,10 +202,10 @@
   "size": 28,
   "jp": "{color1}また逃げてしまったニャー",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}She ran away again, nya..."
  },
  {
   "id": "1743749_016",
@@ -215,10 +215,10 @@
   "size": 22,
   "jp": "{color1}冗談じゃないよ～！",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}No way, not happening!"
  },
  {
   "id": "1743749_017",
@@ -228,9 +228,9 @@
   "size": 62,
   "jp": "{color1}まったくしょうがない子・・・{br}また追いかけなきゃ・・ふふっ",
   "max": null,
-  "box": "ending_12",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}That girl is simply hopeless...{br}Time to chase her again... Heehee."
  }
 ]

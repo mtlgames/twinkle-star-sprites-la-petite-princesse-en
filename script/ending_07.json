@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743384_005",
@@ -72,10 +72,10 @@
   "size": 76,
   "jp": "{color1}それはホントに{br}ホントウなのでしゅか～{br}おとーしゃまもよろこぶでしゅよ～",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ish that really and truly true?{br}Daddy will be sho happy!"
  },
  {
   "id": "1743384_006",
@@ -85,10 +85,10 @@
   "size": 48,
   "jp": "{color1}フォッフォッフォッ{br}よくやったぞ、わが息子よ",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ho ho ho...{br}Well done, my boy!"
  },
  {
   "id": "1743384_007",
@@ -98,10 +98,10 @@
   "size": 48,
   "jp": "{color1}あ！おとーしゃま！{br}ボクがんばったでしゅよ！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ah! Daddy!{br}I did my besht!"
  },
  {
   "id": "1743384_008",
@@ -111,10 +111,10 @@
   "size": 60,
   "jp": "{color1}わかっておる{br}このケスベイの教育に{br}間違いはなかったわい",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Aye, that I know.{br}Old Kesubei raised you right,{br}and no mistake!"
  },
  {
   "id": "1743384_009",
@@ -124,10 +124,10 @@
   "size": 30,
   "jp": "{color1}と、いうわけでワシの望みは",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}And so, the wish I'm after is..."
  },
  {
   "id": "1743384_010",
@@ -137,10 +137,10 @@
   "size": 24,
   "jp": "{color1}“はーれむ”でしゅね",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}It'sh a \"harem\" you want, yesh?"
  },
  {
   "id": "1743384_011",
@@ -150,10 +150,10 @@
   "size": 32,
   "jp": "{color1}そこの浮気ネコまったあ～！！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Hold it right there,{br}you two-timing caaat!!"
  },
  {
   "id": "1743384_012",
@@ -163,10 +163,10 @@
   "size": 22,
   "jp": "{color1}ゲ！かあちゃん！！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Gack! The wife!!"
  },
  {
   "id": "1743384_013",
@@ -176,10 +176,10 @@
   "size": 16,
   "jp": "{color1}おかーたま！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Mommy!"
  },
  {
   "id": "1743384_014",
@@ -189,10 +189,10 @@
   "size": 90,
   "jp": "{color1}まーた仕事サボって逃げ出して！！{br}大事なエッヂまで騙して！{br}今日こそは許さないわよ！！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Skipping out on work AGAIN!!{br}And tricking our precious Edge, too!{br}You're not getting away with it{br}this time!!"
  },
  {
   "id": "1743384_015",
@@ -202,10 +202,10 @@
   "size": 50,
   "jp": "{color1}わー！ま、魔導ネコ！{br}は、はやく逃げるのじゃ！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Waugh! M-Magic Cat!{br}R-Run for it, quick!"
  },
  {
   "id": "1743384_016",
@@ -215,10 +215,10 @@
   "size": 60,
   "jp": "{color1}わたしの魔導ネコの方が{br}速いし強いのよ！観念しなさい！！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}MY Magic Cat is faster{br}and stronger than yours!{br}Give it up!!"
  },
  {
   "id": "1743384_017",
@@ -228,10 +228,10 @@
   "size": 54,
   "jp": "{color1}わー、ひー！！{br}追いつかれる～！！{br}おたすけー！！",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Waaah, eeek!!{br}She's catching uuup!!{br}Heeelp!!"
  },
  {
   "id": "1743384_018",
@@ -241,10 +241,10 @@
   "size": 34,
   "jp": "{color1}・・・・・・・・・・・・・・・",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}..............."
  },
  {
   "id": "1743384_019",
@@ -254,10 +254,10 @@
   "size": 62,
   "jp": "{color1}いったいこのティンクルスター{br}どうするんでしゅかねぇ・・・",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Sho what am I shupposed to do{br}with thish Twinkle Star now..."
  },
  {
   "id": "1743384_020",
@@ -267,9 +267,9 @@
   "size": 66,
   "jp": "{color1}まぁ、ボクは世の中が平和なら{br}なんでもいいでしゅけど・・ねっ？",
   "max": null,
-  "box": "ending_07",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oh well, as long as there'sh peace,{br}I'm fine with anything... right?"
  }
 ]

@@ -59,10 +59,11 @@
   "size": 8,
   "jp": "さて！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Okay!",
+  "speaker": "Time"
  },
  {
   "id": "1732222_005",
@@ -72,10 +73,11 @@
   "size": 52,
   "jp": "ティンクルスターを探す旅に・・{br}{scale5}しゅっぱ～っつ！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Our journey to find the Twinkle Star...{br}{scale5}is off to a staaart!",
+  "speaker": "Time"
  },
  {
   "id": "1732222_006",
@@ -85,10 +87,11 @@
   "size": 32,
   "jp": "{color2}ティンクルスター ですって？",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}The Twinkle Star, you say?",
+  "speaker": "Freesia"
  },
  {
   "id": "1732222_007",
@@ -98,10 +101,11 @@
   "size": 46,
   "jp": "{color2}あなたも・・{br}願い星を探しているのですか？",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}So you, too...{br}are searching for the wishing star?",
+  "speaker": "Freesia"
  },
  {
   "id": "1732222_008",
@@ -111,10 +115,11 @@
   "size": 28,
   "jp": "{color3}そう言う オマエは誰だ？",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Says who? And who're you?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732222_009",
@@ -124,10 +129,11 @@
   "size": 18,
   "jp": "{color4}　{scale4}ガ{scale0}ガッ！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4} {scale4}GZZ{scale0}ZT!",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_010",
@@ -137,10 +143,11 @@
   "size": 72,
   "jp": "{color4}花の国、フローラのプリンセス{br}フリーシア様になんて{scale5}口を{scale0}聞くのか！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}That is {scale5}no way{scale0} to address Freesia-sama,{br}princess of Flora, the Flower Kingdom!",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_011",
@@ -150,10 +157,11 @@
   "size": 42,
   "jp": "{color4}「お前」というお前は {scale4}誰{scale0}だ！！！！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Who are you, {scale4}YOU{scale0} who calls her \"you\"!!!!",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_012",
@@ -163,10 +171,11 @@
   "size": 24,
   "jp": "{color3}・・{scale2}む{scale0}ぅっ{scale4}？{scale0}",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}...{scale2}Huh{scale0}uh{scale4}?{scale0}",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732222_013",
@@ -176,10 +185,11 @@
   "size": 44,
   "jp": "{color3}「お前」を「お前」と言う{br}オマエは誰だ？",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Who are you to call me \"you\"{br}for calling her \"you\"?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732222_014",
@@ -189,10 +199,11 @@
   "size": 78,
   "jp": "{color4}「お前」を「お前」という{br}「お前と{scale3}イ{scale0}うオ {scale5}マ {scale1}エは {scale4}ダ{scale0}れ・・・",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Who are you to call me \"you\"{br}for calling you \"you{scale3} w{scale0}ho {scale5}c{scale1}alls {scale4}y{scale0}ou...",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_015",
@@ -202,10 +213,11 @@
   "size": 44,
   "jp": "{color4}{scale3}ガ{scale0}ガッ {scale3}ガ ガ{scale0}ガガ ガ{scale2}ガ{scale0}ガ～",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}G{scale0}ZZT {scale3}GZZ{scale0}ZT ZT{scale2}Z{scale0}ZT...",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_016",
@@ -215,10 +227,11 @@
   "size": 30,
   "jp": "あ～ぁ・・コワれちゃった・・",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Aww... he broke...",
+  "speaker": "Time"
  },
  {
   "id": "1732222_017",
@@ -228,10 +241,11 @@
   "size": 50,
   "jp": "{color2}きかい仕掛けのブーバーは{br}すぐ壊れるのです・・",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Buber runs on clockwork.{br}He breaks down rather easily...",
+  "speaker": "Freesia"
  },
  {
   "id": "1732222_018",
@@ -241,10 +255,11 @@
   "size": 62,
   "jp": "{color2}ですが、願い星なんて{br}非科学的なものよりも マシなのです！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}But even he makes more sense{br}than something as unscientific{br}as a wishing star!",
+  "speaker": "Freesia"
  },
  {
   "id": "1732222_019",
@@ -254,10 +269,11 @@
   "size": 60,
   "jp": "あなた・・{br}ティンクルスターを探してるのに{br}信じてないの？",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wait...{br}You're looking for the Twinkle Star,{br}but you don't believe in it?",
+  "speaker": "Time"
  },
  {
   "id": "1732222_020",
@@ -267,10 +283,11 @@
   "size": 26,
   "jp": "ふふっ！{br}おっかしいね～",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Heehee!{br}You're funny!",
+  "speaker": "Time"
  },
  {
   "id": "1732222_021",
@@ -280,10 +297,11 @@
   "size": 36,
   "jp": "{color4}ガガッ！{br}おかしいとは{scale3}失礼な！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}GZZT!{br}Calling her funny is {scale3}most rude!",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_022",
@@ -293,10 +311,11 @@
   "size": 56,
   "jp": "{color4}ワタシの{scale3}計算{scale0}では{br}全てフリーシア様の言うとおり！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}By my {scale3}calculations{scale0},{br}everything Freesia-sama says is correct!",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_023",
@@ -306,10 +325,11 @@
   "size": 66,
   "jp": "{color4}１＋２は{scale2}１３！{scale0}{br}９{scale3}×９{scale0}＝１６！　{scale2}豚{scale0}の鼻に{scale3}念仏！{scale0}",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}1 + 2 = {scale2}13!{scale0}{br}9 {scale3}x 9{scale0} = 16! {scale2}Pearls{scale0} before {scale3}horses!{scale0}",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_024",
@@ -319,10 +339,11 @@
   "size": 58,
   "jp": "{color3}なにひとつ 合っていない・・{br}{scale2}まったく{scale0}信用ならね～",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Not one of those was right...{br}I {scale2}totally{scale0} don't trust this guy.",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732222_025",
@@ -332,10 +353,11 @@
   "size": 82,
   "jp": "{color2}この花の国に伝わる{br}フラワー辞典に載ってないものは{br}すべて、非科学的なのです！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Whatever is not in the Flower Dictionary{br}handed down in the Flower Kingdom{br}is unscientific, one and all!",
+  "speaker": "Freesia"
  },
  {
   "id": "1732222_026",
@@ -345,10 +367,11 @@
   "size": 88,
   "jp": "{color2}ですが、花の国に光を取り戻すためには{br}願い星を使う以外に方法はないので{br}仕方なく・・",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}But only the wishing star can bring{br}light back to the Flower Kingdom,{br}so I have no other choice...",
+  "speaker": "Freesia"
  },
  {
   "id": "1732222_027",
@@ -358,10 +381,11 @@
   "size": 38,
   "jp": "ねーねー{br}それって 花の辞典だよね？",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Um, isn't that a dictionary...{br}about flowers?",
+  "speaker": "Time"
  },
  {
   "id": "1732222_028",
@@ -371,10 +395,11 @@
   "size": 56,
   "jp": "{color3}花のことしか載って無えんじゃねーか？{br}{scale2}ヒャ{scale0}ヒャ！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}So it's got nothing in it but flowers?{br}{scale2}Hya{scale0} ha ha!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1732222_029",
@@ -384,10 +409,11 @@
   "size": 102,
   "jp": "{color4}{scale2}さ！！{scale0}{br}先ほどから数々の{scale1}ブジョク！{scale0}{br}許せ{scale1}ま {scale3}ガ{scale0}ガ {scale1}ガガ{scale2}ガ{scale0}ｊｋガ{scale12}ｐ-＊￥Ｇｐ-",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale2}You!!{scale0}{br}All these {scale1}INSULTS!{scale0} I will not forgiv{scale1}e{br}y{scale3}G{scale0}ZZT {scale1}ZZ{scale2}T{scale0}jkZZT{scale12}p-*$Gp-",
+  "speaker": "Buber"
  },
  {
   "id": "1732222_030",
@@ -397,10 +423,11 @@
   "size": 34,
   "jp": "あーあ・・{br}また壊れちゃった・・",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Oh dear...{br}He broke again...",
+  "speaker": "Time"
  },
  {
   "id": "1732222_031",
@@ -410,10 +437,11 @@
   "size": 52,
   "jp": "{color2}花の妖精の王女として{br}願い星 は渡さないのです！",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}As princess of the flower fairies,{br}I shall not let you have the wishing star!",
+  "speaker": "Freesia"
  },
  {
   "id": "1732222_032",
@@ -423,10 +451,11 @@
   "size": 40,
   "jp": "ハナの？{br}・・それにしちゃ、低いね～？",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "FLOUR fairies?{br}...Then how come you're not all dusty?",
+  "speaker": "Time"
  },
  {
   "id": "1732222_033",
@@ -436,9 +465,10 @@
   "size": 42,
   "jp": "{color3}そりゃ{br}「 鼻の矯正 」だっつーの・・",
   "max": null,
-  "box": "story_ch03",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}That'd be{br}\"baking supplies,\" genius...",
+  "speaker": "Pound Dog"
  }
 ]

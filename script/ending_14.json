@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743881_005",
@@ -72,10 +72,10 @@
   "size": 28,
   "jp": "{color1}うふふふふふふふふふふ～",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Heehee heehee heehee heehee!"
  },
  {
   "id": "1743881_006",
@@ -85,10 +85,10 @@
   "size": 30,
   "jp": "{color1}ど・・どないしたんでっか？",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Wh... What's gotten into you?"
  },
  {
   "id": "1743881_007",
@@ -98,10 +98,10 @@
   "size": 70,
   "jp": "{color1}シュミット様とォ～南の島でェ～{br}２人っきりでェ～バカンスしたいィ～",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Me and Schmidt-sama, all aloooone,{br}on a southern islaaand, having{br}a nice, long vacaaation..."
  },
  {
   "id": "1743881_008",
@@ -111,10 +111,10 @@
   "size": 82,
   "jp": "{color1}んーあかんあかん！願いは一つだけ！{br}あんさんいくつもいくつも{br}よくばりすぎや！",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Nuh-uh, no can do! One wish only!{br}You're piling on wish after wish!{br}That's just greedy!"
  },
  {
   "id": "1743881_009",
@@ -124,10 +124,10 @@
   "size": 28,
   "jp": "{color1}・・・・・・・・・・・・",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}............"
  },
  {
   "id": "1743881_010",
@@ -137,10 +137,10 @@
   "size": 14,
   "jp": "{color1}出ますわね",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Here it comes."
  },
  {
   "id": "1743881_011",
@@ -150,10 +150,10 @@
   "size": 66,
   "jp": "{color1}なぁんだってええええ！？{br}こ{scale12}ん{scale0}の願い星ふぜいがあああ！！！",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}SAY WHAAAAAAAT!?{br}You pun{scale12}y{scale0} wishing star, youuuu!!!"
  },
  {
   "id": "1743881_012",
@@ -163,10 +163,10 @@
   "size": 54,
   "jp": "{color1}ギャー！わかったわかった{br}無理にでもかなえまっせ～",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}YIKES! Okay, okay!{br}I'll grant it if it kills me!"
  },
  {
   "id": "1743881_013",
@@ -176,10 +176,10 @@
   "size": 44,
   "jp": "{color1}ここ、南の島？{br}あ、シュミットさまぁ～！",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Is this the southern island?{br}Oh, Schmidt-samaaa!"
  },
  {
   "id": "1743881_014",
@@ -189,10 +189,10 @@
   "size": 30,
   "jp": "{color1}ゲ！！キ、キミはリィズ君！",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Gack!! L-Liz-kun, it's you!"
  },
  {
   "id": "1743881_015",
@@ -202,10 +202,10 @@
   "size": 48,
   "jp": "{color1}おーい！ここでなにやってんの～！{br}いれてえ～",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Heeey! Whatcha doing here?{br}Let us in, toooo!"
  },
  {
   "id": "1743881_016",
@@ -215,10 +215,10 @@
   "size": 48,
   "jp": "{color1}リィズ、これ南の島ごっこ？{br}ふんっ、幼稚ねぇ",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Liz, are you playing make-believe{br}southern island? Hmph, how childish."
  },
  {
   "id": "1743881_017",
@@ -228,10 +228,10 @@
   "size": 48,
   "jp": "{color1}え？なにここ？{br}南の島じゃない？カキワリ？？",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Huh? What is this?{br}It's not a southern island?{br}It's a... painted backdrop??"
  },
  {
   "id": "1743881_018",
@@ -241,10 +241,10 @@
   "size": 50,
   "jp": "{color1}あ！ランさん！！{br}ボクと一緒に泳ぎましょう！！",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ah! Ran-san!!{br}Come swim with me!!"
  },
  {
   "id": "1743881_019",
@@ -254,10 +254,10 @@
   "size": 42,
   "jp": "{color1}えー、みんなとならいいよ{br}ねっリィズ！",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Hmm, if it's with everyone, okay!{br}Right, Liz?"
  },
  {
   "id": "1743881_020",
@@ -267,10 +267,10 @@
   "size": 66,
   "jp": "{color1}え、ええ・・ぐううぅぅ・・・・{br}ティンクルスターめえええぇ～！",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Y-Yeah... Grrrrrr....{br}Twinkle Star, you're gonna paaay!"
  },
  {
   "id": "1743881_021",
@@ -280,9 +280,9 @@
   "size": 36,
   "jp": "{color1}だから無理やと言うたやんか・・・",
   "max": null,
-  "box": "ending_14",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}That's why I said no can do..."
  }
 ]

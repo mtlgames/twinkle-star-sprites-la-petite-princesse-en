@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743174_005",
@@ -72,10 +72,10 @@
   "size": 36,
   "jp": "{color1}とうとうこの日がき・た・モ・ン！",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}The day has fi-nal-ly come, it has!"
  },
  {
   "id": "1743174_006",
@@ -85,10 +85,10 @@
   "size": 122,
   "jp": "{color1}あたいはトリブタに乗っている{br}おかげで、ブタに乗っている{br}半人前のお子様ビーストマスターと{br}バカにされ続けていたモン！",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Since I ride flying pigs, everyone{br}always made fun of me, they did!{br}They called me a half-baked,{br}pig-riding baby Beast Master!"
  },
  {
   "id": "1743174_007",
@@ -98,10 +98,10 @@
   "size": 24,
   "jp": "{color1}全部本当のこ・・・・",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, that's all tru...."
  },
  {
   "id": "1743174_008",
@@ -111,10 +111,10 @@
   "size": 14,
   "jp": "{color1}アイタァ！",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}YOWCH!"
  },
  {
   "id": "1743174_009",
@@ -124,10 +124,10 @@
   "size": 66,
   "jp": "{color1}トリブタを進化させて、もっと{br}すごいトリブタにしてほしいモン！",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I want you to evolve my flying pig{br}into an even more amazing{br}flying pig, I do!"
  },
  {
   "id": "1743174_010",
@@ -137,10 +137,10 @@
   "size": 50,
   "jp": "{color1}ブヒ～（最強になるはずブー！）　　　　　　　　",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oink!{br}(I'll be the strongest, oink!) "
  },
  {
   "id": "1743174_011",
@@ -150,10 +150,10 @@
   "size": 48,
   "jp": "{color1}なんか結果が見えそうな{br}気もしないでもな・・",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I got a funny feelin' I know{br}how this one's gonna turn out..."
  },
  {
   "id": "1743174_012",
@@ -163,10 +163,10 @@
   "size": 10,
   "jp": "{color1}ギロッ",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}*GLARE*"
  },
  {
   "id": "1743174_013",
@@ -176,10 +176,10 @@
   "size": 34,
   "jp": "{color1}や、やらせていただきまっせ・・",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}R-Right away, ma'am..."
  },
  {
   "id": "1743174_014",
@@ -189,10 +189,10 @@
   "size": 54,
   "jp": "{color1}おおお！！すごい大進化だモン！！{br}超強そうだモン！",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Whoooa!! What a great evolution!!{br}It looks super strong, it does!"
  },
  {
   "id": "1743174_015",
@@ -202,10 +202,10 @@
   "size": 64,
   "jp": "{color1}ブヒッブヒヒッ{br}（俺に触るとヤケドするぜ！）　　　　　　　　",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oink, oinkity-oink.{br}(Touch me and you'll get burned!) "
  },
  {
   "id": "1743174_016",
@@ -215,10 +215,10 @@
   "size": 42,
   "jp": "{color1}さっそく乗るモ～ン！{br}飛べ！シマブタ！",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Let's ride right now, let's!{br}Fly! Groundhog!"
  },
  {
   "id": "1743174_017",
@@ -228,10 +228,10 @@
   "size": 58,
   "jp": "{color1}あ、言い忘れとった{br}副作用でハネはなくなったみたいやね",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oh, I forgot to mention...{br}Side effect: looks like{br}the wings are gone."
  },
  {
   "id": "1743174_018",
@@ -241,10 +241,10 @@
   "size": 54,
   "jp": "{color1}うわあ{scale11}あ{scale12}あ{scale13}あ{scale14}あ{scale15}あ{scale0}～{br}落ちるモーーーーン",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Waaa{scale11}a{scale12}a{scale13}a{scale14}a{scale15}a{scale0}ah!{br}I'm falling, I aaaaaam!"
  },
  {
   "id": "1743174_019",
@@ -254,9 +254,9 @@
   "size": 38,
   "jp": "{color1}ブヒ～～～～～～～ン！！（涙）　　",
   "max": null,
-  "box": "ending_04",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oiiiiiiiiiiiiink!! (*sob*) "
  }
 ]

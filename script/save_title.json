@@ -7,9 +7,9 @@
   "prefix": "",
   "jp": "ティンクルスタースプライツ　ゲームデータ",
   "max": null,
-  "box": "save_title",
-  "status": "todo",
+  "box": "icon",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Twinkle Star Sprites Data"
  }
 ]

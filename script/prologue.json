@@ -60,9 +60,10 @@
   "jp": "{color4}{scale12}{color4}{color4}妖精界の王女が、闇の帝王を聖なる力で倒し",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}{color4}With holy power, the fairy princess beat the Dark Emperor,",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_005",
@@ -73,9 +74,10 @@
   "jp": "{color4}{scale12}{color4}{color4}願い星“ティンクルスター”を取り戻し、",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}{color4}reclaimed the wishing star, the \"Twinkle Star,\"",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_006",
@@ -86,9 +88,10 @@
   "jp": "{color4}{scale12}{color4}星の力で世界に光と平和をもたらしてから",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}and used its power to bring light and peace to the world.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_007",
@@ -99,9 +102,10 @@
   "jp": "{color4}{scale12}{color4}もう３日もの歳月が経ちました。",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}Three whole days have passed since then.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_008",
@@ -125,9 +129,10 @@
   "jp": "{color4}{scale12}{color4}でも・・・人々がそのことを忘れかけた頃に、",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}But... just as people were beginning to forget about it,",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_010",
@@ -138,9 +143,10 @@
   "jp": "{color4}{scale12}{color4}新しい災いはやってきたのです。",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}a new disaster struck.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_011",
@@ -164,9 +170,10 @@
   "jp": "{color4}{scale12}{color4}突然何者かが、妖精界、天界、魔界を繋ぐ",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}Suddenly, someone disturbed the stars that link",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_013",
@@ -177,9 +184,10 @@
   "jp": "{color4}{scale12}{color4}星々のバランスがくずれる現象、",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}the fairy world, the heavens, and the demon world,",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_014",
@@ -190,9 +198,10 @@
   "jp": "{color4}{scale12}{color4}“スター・ディストーション”を",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}and the \"Star Distortion,\" a collapse of their balance,",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_015",
@@ -203,9 +212,10 @@
   "jp": "{color4}{scale12}{color4}起こしてしまったのです。",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}was set loose.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_016",
@@ -216,9 +226,10 @@
   "jp": "{color4}{scale12}{color4}このままでは世界がバラバラになってしまいます。",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}If this goes on, the world will be torn to pieces.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_017",
@@ -229,9 +240,10 @@
   "jp": "{color4}{scale12}{color4}それと同時に、頼りの妖精界の王女ロードランも",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}And at the same time, rumor had it that Princess Load Ran,",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_018",
@@ -242,9 +254,10 @@
   "jp": "{color4}{scale12}{color4}どこかに失踪してしまったという噂が流れます。",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}the fairies' great hope, had vanished without a trace.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_019",
@@ -268,9 +281,10 @@
   "jp": "{color4}{scale12}{color4}その噂を聞きつけた",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}Hearing that rumor,",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_021",
@@ -281,9 +295,10 @@
   "jp": "{color4}{scale12}{color4}時の魔法使い“タイム・バターミット”は、",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}the time witch, \"Time Buttermit,\"",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_022",
@@ -294,9 +309,10 @@
   "jp": "{color4}{scale12}{color4}妖精界の王女の代わりに",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}made up her mind to set the world right",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_023",
@@ -307,9 +323,10 @@
   "jp": "{color4}{scale12}{color4}世界を元に戻すことを決心します。",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}in the fairy princess's place.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_024",
@@ -320,9 +337,10 @@
   "jp": "{color4}{scale12}{color4}いえ、それ以上にタイムは、",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}No... more than anything else, Time",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_025",
@@ -333,9 +351,10 @@
   "jp": "{color4}{scale12}{color4}ロードランに会ってみたかったのです。",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}simply wanted to meet Load Ran.",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_026",
@@ -346,9 +365,10 @@
   "jp": "{color4}{scale12}{color4}「どんな女の子なんだろう・・」",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}\"I wonder what kind of girl she is...\"",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_027",
@@ -372,9 +392,10 @@
   "jp": "{color4}{scale12}{color4}これはこの世界に言い伝えられている、",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}This is one more story from",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_029",
@@ -385,9 +406,10 @@
   "jp": "{color4}{scale12}{color4}“ティンクルスタースプライツの伝説”の中の",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}\"The Legend of the Twinkle Star Sprites,\"",
+  "speaker": "Narrator"
  },
  {
   "id": "1740614_030",
@@ -398,8 +420,9 @@
   "jp": "{color4}{scale12}{color4}もう一つのお話です。",
   "max": null,
   "box": "prologue",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale12}{color4}the tale that is told throughout this world.",
+  "speaker": "Narrator"
  }
 ]

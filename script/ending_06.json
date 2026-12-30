@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743313_005",
@@ -72,10 +72,10 @@
   "size": 68,
   "jp": "{color1}お・・あんさん{br}ケモノと人が一体になってはる・・{br}珍しい人やねぇ",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Whoa... You, pal...{br}You're part man, part beast...{br}Don't see that every day."
  },
  {
   "id": "1743313_006",
@@ -85,10 +85,10 @@
   "size": 54,
   "jp": "{color1}・・・魔法の失敗で{br}こんな姿になってしまった・・・",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...A spell went wrong,{br}and left me like this..."
  },
  {
   "id": "1743313_007",
@@ -98,10 +98,10 @@
   "size": 56,
   "jp": "{color1}こんな中途半端な体を直すために{br}ここまで来た、頼む！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I came all this way to be rid{br}of this half-and-half body. Please!"
  },
  {
   "id": "1743313_008",
@@ -111,10 +111,10 @@
   "size": 30,
   "jp": "{color1}なるほど！わかったでー！！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I getcha! Say no more!!"
  },
  {
   "id": "1743313_009",
@@ -124,10 +124,10 @@
   "size": 48,
   "jp": "{color1}中途半端な状態から{br}ちゃんとした体になれー！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}No more half-and-half!{br}Turn into one proper thing!"
  },
  {
   "id": "1743313_010",
@@ -137,10 +137,10 @@
   "size": 32,
   "jp": "{color1}・・こ・・これはなんだワン！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...Wh... What is this, woof!"
  },
  {
   "id": "1743313_011",
@@ -150,10 +150,10 @@
   "size": 48,
   "jp": "{color1}望みどおり{br}中途半端な体じゃなくなったでー！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Just like you wished,{br}you ain't half-and-half no more!"
  },
  {
   "id": "1743313_012",
@@ -163,10 +163,10 @@
   "size": 54,
   "jp": "{color1}違うワン！！{br}元は人間だったワン！{br}元に戻せワン！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}This is wrong, woof!!{br}I was originally human, woof!{br}Change me back, woof!"
  },
  {
   "id": "1743313_013",
@@ -176,10 +176,10 @@
   "size": 102,
   "jp": "{color1}・・・すまんなあ、願いは一回しか{br}かなえられへんのや・・う、うむー{br}・・け、結構かわいいで、ダンナ",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...Sorry, pal. It's one wish only...{br}U-Uhhh...{br}...H-Hey, you're kinda cute, boss."
  },
  {
   "id": "1743313_014",
@@ -189,10 +189,10 @@
   "size": 44,
   "jp": "{color1}ふざけるなワン！{br}直せワン、ワンワン！！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Don't mess with me, woof!{br}Fix it, woof, arf, arf!!"
  },
  {
   "id": "1743313_015",
@@ -202,10 +202,10 @@
   "size": 30,
   "jp": "{color1}ホラ！ホネや！とってこい！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Here! A bone! Go fetch!"
  },
  {
   "id": "1743313_016",
@@ -215,9 +215,9 @@
   "size": 42,
   "jp": "{color1}アウ～！{br}・・こら！馬鹿にするな！！！",
   "max": null,
-  "box": "ending_06",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Awoooo!{br}...Hey! Don't make fun of me!!!"
  }
 ]

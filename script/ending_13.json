@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743815_005",
@@ -72,10 +72,10 @@
   "size": 70,
   "jp": "{color1}う・・・こんな科学的ではないこと{br}まったく信じられないのですが・・",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ngh... Something so unscientific...{br}I cannot believe it for a moment,{br}and yet..."
  },
  {
   "id": "1743815_006",
@@ -85,10 +85,10 @@
   "size": 66,
   "jp": "{color1}花の国、いいえ、この世界に{br}もう一度光を取り戻して欲しいのです",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Please bring light back once more{br}to the Flower Kingdom...{br}no, to this whole world."
  },
  {
   "id": "1743815_007",
@@ -98,10 +98,10 @@
   "size": 40,
   "jp": "{color1}ほいきた！{br}いえー！世界に光を～！！",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}You got it!{br}Woo-hoo! Let there be liiight!!"
  },
  {
   "id": "1743815_008",
@@ -111,10 +111,10 @@
   "size": 48,
   "jp": "{color1}・・・・・・・光が・・・・　　　　　　　　　",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}.......The light... "
  },
  {
   "id": "1743815_009",
@@ -124,10 +124,10 @@
   "size": 58,
   "jp": "{color1}フリーシア様、花が・・・{br}光が戻ってきました！ガガー！",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Freesia-sama, the flowers...{br}The light has come back! GZZT!"
  },
  {
   "id": "1743815_010",
@@ -137,10 +137,10 @@
   "size": 66,
   "jp": "{color1}{speed4}花・・・{speed0}いつも側にあったけど・・{br}こんなにも綺麗だった・・",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}{speed4}Flowers...{speed0} They were always there,{br}but I never noticed{br}how beautiful they were..."
  },
  {
   "id": "1743815_011",
@@ -150,10 +150,10 @@
   "size": 30,
   "jp": "{color1}そんな笑顔ができるんやねー",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}So you can smile like that, huh?"
  },
  {
   "id": "1743815_012",
@@ -163,10 +163,10 @@
   "size": 28,
   "jp": "{color1}え？なんのことなのです？",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Huh? Whatever do you mean?"
  },
  {
   "id": "1743815_013",
@@ -176,10 +176,10 @@
   "size": 64,
   "jp": "{color1}フリーシア様はほんとうは{br}やさしいお方なのです、３×３は９！",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Freesia-sama is truly{br}a kind person. 3 x 3 = 9!"
  },
  {
   "id": "1743815_014",
@@ -189,10 +189,10 @@
   "size": 42,
   "jp": "{color1}ブーバー・・{br}う・・うるさいのです！！",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Buber...{br}B-Be quiet!!"
  },
  {
   "id": "1743815_015",
@@ -202,9 +202,9 @@
   "size": 42,
   "jp": "{color1}７×１１１は７７７！{br}めでたいガピー！",
   "max": null,
-  "box": "ending_13",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}7 x 111 = 777!{br}What a jackpot! BZZT!"
  }
 ]

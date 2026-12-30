@@ -59,10 +59,10 @@
   "size": 14,
   "jp": "{scale12}プランナー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Planners"
  },
  {
   "id": "1742835_005",
@@ -72,10 +72,10 @@
   "size": 12,
   "jp": "上牧　真一",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shinichi Kanmaki"
  },
  {
   "id": "1742835_006",
@@ -85,10 +85,10 @@
   "size": 12,
   "jp": "有田　健二",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Kenji Arita"
  },
  {
   "id": "1742835_007",
@@ -111,10 +111,10 @@
   "size": 16,
   "jp": "{scale12}プログラマー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Programmers"
  },
  {
   "id": "1742835_009",
@@ -124,10 +124,10 @@
   "size": 12,
   "jp": "前田　武史",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Takeshi Maeda"
  },
  {
   "id": "1742835_010",
@@ -137,10 +137,10 @@
   "size": 12,
   "jp": "北村　雅史",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Masashi Kitamura"
  },
  {
   "id": "1742835_011",
@@ -150,10 +150,10 @@
   "size": 12,
   "jp": "西尾　昌哲",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Masanori Nishio"
  },
  {
   "id": "1742835_012",
@@ -163,10 +163,10 @@
   "size": 12,
   "jp": "速水　広樹",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hiroki Hayami"
  },
  {
   "id": "1742835_013",
@@ -176,10 +176,10 @@
   "size": 10,
   "jp": "中渡　佑",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yu Nakawatari"
  },
  {
   "id": "1742835_014",
@@ -202,10 +202,10 @@
   "size": 14,
   "jp": "{scale12}ツール制作",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Tool Development"
  },
  {
   "id": "1742835_016",
@@ -215,10 +215,10 @@
   "size": 12,
   "jp": "富野　裕樹",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hiroki Tomino"
  },
  {
   "id": "1742835_017",
@@ -241,10 +241,10 @@
   "size": 18,
   "jp": "{scale12}２Ｄデザイナー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}2D Designers"
  },
  {
   "id": "1742835_019",
@@ -254,10 +254,10 @@
   "size": 12,
   "jp": "三富　哲也",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tetsuya Mitomi"
  },
  {
   "id": "1742835_020",
@@ -267,10 +267,10 @@
   "size": 12,
   "jp": "影平　智子",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tomoko Kagehira"
  },
  {
   "id": "1742835_021",
@@ -280,10 +280,10 @@
   "size": 12,
   "jp": "山根　明子",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Akiko Yamane"
  },
  {
   "id": "1742835_022",
@@ -293,10 +293,10 @@
   "size": 12,
   "jp": "門下　嘉文",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yoshifumi Kadoshita"
  },
  {
   "id": "1742835_023",
@@ -306,10 +306,10 @@
   "size": 12,
   "jp": "深谷　哲生",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tetsuo Fukaya"
  },
  {
   "id": "1742835_024",
@@ -319,10 +319,10 @@
   "size": 12,
   "jp": "佐野　浩美",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hiromi Sano"
  },
  {
   "id": "1742835_025",
@@ -345,10 +345,10 @@
   "size": 18,
   "jp": "{scale12}３Ｄデザイナー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}3D Designers"
  },
  {
   "id": "1742835_027",
@@ -358,10 +358,10 @@
   "size": 12,
   "jp": "黒田　哲史",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tetsushi Kuroda"
  },
  {
   "id": "1742835_028",
@@ -371,10 +371,10 @@
   "size": 12,
   "jp": "大谷　克彦",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Katsuhiko Otani"
  },
  {
   "id": "1742835_029",
@@ -384,10 +384,10 @@
   "size": 12,
   "jp": "田中　正人",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Masato Tanaka"
  },
  {
   "id": "1742835_030",
@@ -397,10 +397,10 @@
   "size": 12,
   "jp": "笹谷　充宏",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mitsuhiro Sasatani"
  },
  {
   "id": "1742835_031",
@@ -423,10 +423,10 @@
   "size": 8,
   "jp": "{scale12}声優",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Voice Cast"
  },
  {
   "id": "1742835_033",
@@ -436,10 +436,10 @@
   "size": 14,
   "jp": "長谷川　静香",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shizuka Hasegawa"
  },
  {
   "id": "1742835_034",
@@ -449,10 +449,10 @@
   "size": 10,
   "jp": "清水　愛",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ai Shimizu"
  },
  {
   "id": "1742835_035",
@@ -462,10 +462,10 @@
   "size": 12,
   "jp": "山田　茉莉",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mari Yamada"
  },
  {
   "id": "1742835_036",
@@ -475,10 +475,10 @@
   "size": 12,
   "jp": "中村　悠一",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yuichi Nakamura"
  },
  {
   "id": "1742835_037",
@@ -488,10 +488,10 @@
   "size": 12,
   "jp": "村上　恵子",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Keiko Murakami"
  },
  {
   "id": "1742835_038",
@@ -501,10 +501,10 @@
   "size": 12,
   "jp": "中西　尚也",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Naoya Nakanishi"
  },
  {
   "id": "1742835_039",
@@ -514,10 +514,10 @@
   "size": 12,
   "jp": "小河　龍広",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tatsuhiro Ogawa"
  },
  {
   "id": "1742835_040",
@@ -527,10 +527,10 @@
   "size": 12,
   "jp": "猪谷　洋子",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yoko Inotani"
  },
  {
   "id": "1742835_041",
@@ -540,10 +540,10 @@
   "size": 14,
   "jp": "松永　あやか",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ayaka Matsunaga"
  },
  {
   "id": "1742835_042",
@@ -566,10 +566,10 @@
   "size": 16,
   "jp": "{scale12}サウンド監修",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Sound Supervisor"
  },
  {
   "id": "1742835_044",
@@ -579,10 +579,10 @@
   "size": 12,
   "jp": "大内　伸弘",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Nobuhiro Ouchi"
  },
  {
   "id": "1742835_045",
@@ -605,10 +605,10 @@
   "size": 16,
   "jp": "{scale12}サウンド制作",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Sound Production"
  },
  {
   "id": "1742835_047",
@@ -618,10 +618,10 @@
   "size": 34,
   "jp": "大島　高雄 plugin ｋｚｏ",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Takao Oshima, plugin kzo"
  },
  {
   "id": "1742835_048",
@@ -631,10 +631,10 @@
   "size": 44,
   "jp": "岩井　隆之 (Wavelink Zeal)",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Takayuki Iwai (Wavelink Zeal)"
  },
  {
   "id": "1742835_049",
@@ -644,10 +644,10 @@
   "size": 44,
   "jp": "岩井　由紀 (Wavelink Zeal)",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yuki Iwai (Wavelink Zeal)"
  },
  {
   "id": "1742835_050",
@@ -670,10 +670,10 @@
   "size": 22,
   "jp": "{scale12}スペシャルサンクス",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Special Thanks"
  },
  {
   "id": "1742835_052",
@@ -683,10 +683,10 @@
   "size": 12,
   "jp": "水野　将史",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Masashi Mizuno"
  },
  {
   "id": "1742835_053",
@@ -696,10 +696,10 @@
   "size": 12,
   "jp": "山野　忠之",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Tadayuki Yamano"
  },
  {
   "id": "1742835_054",
@@ -709,10 +709,10 @@
   "size": 12,
   "jp": "岡本　真典",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Masanori Okamoto"
  },
  {
   "id": "1742835_055",
@@ -722,10 +722,10 @@
   "size": 14,
   "jp": "高橋　真一朗",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shinichiro Takahashi"
  },
  {
   "id": "1742835_056",
@@ -748,10 +748,10 @@
   "size": 14,
   "jp": "{scale12}デバッガー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Debuggers"
  },
  {
   "id": "1742835_058",
@@ -761,10 +761,10 @@
   "size": 12,
   "jp": "辻村　基典",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Motonori Tsujimura"
  },
  {
   "id": "1742835_059",
@@ -774,10 +774,10 @@
   "size": 12,
   "jp": "松浦　正一",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shoichi Matsuura"
  },
  {
   "id": "1742835_060",
@@ -800,10 +800,10 @@
   "size": 18,
   "jp": "{scale12}プロモーション",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Promotion"
  },
  {
   "id": "1742835_062",
@@ -813,10 +813,10 @@
   "size": 14,
   "jp": "ｙｕｚｕｋｏ",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "yuzuko"
  },
  {
   "id": "1742835_063",
@@ -826,10 +826,10 @@
   "size": 10,
   "jp": "ＷＡＮＯ",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "WANO"
  },
  {
   "id": "1742835_064",
@@ -852,10 +852,10 @@
   "size": 24,
   "jp": "{scale12}キャラクターデザイン",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Character Design"
  },
  {
   "id": "1742835_066",
@@ -865,10 +865,10 @@
   "size": 14,
   "jp": "藤ノ宮　深森",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Mimori Fujinomiya"
  },
  {
   "id": "1742835_067",
@@ -891,10 +891,10 @@
   "size": 34,
   "jp": "{scale12}タイトルデザイン・ＣＧアシスト",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Title Design & CG Assistance"
  },
  {
   "id": "1742835_069",
@@ -904,10 +904,10 @@
   "size": 12,
   "jp": "長谷川　悟",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Satoru Hasegawa"
  },
  {
   "id": "1742835_070",
@@ -930,10 +930,10 @@
   "size": 26,
   "jp": "{scale12}魔導ネコＮＥＯデザイン",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Magic Cat NEO Design"
  },
  {
   "id": "1742835_072",
@@ -943,10 +943,10 @@
   "size": 16,
   "jp": "IronPot",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "IronPot"
  },
  {
   "id": "1742835_073",
@@ -969,10 +969,10 @@
   "size": 16,
   "jp": "{scale12}アドバイザー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Advisers"
  },
  {
   "id": "1742835_075",
@@ -982,10 +982,10 @@
   "size": 12,
   "jp": "青松　正二",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Shoji Aomatsu"
  },
  {
   "id": "1742835_076",
@@ -995,10 +995,10 @@
   "size": 26,
   "jp": "松下　佳靖(TENKY)",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Yoshiyasu Matsushita (TENKY)"
  },
  {
   "id": "1742835_077",
@@ -1021,10 +1021,10 @@
   "size": 20,
   "jp": "{scale12}スーパーバイザー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Supervisor"
  },
  {
   "id": "1742835_079",
@@ -1034,10 +1034,10 @@
   "size": 12,
   "jp": "大野　純一",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Junichi Ono"
  },
  {
   "id": "1742835_080",
@@ -1060,10 +1060,10 @@
   "size": 18,
   "jp": "{scale12}プロデューサー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Producer"
  },
  {
   "id": "1742835_082",
@@ -1073,10 +1073,10 @@
   "size": 12,
   "jp": "門脇　章人",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Akito Kadowaki"
  },
  {
   "id": "1742835_083",
@@ -1099,10 +1099,10 @@
   "size": 32,
   "jp": "{scale12}エグゼクティブプロデューサー",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "job",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Executive Producer"
  },
  {
   "id": "1742835_085",
@@ -1112,10 +1112,10 @@
   "size": 14,
   "jp": "ｓｏｉｍｅｎ",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "credit",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "soimen"
  },
  {
   "id": "1742835_086",
@@ -1125,10 +1125,10 @@
   "size": 156,
   "jp": "{scale12}・・そして{br}{br}{scale12}このゲームの続編を{br}{scale12}希望してくださったみなさん。{br}{br}{scale12}新しくファンになってくださったみなさん。{br}{br}{scale12}星と共に幸せがおとずれますように！",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "thanks",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}...And...{br}{br}{scale12}To all of you who{br}{scale12}wished for a sequel to this game.{br}{br}{scale12}To all of you who just became fans.{br}{br}{scale12}May the stars bring you happiness!"
  },
  {
   "id": "1742835_087",
@@ -1138,9 +1138,9 @@
   "size": 52,
   "jp": "ＰＲＥＳＥＮＴＥＤ ＢＹ ＳＮＫ ＰＬＡＹＭＯＲＥ",
   "max": null,
-  "box": "credits",
-  "status": "todo",
+  "box": "publisher",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "PRESENTED BY SNK PLAYMORE"
  }
 ]

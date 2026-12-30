@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743456_005",
@@ -72,10 +72,10 @@
   "size": 48,
   "jp": "{color1}まぁ、とうとうティンクルスターが{br}・・・うふ",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oh my, the Twinkle Star at last{br}...heehee."
  },
  {
   "id": "1743456_006",
@@ -85,10 +85,10 @@
   "size": 24,
   "jp": "{color1}カイボーするのだ！！",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Time to DISSECT it, yessiree!!"
  },
  {
   "id": "1743456_007",
@@ -98,10 +98,10 @@
   "size": 36,
   "jp": "{color1}げ・・あんさん、なにするんや・・",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Yikes... Whaddaya gonna do to me..."
  },
  {
   "id": "1743456_008",
@@ -111,10 +111,10 @@
   "size": 36,
   "jp": "{color1}ちょっと、お待ちなさいメーリィ！",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Merry, wait just a moment!"
  },
  {
   "id": "1743456_009",
@@ -124,10 +124,10 @@
   "size": 82,
   "jp": "{color1}ティンクルスターさん、本当は{br}あなたのこと色々調べたいんだけど{br}その前に・・・",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Twinkle Star-san, to be honest,{br}I'd love to examine all of you,{br}but before that..."
  },
  {
   "id": "1743456_010",
@@ -137,10 +137,10 @@
   "size": 16,
   "jp": "{color1}メーリィ！！",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Merry!!"
  },
  {
   "id": "1743456_011",
@@ -150,10 +150,10 @@
   "size": 28,
   "jp": "{color1}な、なんなのだリータム？",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Wh-What is it, Ritam?"
  },
  {
   "id": "1743456_012",
@@ -163,10 +163,10 @@
   "size": 50,
   "jp": "{color1}あなた！人のことより{br}ムシ歯がひどいようねェ～",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}You! Never mind other people,{br}you've got some awful cavities,{br}don't youuu?"
  },
  {
   "id": "1743456_013",
@@ -176,10 +176,10 @@
   "size": 42,
   "jp": "{color1}ゲッ{br}そ、そんなの関係ないのだ・・・！",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Gack!{br}Th-That's got nothing to do with it!"
  },
  {
   "id": "1743456_014",
@@ -189,10 +189,10 @@
   "size": 58,
   "jp": "{color1}ティンクルスターさん？{br}よろしければ一緒に治しましょう",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Twinkle Star-san?{br}Shall we cure her together?"
  },
  {
   "id": "1743456_015",
@@ -202,10 +202,10 @@
   "size": 70,
   "jp": "{color1}へっへっへっへっ・・・{br}わかったでぇ～{br}歯医者と助手にヘンシーン！",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Heh heh heh heh...{br}You got iiit!{br}Dentist and assistant, transform!"
  },
  {
   "id": "1743456_016",
@@ -215,10 +215,10 @@
   "size": 94,
   "jp": "{color1}な、なんなのだ！！{br}まわりくどいのだ！{br}願いで治せば済むのだ！{br}やめるの・・ム・・ガ・・！",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Wh-What's going on!!{br}This is so roundabout!{br}Just fix it with the wish!{br}Sto... mmph... gmph...!"
  },
  {
   "id": "1743456_017",
@@ -228,10 +228,10 @@
   "size": 18,
   "jp": "{color1}さ、ジックリと",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Now, nice and slow..."
  },
  {
   "id": "1743456_018",
@@ -241,10 +241,10 @@
   "size": 30,
   "jp": "{color1}なーおーしーまーしょーかー",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}let's... fix... them... up..."
  },
  {
   "id": "1743456_019",
@@ -254,10 +254,10 @@
   "size": 30,
   "jp": "{color1}キュイイイイィィィィィーン",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}WHIRRRRRRRRRRRRRRR"
  },
  {
   "id": "1743456_020",
@@ -267,9 +267,9 @@
   "size": 48,
   "jp": "{color1}たーすーけーてーーー！{br}あーーー◎△×○！！",
   "max": null,
-  "box": "ending_08",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Heeeelp meeeee!{br}Aaagh!@#$%!!"
  }
 ]

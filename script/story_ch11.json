@@ -59,10 +59,11 @@
   "size": 10,
   "jp": "あぁ！！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Oh no!!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_005",
@@ -72,10 +73,11 @@
   "size": 60,
   "jp": "とうとう、ティンクルスターの声が{br}聞こえなくなっちゃった！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I can't hear{br}the Twinkle Star's voice anymore!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_006",
@@ -85,10 +87,11 @@
   "size": 56,
   "jp": "{color3}スター・ディストーションの影響か・・{br}まずいな・・・",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Must be the Star Distortion...{br}This is bad...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1737936_007",
@@ -98,10 +101,11 @@
   "size": 12,
   "jp": "{color3}ん・・？",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Hm...?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1737936_008",
@@ -111,10 +115,11 @@
   "size": 54,
   "jp": "{color7}世界の破滅をもたらす{br}スター・ディストーション・・",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}The Star Distortion,{br}bringer of the world's ruin...",
+  "speaker": "Viel"
  },
  {
   "id": "1737936_009",
@@ -124,10 +129,11 @@
   "size": 24,
   "jp": "{color7}本当に来るとはな・・",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}To think it would truly come...",
+  "speaker": "Viel"
  },
  {
   "id": "1737936_010",
@@ -137,10 +143,11 @@
   "size": 52,
   "jp": "{color4}へへ、そうなる前に{br}俺たちが止めれば大丈夫さ！！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Heh, no worries! We just gotta{br}stop it before that happens!!",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_011",
@@ -150,10 +157,11 @@
   "size": 40,
   "jp": "{color4}この魔物のニオイを、取り除いてやる！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}And then we're getting rid of{br}this monster stink of ours!",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_012",
@@ -163,10 +171,11 @@
   "size": 36,
   "jp": "こんにちは～{br}・・あなたたちは誰？",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Hellooo!{br}...Who are you guys?",
+  "speaker": "Time"
  },
  {
   "id": "1737936_013",
@@ -176,10 +185,11 @@
   "size": 46,
   "jp": "{color4}お！ かわいいお嬢ちゃんだね～{br}天使かい？",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Whoa! What a cute little lady!{br}You an angel?",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_014",
@@ -189,10 +199,11 @@
   "size": 48,
   "jp": "{color4}俺はヒト族・・{br}モンスターハンターのシエル！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}I'm Ciel, of the human race...{br}monster hunter!",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_015",
@@ -202,10 +213,11 @@
   "size": 26,
   "jp": "{color4}で、これが兄貴の～・・",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}And this here's my big bro...",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_016",
@@ -215,10 +227,11 @@
   "size": 20,
   "jp": "{color7}・・・ヴィエルだ",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}...Viel.",
+  "speaker": "Viel"
  },
  {
   "id": "1737936_017",
@@ -228,10 +241,11 @@
   "size": 16,
   "jp": "・・ヒト族！？",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...Humans!?",
+  "speaker": "Time"
  },
  {
   "id": "1737936_018",
@@ -241,10 +255,11 @@
   "size": 42,
   "jp": "タイム はじめて会ったよ！{br}さわらせて～",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Time's never met one before!{br}Lemme touch, lemme touch!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_019",
@@ -254,10 +269,11 @@
   "size": 32,
   "jp": "{color7}{scale5}や・・やめろ！！{scale13}はーはー",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale5}S-Stop that!!{scale13} Hah... hah...",
+  "speaker": "Viel"
  },
  {
   "id": "1737936_020",
@@ -267,10 +283,11 @@
   "size": 50,
   "jp": "{color3}しかし・・{br}ヒト族がこんな世界まで来るとはな！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Still...{br}humans, coming all the way out here!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1737936_021",
@@ -280,10 +297,11 @@
   "size": 38,
   "jp": "{color3}ティンクルスターで何がしたいんだ？",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}What do you want{br}with the Twinkle Star?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1737936_022",
@@ -293,10 +311,11 @@
   "size": 60,
   "jp": "{color7}言えば長くなる・・{br}そんな、無駄な時間を過ごす暇は無い！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}It is a long story...{br}and I have no time to waste on it!",
+  "speaker": "Viel"
  },
  {
   "id": "1737936_023",
@@ -306,10 +325,11 @@
   "size": 50,
   "jp": "え～！ 知りたいなぁ～！！{br}おしえて　おしえてー",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Awww! But I wanna know!!{br}Tell me, tell me!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_024",
@@ -319,10 +339,11 @@
   "size": 30,
   "jp": "ねー！{br}{scale3}お・し・え・て～！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "C'mon!{br}{scale3}T-E-L-L M-E!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_025",
@@ -332,10 +353,11 @@
   "size": 38,
   "jp": "{color7}うっ・・{br}呪われた体を直す為だ・・",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}Urk...{br}To cure my cursed body...",
+  "speaker": "Viel"
  },
  {
   "id": "1737936_026",
@@ -345,10 +367,11 @@
   "size": 32,
   "jp": "{color4}兄貴は無口なんだ、ゴメンな！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}My bro's a man of few words. Sorry!",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_027",
@@ -358,10 +381,11 @@
   "size": 80,
   "jp": "{color4}まー！ぶっちゃけ・・{br}魔術の失敗で、こんな耳やしっぽが{br}生えてしまったのさ！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}So, yeah! Long story short...{br}a spell went wrong, and he sprouted{br}these ears and this tail!",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_028",
@@ -371,10 +395,11 @@
   "size": 10,
   "jp": "へぇ～！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Oooh!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_029",
@@ -384,10 +409,11 @@
   "size": 52,
   "jp": "ぶっちゃけ、タイムにも{br}尻尾や耳が生えてるんだよ！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Long story short,{br}Time's got ears and a tail, too!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_030",
@@ -397,10 +423,11 @@
   "size": 14,
   "jp": "{scale3}一緒だね！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}We match!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_031",
@@ -410,10 +437,11 @@
   "size": 52,
   "jp": "{color7}{scale1}ウゥ！！{scale0}{br}小動物を見ると・・野生の本能が・・",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale1}URGH!!{scale0}{br}Small animals... stir my wild instincts...",
+  "speaker": "Viel"
  },
  {
   "id": "1737936_032",
@@ -423,10 +451,11 @@
   "size": 20,
   "jp": "{color7}{scale3}ガルルゥゥゥ！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale3}GRRRROWL!",
+  "speaker": "Viel"
  },
  {
   "id": "1737936_033",
@@ -436,10 +465,11 @@
   "size": 22,
   "jp": "{color4}お・・俺もだ・・！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}M-Me, too...!",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_034",
@@ -449,10 +479,11 @@
   "size": 46,
   "jp": "{color4}{scale3}ガルルゥゥゥ！{br}{scale0}・・・はやく逃げろ！！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}GRRRROWL!{br}{scale0}...Hurry up and run!!",
+  "speaker": "Ciel"
  },
  {
   "id": "1737936_035",
@@ -462,10 +493,11 @@
   "size": 54,
   "jp": "{color3}げ～！！！{br}ホントにこいつら呪われてるぜタイム！！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Yikes!!!{br}They really ARE cursed, Time!!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1737936_036",
@@ -475,10 +507,11 @@
   "size": 42,
   "jp": "{scale0}わー！ かっこいい～！！{br}さわらせて～",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale0}Wow! So cool!!{br}Lemme touch!",
+  "speaker": "Time"
  },
  {
   "id": "1737936_037",
@@ -488,9 +521,10 @@
   "size": 50,
   "jp": "{color3}{scale3}そんな場合じゃないっつーの！{br}のんきな奴だ！",
   "max": null,
-  "box": "story_ch11",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}{scale3}This is NOT the time for that!{br}You're way too carefree!",
+  "speaker": "Pound Dog"
  }
 ]

@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743527_005",
@@ -72,10 +72,10 @@
   "size": 72,
   "jp": "{color1}・・願い星様が・・・{br}私の願いをかなえてくれる{br}・・・なんて恐れ多い",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...Wishing Star-sama...{br}will grant my wish...?{br}...I am not worthy."
  },
  {
   "id": "1743527_006",
@@ -85,10 +85,10 @@
   "size": 30,
   "jp": "{color1}遠慮なく願いを言うたってや",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}C'mon, don't be shy, spit it out!"
  },
  {
   "id": "1743527_007",
@@ -98,10 +98,10 @@
   "size": 34,
   "jp": "{color1}・・少し恥ずかしいのだが・・・",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...It is a little embarrassing..."
  },
  {
   "id": "1743527_008",
@@ -111,10 +111,10 @@
   "size": 128,
   "jp": "{color1}今まで使命に追われ、他のことを{br}考える余裕もなかった・・{br}実は私も、周りの女の子の様に・・{br}お、オシャレを・・してみたいのだ",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}My mission has left me no room{br}to think of other things...{br}In truth, like the girls around me,{br}I... I wish to dress up, just once."
  },
  {
   "id": "1743527_009",
@@ -124,10 +124,10 @@
   "size": 70,
   "jp": "{color1}うう・・なんだか感動したでぇ・・{br}よし、年頃の女の子の姿になれ～！",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}*sniff*... You got me all choked up.{br}Okay! Become a girl your own age!"
  },
  {
   "id": "1743527_010",
@@ -137,10 +137,10 @@
   "size": 50,
   "jp": "{color1}あ、ありがとう願い星様・・{br}ど・・どうなのだ？",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Th-Thank you, Wishing Star-sama...{br}H... How do I look?"
  },
  {
   "id": "1743527_011",
@@ -150,10 +150,10 @@
   "size": 26,
   "jp": "{color1}とっても似合ってるで！",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Looks great on ya!"
  },
  {
   "id": "1743527_012",
@@ -163,10 +163,10 @@
   "size": 16,
   "jp": "{color1}そうか・・・",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I see..."
  },
  {
   "id": "1743527_013",
@@ -176,10 +176,10 @@
   "size": 10,
   "jp": "{color1}むっ？",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Hm?"
  },
  {
   "id": "1743527_014",
@@ -189,10 +189,10 @@
   "size": 88,
   "jp": "{color1}ふう、やっと逃げられた・・星守の{br}巫女族め、封印なんぞしやがって、{br}今からまた・・・",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Phew, finally got away... Blasted{br}star-guarding shrine maidens and{br}their seals. Now to get back to..."
  },
  {
   "id": "1743527_015",
@@ -202,10 +202,10 @@
   "size": 64,
   "jp": "{color1}悪い、願い星様、やはり私は{br}この宿命から逃れられないようだ！",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Forgive me, Wishing Star-sama,{br}it seems I cannot escape this fate!"
  },
  {
   "id": "1743527_016",
@@ -215,10 +215,10 @@
   "size": 24,
   "jp": "{color1}おい！そこの悪党！！",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Halt! You there, villain!!"
  },
  {
   "id": "1743527_017",
@@ -228,9 +228,9 @@
   "size": 36,
   "jp": "{color1}わ！美少女・・・だはぁ～～っ！！",
   "max": null,
-  "box": "ending_09",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Whoa! What a cutie... GWAAAH!!"
  }
 ]

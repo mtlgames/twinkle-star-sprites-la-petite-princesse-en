@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743961_005",
@@ -72,10 +72,10 @@
   "size": 50,
   "jp": "{color1}特にねーなー・・{br}オレ、この体気に入ってるしな",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Nothin' in particular...{br}I kinda like this body, y'know."
  },
  {
   "id": "1743961_006",
@@ -85,10 +85,10 @@
   "size": 48,
   "jp": "{color1}シエル・・・戻すんだ・・・　　　　　　　　　",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ciel... Change us back... "
  },
  {
   "id": "1743961_007",
@@ -98,10 +98,10 @@
   "size": 74,
   "jp": "{color1}・・しょうがねー、元の体に・・・　　　　　　　　　　　　　　　　　　　",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...Fine, fine. Back to normal... "
  },
  {
   "id": "1743961_008",
@@ -111,10 +111,10 @@
   "size": 50,
   "jp": "{color1}やっぱワイルドな野性味溢れるヒトが{br}最高やな～",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}A wild guy just burstin' with{br}animal magnetism is the best~"
  },
  {
   "id": "1743961_009",
@@ -124,10 +124,10 @@
   "size": 46,
   "jp": "{color1}マッキーがそんな趣味だったなんて{br}意外・・",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Macky, I never knew{br}you had that kind of taste..."
  },
  {
   "id": "1743961_010",
@@ -137,10 +137,10 @@
   "size": 46,
   "jp": "{color1}も～そんな理想のヒトがいたら{br}ウチ感動や～",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Ohh, if I ever met my dream guy{br}like that, I'd be so happy~"
  },
  {
   "id": "1743961_011",
@@ -150,10 +150,10 @@
   "size": 24,
   "jp": "{color1}・・・・・・・・・・",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}.........."
  },
  {
   "id": "1743961_012",
@@ -163,10 +163,10 @@
   "size": 54,
   "jp": "{color1}・・・・・このままでもいいか{br}べ、便利だからな・・",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}.....Maybe we can stay like this.{br}I-It is convenient, after all..."
  },
  {
   "id": "1743961_013",
@@ -176,10 +176,10 @@
   "size": 34,
   "jp": "{color1}兄貴・・いや、別にいいか・・・",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Bro... Nah, never mind..."
  },
  {
   "id": "1743961_014",
@@ -189,10 +189,10 @@
   "size": 32,
   "jp": "{color1}・・・・・・・・・・・・・・",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}.............."
  },
  {
   "id": "1743961_015",
@@ -202,10 +202,10 @@
   "size": 44,
   "jp": "{color1}ええ！？{br}さっきのはお金の話ですって？？",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Whaaat!?{br}You were talking about money!?"
  },
  {
   "id": "1743961_016",
@@ -215,10 +215,10 @@
   "size": 80,
   "jp": "{color1}雑誌の受け売りやけど、そういう{br}ヒトってオゴってくれそうやん{br}金遣い荒そうで",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I just read it in a magazine, but{br}guys like that'll treat ya, right?{br}They're loose with their cash."
  },
  {
   "id": "1743961_017",
@@ -228,9 +228,9 @@
   "size": 52,
   "jp": "{color1}もう～またなにか売りつける気ね・・{br}あきれた・・",
   "max": null,
-  "box": "ending_15",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oh, you... You're going to sell them{br}something again, aren't you...{br}Honestly..."
  }
 ]

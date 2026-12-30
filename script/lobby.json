@@ -8,12 +8,12 @@
   "jp": "詳しくはＭＭＢＢブラウザにて保守情報及び障害",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119808
   ],
-  "en": ""
+  "en": "See maintenance and outage details"
  },
  {
   "id": "lobby_02ea10",
@@ -24,12 +24,12 @@
   "jp": "ただいまメンテナンスにより規制中です。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119804
   ],
-  "en": ""
+  "en": "Access restricted for maintenance."
  },
  {
   "id": "lobby_02ea38",
@@ -40,12 +40,12 @@
   "jp": "ＭＭＢＢブラウザでお申し込み状態を確認してください",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119768
   ],
-  "en": ""
+  "en": "Check sign-up in the MMBB browser."
  },
  {
   "id": "lobby_02ea70",
@@ -56,12 +56,12 @@
   "jp": "ティンクルスタースプライツにアクセスできません",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119764
   ],
-  "en": ""
+  "en": "Cannot access Twinkle Star Sprites."
  },
  {
   "id": "lobby_02eaa0",
@@ -72,12 +72,12 @@
   "jp": "正確に処理が行われない場合があります。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119728
   ],
-  "en": ""
+  "en": "while processing, or it may fail."
  },
  {
   "id": "lobby_02eac8",
@@ -88,12 +88,12 @@
   "jp": "処理時にはボタンを複数回押さないでください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119724
   ],
-  "en": ""
+  "en": "Do not press buttons repeatedly"
  },
  {
   "id": "lobby_02eaf8",
@@ -104,12 +104,12 @@
   "jp": "ロビーサーバ情報が有効ではありません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119684
   ],
-  "en": ""
+  "en": "Lobby server information is invalid."
  },
  {
   "id": "lobby_02eb20",
@@ -120,12 +120,12 @@
   "jp": "アクセスする権限がありません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119644
   ],
-  "en": ""
+  "en": "You do not have access rights."
  },
  {
   "id": "lobby_02eb40",
@@ -136,12 +136,12 @@
   "jp": "た。もう一度認証を行ってください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119608
   ],
-  "en": ""
+  "en": "error. Please authenticate again."
  },
  {
   "id": "lobby_02eb68",
@@ -152,12 +152,12 @@
   "jp": "ボタンを複数回押下されたため、処理に失敗しまし",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119604
   ],
-  "en": ""
+  "en": "Repeated button presses caused an"
  },
  {
   "id": "lobby_02eb98",
@@ -168,12 +168,12 @@
   "jp": "もう一度アクセスして下さい。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119568
   ],
-  "en": ""
+  "en": "Please try again."
  },
  {
   "id": "lobby_02ebb8",
@@ -184,12 +184,12 @@
   "jp": "ログインが無効になりました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119564
   ],
-  "en": ""
+  "en": "Your login is no longer valid."
  },
  {
   "id": "lobby_02ebd8",
@@ -200,12 +200,12 @@
   "jp": "MMBBサーバからの応答がありませんでした。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119524
   ],
-  "en": ""
+  "en": "The MMBB server did not respond."
  },
  {
   "id": "lobby_02ec08",
@@ -216,12 +216,12 @@
   "jp": "おります。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119488
   ],
-  "en": ""
+  "en": "your side."
  },
  {
   "id": "lobby_02ec18",
@@ -232,12 +232,12 @@
   "jp": "お客様都合によりアクセスを規制させていただいて",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119484
   ],
-  "en": ""
+  "en": "Access is restricted for reasons on"
  },
  {
   "id": "lobby_02ec48",
@@ -248,12 +248,12 @@
   "jp": "だきますようお願いいたします。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119460
   ],
-  "en": ""
+  "en": "try again at another time."
  },
  {
   "id": "lobby_02ec68",
@@ -264,12 +264,12 @@
   "jp": "お手数ですが、可能な時間に再度アクセスしていた",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119456
   ],
-  "en": ""
+  "en": "We are sorry for the trouble. Please"
  },
  {
   "id": "lobby_02ec98",
@@ -280,12 +280,12 @@
   "jp": "ご利用できません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119452
   ],
-  "en": ""
+  "en": "service is unavailable."
  },
  {
   "id": "lobby_02ecb0",
@@ -296,12 +296,12 @@
   "jp": "現在、システムメンテナンス中のため、サービスは",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119448
   ],
-  "en": ""
+  "en": "Due to system maintenance, the"
  },
  {
   "id": "lobby_02ece0",
@@ -312,12 +312,12 @@
   "jp": "アクセスしていただき、ありがとうございます。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119444
   ],
-  "en": ""
+  "en": "Thank you for accessing the service."
  },
  {
   "id": "lobby_02ed10",
@@ -328,12 +328,12 @@
   "jp": "します。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119416
   ],
-  "en": ""
+  "en": "server again."
  },
  {
   "id": "lobby_02ed20",
@@ -344,12 +344,12 @@
   "jp": "もう一度アクセスしていただきますようお願いいた",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119412
   ],
-  "en": ""
+  "en": "Please wait a while and access the"
  },
  {
   "id": "lobby_02ed50",
@@ -360,12 +360,12 @@
   "jp": "お手数ですが、しばらくたってから、",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119408
   ],
-  "en": ""
+  "en": "We are sorry for the trouble."
  },
  {
   "id": "lobby_02ed78",
@@ -376,12 +376,12 @@
   "jp": "ただいま大変混み合っております。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119404
   ],
-  "en": ""
+  "en": "The server is very busy right now."
  },
  {
   "id": "lobby_02eda0",
@@ -392,12 +392,12 @@
   "jp": "入力されたID、またはパスワードが誤っています。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119364
   ],
-  "en": ""
+  "en": "The ID or password is incorrect."
  },
  {
   "id": "lobby_02edd0",
@@ -408,13 +408,13 @@
   "jp": "MMBBサーバへの接続に失敗しました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119284,
    119324
   ],
-  "en": ""
+  "en": "MMBB server connection failed."
  },
  {
   "id": "lobby_02edf8",
@@ -425,7 +425,7 @@
   "jp": "メインメニューに戻ります。）",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119272,
@@ -444,7 +444,7 @@
    119780,
    119824
   ],
-  "en": ""
+  "en": "return to the main menu.)"
  },
  {
   "id": "lobby_02ee18",
@@ -455,7 +455,7 @@
   "jp": "（「いいえ」を選択するとネットワークを切断して",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119268,
@@ -474,7 +474,7 @@
    119776,
    119820
   ],
-  "en": ""
+  "en": "(Select \"No\" to disconnect and"
  },
  {
   "id": "lobby_02ee48",
@@ -485,7 +485,7 @@
   "jp": "再試行しますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119264,
@@ -504,7 +504,7 @@
    119772,
    119816
   ],
-  "en": ""
+  "en": "Do you want to retry?"
  },
  {
   "id": "lobby_02ee60",
@@ -515,14 +515,14 @@
   "jp": "情報等をご確認ください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119260,
    119340,
    119812
   ],
-  "en": ""
+  "en": "in the MMBB browser."
  },
  {
   "id": "lobby_02ee80",
@@ -533,13 +533,13 @@
   "jp": "う場合は、ＭＭＢＢブラウザにて保守情報及び障害",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119256,
    119336
   ],
-  "en": ""
+  "en": "see maintenance and outage details"
  },
  {
   "id": "lobby_02eeb0",
@@ -550,13 +550,13 @@
   "jp": "なお、１０分以上たってもこのエラーとなってしま",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119252,
    119332
   ],
-  "en": ""
+  "en": "If this continues after 10 minutes,"
  },
  {
   "id": "lobby_02eee0",
@@ -567,14 +567,14 @@
   "jp": "約１０分後にもう一度アクセスして下さい。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119248,
    119288,
    119328
   ],
-  "en": ""
+  "en": "Try again in about 10 minutes."
  },
  {
   "id": "lobby_02ef10",
@@ -585,12 +585,12 @@
   "jp": "エラーが発生しました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119244
   ],
-  "en": ""
+  "en": "An error occurred."
  },
  {
   "id": "lobby_02ef28",
@@ -601,13 +601,13 @@
   "jp": "対戦相手との接続が途絶えました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119840,
    119848
   ],
-  "en": ""
+  "en": "Lost connection to your opponent."
  },
  {
   "id": "lobby_02ef98",
@@ -618,9 +618,9 @@
   "jp": "MMBBエラー識別番号 %s %d",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "MMBB error code: %s %d"
  },
  {
   "id": "lobby_02efb8",
@@ -656,13 +656,13 @@
   "prefix": "0b3237",
   "jp": "タイトル画面に戻ります。",
   "max": null,
-  "box": "lobby",
-  "status": "todo",
+  "box": "help",
+  "status": "done",
   "notes": "",
   "slots": [
    119868
   ],
-  "en": ""
+  "en": "Return to the title screen."
  },
  {
   "id": "lobby_02f000",
@@ -672,13 +672,13 @@
   "prefix": "0b3237",
   "jp": "ＫＤＤＩ「マルチマッチングＢＢ」サービスの新規登録、\n変更、解約などを行うページに移行します。",
   "max": null,
-  "box": "lobby",
-  "status": "todo",
+  "box": "help",
+  "status": "done",
   "notes": "",
   "slots": [
    119864
   ],
-  "en": ""
+  "en": "Go to the KDDI \"Multi-Matching BB\" page to\nregister, change or cancel your service."
  },
  {
   "id": "lobby_02f068",
@@ -688,13 +688,13 @@
   "prefix": "0b3237",
   "jp": "ネットワーク接続の設定を新しく作成したり、変更する\nことができます。",
   "max": null,
-  "box": "lobby",
-  "status": "todo",
+  "box": "help",
+  "status": "done",
   "notes": "",
   "slots": [
    119860
   ],
-  "en": ""
+  "en": "Create or change your network\nconnection settings."
  },
  {
   "id": "lobby_02f0b0",
@@ -704,13 +704,13 @@
   "prefix": "0b3237",
   "jp": "ネットワークプレイを開始します。\n接続するには「あなたのネットワーク設定ファイル」が\nメモリーカード(PS2)に保存されている必要があります。",
   "max": null,
-  "box": "lobby",
-  "status": "todo",
+  "box": "help",
+  "status": "done",
   "notes": "",
   "slots": [
    119856
   ],
-  "en": ""
+  "en": "Start network play. To connect, you need\n\"Your Network Configuration file\" saved on\na memory card (PS2)."
  },
  {
   "id": "lobby_02f160",
@@ -721,13 +721,13 @@
   "jp": "このまま続行しますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119900,
    119972
   ],
-  "en": ""
+  "en": "Continue?"
  },
  {
   "id": "lobby_02f178",
@@ -754,12 +754,12 @@
   "jp": "保存を行ってください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119892
   ],
-  "en": ""
+  "en": "password."
  },
  {
   "id": "lobby_02f198",
@@ -770,12 +770,12 @@
   "jp": "もしくはＭＭＢＢのユーザーＩＤ、パスワードの",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119888
   ],
-  "en": ""
+  "en": "MMBB, or save your MMBB user ID and"
  },
  {
   "id": "lobby_02f1c8",
@@ -786,12 +786,12 @@
   "jp": "ＭＭＢＢブラウザにて、ＭＭＢＢ新規申し込み、",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119884
   ],
-  "en": ""
+  "en": "In the MMBB browser, sign up for"
  },
  {
   "id": "lobby_02f1f8",
@@ -802,12 +802,12 @@
   "jp": "「ＳＮＫ ＮｅｔＦｉｌｅ」が必要です。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119880
   ],
-  "en": ""
+  "en": "you need \"SNK NetFile\"."
  },
  {
   "id": "lobby_02f220",
@@ -818,12 +818,12 @@
   "jp": "ネットワークマッチを行うには、",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119876
   ],
-  "en": ""
+  "en": "To play a network match,"
  },
  {
   "id": "lobby_02f240",
@@ -834,12 +834,12 @@
   "jp": "「ＳＮＫ ＮｅｔＦｉｌｅ」をロードします。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119872
   ],
-  "en": ""
+  "en": "Loading \"SNK NetFile\"."
  },
  {
   "id": "lobby_02f270",
@@ -850,12 +850,12 @@
   "jp": "に挿入してください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119924
   ],
-  "en": ""
+  "en": "slot 1."
  },
  {
   "id": "lobby_02f288",
@@ -866,12 +866,12 @@
   "jp": "メモリーカード（PS2）をMEMORY CARD差込口１",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119920
   ],
-  "en": ""
+  "en": "\"SNK NetFile\" into MEMORY CARD"
  },
  {
   "id": "lobby_02f2b8",
@@ -882,12 +882,12 @@
   "jp": " 「ＳＮＫ ＮｅｔＦｉｌｅ」がセーブされた",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119916
   ],
-  "en": ""
+  "en": " Insert a memory card (PS2) with"
  },
  {
   "id": "lobby_02f2e8",
@@ -898,14 +898,14 @@
   "jp": "ロードできませんでした。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119912,
    120016,
    120048
   ],
-  "en": ""
+  "en": "Load failed."
  },
  {
   "id": "lobby_02f308",
@@ -916,12 +916,12 @@
   "jp": "行わないでください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119968
   ],
-  "en": ""
+  "en": "MEMORY CARD slot 1."
  },
  {
   "id": "lobby_02f320",
@@ -932,12 +932,12 @@
   "jp": "のメモリーカード(PS2)の抜き差しを",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119964
   ],
-  "en": ""
+  "en": "or remove the memory card (PS2) in"
  },
  {
   "id": "lobby_02f348",
@@ -948,12 +948,12 @@
   "jp": "ネットワークモード中はMEMORY CARD差込口１",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119960
   ],
-  "en": ""
+  "en": "During Network Mode, do not insert"
  },
  {
   "id": "lobby_02f378",
@@ -964,12 +964,12 @@
   "jp": "ワーク設定の新規作成・変更で作成できます。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119956
   ],
-  "en": ""
+  "en": "use Create/Edit Network Settings."
  },
  {
   "id": "lobby_02f3a8",
@@ -980,12 +980,12 @@
   "jp": "「あなたのネットワーク設定ファイル」はネット",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119952
   ],
-  "en": ""
+  "en": "\"Your Network Configuration file\":"
  },
  {
   "id": "lobby_02f3d8",
@@ -996,12 +996,12 @@
   "jp": "ワーク設定ファイル」が必要です。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119948
   ],
-  "en": ""
+  "en": "\"Your Network Configuration file\"."
  },
  {
   "id": "lobby_02f400",
@@ -1012,12 +1012,12 @@
   "jp": "ネットワークに接続するには、「あなたのネット",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119944
   ],
-  "en": ""
+  "en": "To connect to the network, you need"
  },
  {
   "id": "lobby_02f430",
@@ -1028,12 +1028,12 @@
   "jp": "します。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119940
   ],
-  "en": ""
+  "en": "will be loaded."
  },
  {
   "id": "lobby_02f440",
@@ -1044,13 +1044,13 @@
   "jp": "「あなたのネットワーク設定ファイル」をロード",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119936,
    119984
   ],
-  "en": ""
+  "en": "\"Your Network Configuration file\""
  },
  {
   "id": "lobby_02f470",
@@ -1061,12 +1061,12 @@
   "jp": "ください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120004
   ],
-  "en": ""
+  "en": "slot 1."
  },
  {
   "id": "lobby_02f480",
@@ -1077,12 +1077,12 @@
   "jp": "本体のMEMORY CARD差込口1から抜かないで",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120000
   ],
-  "en": ""
+  "en": "from \"PlayStation 2\" MEMORY CARD"
  },
  {
   "id": "lobby_02f4a8",
@@ -1093,12 +1093,12 @@
   "jp": "メモリーカード（PS2）を“PlayStation 2”",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119996
   ],
-  "en": ""
+  "en": "Do not remove the memory card (PS2)"
  },
  {
   "id": "lobby_02f4d8",
@@ -1126,12 +1126,12 @@
   "jp": "中です。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    119988
   ],
-  "en": ""
+  "en": "is loading."
  },
  {
   "id": "lobby_02f4f0",
@@ -1142,14 +1142,14 @@
   "jp": "中断しますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120040,
    120068,
    120104
   ],
-  "en": ""
+  "en": "Cancel?"
  },
  {
   "id": "lobby_02f500",
@@ -1160,12 +1160,12 @@
   "jp": "さい。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120036
   ],
-  "en": ""
+  "en": "first."
  },
  {
   "id": "lobby_02f508",
@@ -1176,12 +1176,12 @@
   "jp": "ネットワーク設定の新規作成・変更で作成してくだ",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120032
   ],
-  "en": ""
+  "en": "Use Create/Edit Network Settings"
  },
  {
   "id": "lobby_02f538",
@@ -1192,12 +1192,12 @@
   "jp": "がありません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120028
   ],
-  "en": ""
+  "en": "that is valid."
  },
  {
   "id": "lobby_02f548",
@@ -1208,12 +1208,12 @@
   "jp": "には有効な「あなたのネットワーク設定ファイル」",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120024
   ],
-  "en": ""
+  "en": "no \"Your Network Configuration file\""
  },
  {
   "id": "lobby_02f578",
@@ -1224,12 +1224,12 @@
   "jp": "MEMORY CARD差込口1のメモリーカード(PS2)",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120020
   ],
-  "en": ""
+  "en": "The memory card (PS2) in slot 1 has"
  },
  {
   "id": "lobby_02f5a0",
@@ -1256,12 +1256,12 @@
   "jp": "MEMORY CARD差込口１に差されていません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120060
   ],
-  "en": ""
+  "en": "in MEMORY CARD slot 1."
  },
  {
   "id": "lobby_02f5d0",
@@ -1272,12 +1272,12 @@
   "jp": "たメモリーカード(PS2)が",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120056
   ],
-  "en": ""
+  "en": "memory card (PS2) is"
  },
  {
   "id": "lobby_02f5e8",
@@ -1288,12 +1288,12 @@
   "jp": "「あなたのネットワーク設定ファイル」が保存され",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120052
   ],
-  "en": ""
+  "en": "No \"Your Network Configuration file\""
  },
  {
   "id": "lobby_02f618",
@@ -1304,12 +1304,12 @@
   "jp": "はないため使用できません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120096
   ],
-  "en": ""
+  "en": "console. It cannot be used."
  },
  {
   "id": "lobby_02f638",
@@ -1320,12 +1320,12 @@
   "jp": "この“PlayStation 2”本体でセーブされたもので",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120092
   ],
-  "en": ""
+  "en": "not saved on this \"PlayStation 2\""
  },
  {
   "id": "lobby_02f668",
@@ -1336,12 +1336,12 @@
   "jp": "「あなたのネットワーク設定ファイル」は",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120088
   ],
-  "en": ""
+  "en": "\"Your Network Configuration file\""
  },
  {
   "id": "lobby_02f690",
@@ -1352,12 +1352,12 @@
   "jp": "メモリーカード（PS2）に保存されている",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120084
   ],
-  "en": ""
+  "en": "The memory card (PS2) contains"
  },
  {
   "id": "lobby_02f6b8",
@@ -1368,12 +1368,12 @@
   "jp": "MEMORY CARD差込口１の",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120080
   ],
-  "en": ""
+  "en": "MEMORY CARD slot 1:"
  },
  {
   "id": "lobby_02f720",
@@ -1384,12 +1384,12 @@
   "jp": "抜かないでください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120132
   ],
-  "en": ""
+  "en": "MEMORY CARD slot 1."
  },
  {
   "id": "lobby_02f738",
@@ -1400,12 +1400,12 @@
   "jp": "本体のMEMORY CARD差込口１から",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120128
   ],
-  "en": ""
+  "en": "from the \"PlayStation 2\""
  },
  {
   "id": "lobby_02f758",
@@ -1416,12 +1416,12 @@
   "jp": "メモリーカード（PS2）を“PlayStation 2”",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120124
   ],
-  "en": ""
+  "en": "Do not remove the memory card (PS2)"
  },
  {
   "id": "lobby_02f788",
@@ -1448,12 +1448,12 @@
   "jp": "しばらくおまちください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120116
   ],
-  "en": ""
+  "en": "Please wait."
  },
  {
   "id": "lobby_02f7b0",
@@ -1464,12 +1464,12 @@
   "jp": "接続機器の初期化中です。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120112
   ],
-  "en": ""
+  "en": "Initializing the hardware."
  },
  {
   "id": "lobby_02f7d0",
@@ -1480,12 +1480,12 @@
   "jp": "ケーブルが接続されているか確認してください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120148
   ],
-  "en": ""
+  "en": "Check that the cable is connected."
  },
  {
   "id": "lobby_02f800",
@@ -1496,12 +1496,12 @@
   "jp": "対応している接続機器の初期化に失敗しました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120144
   ],
-  "en": ""
+  "en": "Could not initialize the hardware."
  },
  {
   "id": "lobby_02f830",
@@ -1512,12 +1512,12 @@
   "jp": "その他の接続機器には対応しておりません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120180
   ],
-  "en": ""
+  "en": "No other hardware is supported."
  },
  {
   "id": "lobby_02f860",
@@ -1528,12 +1528,12 @@
   "jp": "ます。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120176
   ],
-  "en": ""
+  "en": "type)."
  },
  {
   "id": "lobby_02f868",
@@ -1544,12 +1544,12 @@
   "jp": "PC CARD タイプ)での接続のみに対応しており",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120172
   ],
-  "en": ""
+  "en": "(EXPANSION BAY type / PC CARD"
  },
  {
   "id": "lobby_02f898",
@@ -1560,12 +1560,12 @@
   "jp": "(Ethernet)(EXPANSION BAY タイプ/",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120168
   ],
-  "en": ""
+  "en": "Network Adaptor (Ethernet)"
  },
  {
   "id": "lobby_02f8c0",
@@ -1576,12 +1576,12 @@
   "jp": "”PlayStation 2”専用ネットワークアダプター",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120164
   ],
-  "en": ""
+  "en": "supports only the \"PlayStation 2\""
  },
  {
   "id": "lobby_02f8f0",
@@ -1592,12 +1592,12 @@
   "jp": "ティンクルスタースプライツは",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120160
   ],
-  "en": ""
+  "en": "Twinkle Star Sprites"
  },
  {
   "id": "lobby_02f910",
@@ -1608,12 +1608,12 @@
   "jp": "ネットワーク接続を中止しました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120192
   ],
-  "en": ""
+  "en": "Network connection canceled."
  },
  {
   "id": "lobby_02f938",
@@ -1624,12 +1624,12 @@
   "jp": "MEMORY CARD差込口１に差されていません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120212
   ],
-  "en": ""
+  "en": "in MEMORY CARD slot 1."
  },
  {
   "id": "lobby_02f960",
@@ -1640,12 +1640,12 @@
   "jp": "たメモリーカード(PS2)が",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120208
   ],
-  "en": ""
+  "en": "memory card (PS2) is"
  },
  {
   "id": "lobby_02f978",
@@ -1656,12 +1656,12 @@
   "jp": "「あなたのネットワーク設定ファイル」が保存され",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120204
   ],
-  "en": ""
+  "en": "No \"Your Network Configuration file\""
  },
  {
   "id": "lobby_02f9a8",
@@ -1672,12 +1672,12 @@
   "jp": "ロードできませんでした。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120200
   ],
-  "en": ""
+  "en": "Load failed."
  },
  {
   "id": "lobby_02fa10",
@@ -1687,13 +1687,13 @@
   "prefix": "0b3237",
   "jp": "ネットワーク接続を切断します。",
   "max": null,
-  "box": "lobby",
-  "status": "todo",
+  "box": "help",
+  "status": "done",
   "notes": "",
   "slots": [
    120748
   ],
-  "en": ""
+  "en": "Disconnect from the network."
  },
  {
   "id": "lobby_02fa38",
@@ -1703,13 +1703,13 @@
   "prefix": "0b3237",
   "jp": "プレイヤーのネットワーク戦績データをクリアします。",
   "max": null,
-  "box": "lobby",
-  "status": "todo",
+  "box": "help",
+  "status": "done",
   "notes": "",
   "slots": [
    120744
   ],
-  "en": ""
+  "en": "Clear the player's network match records."
  },
  {
   "id": "lobby_02fa70",
@@ -1719,13 +1719,13 @@
   "prefix": "0b3237",
   "jp": "ハンドルネームを入力します。",
   "max": null,
-  "box": "lobby",
-  "status": "todo",
+  "box": "help",
+  "status": "done",
   "notes": "",
   "slots": [
    120740
   ],
-  "en": ""
+  "en": "Enter your handle."
  },
  {
   "id": "lobby_02fa90",
@@ -1735,13 +1735,13 @@
   "prefix": "0b3237",
   "jp": "ＮＥＯＧＥＯ ＬＡＮＤ に進みます。\n入室するにはハンドルネームが必要です。",
   "max": null,
-  "box": "lobby",
-  "status": "todo",
+  "box": "help",
+  "status": "done",
   "notes": "",
   "slots": [
    120736
   ],
-  "en": ""
+  "en": "Go to NEOGEO LAND.\nYou need a handle to enter."
  },
  {
   "id": "lobby_02fae0",
@@ -1791,12 +1791,12 @@
   "jp": "ハンドルネームが入力されていません。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120752
   ],
-  "en": ""
+  "en": "No handle has been entered."
  },
  {
   "id": "lobby_02fb30",
@@ -1807,12 +1807,12 @@
   "jp": "消去してもよろしいですか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120772
   ],
-  "en": ""
+  "en": "your match data?"
  },
  {
   "id": "lobby_02fb50",
@@ -1823,12 +1823,12 @@
   "jp": "あなたの対戦データを全て",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120768
   ],
-  "en": ""
+  "en": "Do you want to erase all of"
  },
  {
   "id": "lobby_02fb70",
@@ -1856,12 +1856,12 @@
   "jp": "ネットワークの接続を終了しますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120784
   ],
-  "en": ""
+  "en": "Disconnect from the network?"
  },
  {
   "id": "lobby_02fba0",
@@ -1872,12 +1872,12 @@
   "jp": "切断してメインメニューに戻ります。）",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120808
   ],
-  "en": ""
+  "en": "return to the main menu.)"
  },
  {
   "id": "lobby_02fbc8",
@@ -1888,12 +1888,12 @@
   "jp": "（「いいえ」を選択するとネットワークを",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120804
   ],
-  "en": ""
+  "en": "(Select \"No\" to disconnect and"
  },
  {
   "id": "lobby_02fbf0",
@@ -1904,12 +1904,12 @@
   "jp": "再試行しますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120800
   ],
-  "en": ""
+  "en": "Do you want to retry?"
  },
  {
   "id": "lobby_02fc08",
@@ -1920,12 +1920,12 @@
   "jp": "しばらく待ってからやりなおしてください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120796
   ],
-  "en": ""
+  "en": "Wait a while, then try again."
  },
  {
   "id": "lobby_02fc38",
@@ -1936,12 +1936,12 @@
   "jp": "サーバーへの接続に失敗しました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120792
   ],
-  "en": ""
+  "en": "Server connection failed."
  },
  {
   "id": "lobby_02fc60",
@@ -1952,12 +1952,12 @@
   "jp": "他のハンドル名で登録してください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120820
   ],
-  "en": ""
+  "en": "Register a different handle."
  },
  {
   "id": "lobby_02fc88",
@@ -1968,12 +1968,12 @@
   "jp": "すでに希望のハンドル名は使用されています。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120816
   ],
-  "en": ""
+  "en": "That handle is already in use."
  },
  {
   "id": "lobby_02fd30",
@@ -1984,12 +1984,12 @@
   "jp": "ネットワークの接続を終了しますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120832
   ],
-  "en": ""
+  "en": "Disconnect from the network?"
  },
  {
   "id": "lobby_02fd58",
@@ -2000,12 +2000,12 @@
   "jp": "切断してメインメニューに戻ります。）",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120856
   ],
-  "en": ""
+  "en": "return to the main menu.)"
  },
  {
   "id": "lobby_02fd80",
@@ -2016,12 +2016,12 @@
   "jp": "（「いいえ」を選択するとネットワークを",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120852
   ],
-  "en": ""
+  "en": "(Select \"No\" to disconnect and"
  },
  {
   "id": "lobby_02fda8",
@@ -2032,12 +2032,12 @@
   "jp": "再試行しますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120848
   ],
-  "en": ""
+  "en": "Do you want to retry?"
  },
  {
   "id": "lobby_02fdc0",
@@ -2048,12 +2048,12 @@
   "jp": "しばらく待ってからやりなおしてください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120844
   ],
-  "en": ""
+  "en": "Wait a while, then try again."
  },
  {
   "id": "lobby_02fdf0",
@@ -2064,12 +2064,12 @@
   "jp": "ネットワークのエラーが発生しました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120840
   ],
-  "en": ""
+  "en": "A network error occurred."
  },
  {
   "id": "lobby_02fe50",
@@ -2080,12 +2080,12 @@
   "jp": "切断してメインメニューに戻ります。）",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120880
   ],
-  "en": ""
+  "en": "return to the main menu.)"
  },
  {
   "id": "lobby_02fe78",
@@ -2096,12 +2096,12 @@
   "jp": "（「いいえ」を選択するとネットワークを",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120876
   ],
-  "en": ""
+  "en": "(Select \"No\" to disconnect and"
  },
  {
   "id": "lobby_02fea0",
@@ -2112,12 +2112,12 @@
   "jp": "再試行しますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120872
   ],
-  "en": ""
+  "en": "Do you want to retry?"
  },
  {
   "id": "lobby_02feb8",
@@ -2128,12 +2128,12 @@
   "jp": "しばらく待ってからやりなおしてください。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120868
   ],
-  "en": ""
+  "en": "Wait a while, then try again."
  },
  {
   "id": "lobby_02fee8",
@@ -2144,12 +2144,12 @@
   "jp": "ネットワークのエラーが発生しました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120864
   ],
-  "en": ""
+  "en": "A network error occurred."
  },
  {
   "id": "lobby_02ff48",
@@ -2160,12 +2160,12 @@
   "jp": "返答待ち状態です。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120892
   ],
-  "en": ""
+  "en": "Waiting for a reply."
  },
  {
   "id": "lobby_02ff60",
@@ -2176,12 +2176,12 @@
   "jp": "このプレイヤーに対戦を申し込みました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120888
   ],
-  "en": ""
+  "en": "You challenged this player."
  },
  {
   "id": "lobby_02ff88",
@@ -2192,13 +2192,13 @@
   "jp": "申し込みをキャンセルしました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120904,
    120936
   ],
-  "en": ""
+  "en": "The challenge was canceled."
  },
  {
   "id": "lobby_02ffa8",
@@ -2209,12 +2209,12 @@
   "jp": "相手に申し込みをキャンセルされました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120912
   ],
-  "en": ""
+  "en": "Your challenge was declined."
  },
  {
   "id": "lobby_02fff0",
@@ -2225,12 +2225,12 @@
   "jp": "対戦を受けますか？",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120924
   ],
-  "en": ""
+  "en": "Accept the challenge?"
  },
  {
   "id": "lobby_030008",
@@ -2241,12 +2241,12 @@
   "jp": "このプレイヤーに対戦を申し込まれました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120920
   ],
-  "en": ""
+  "en": "This player has challenged you."
  },
  {
   "id": "lobby_030038",
@@ -2257,12 +2257,12 @@
   "jp": "相手が申し込みをキャンセルしました。",
   "max": null,
   "box": "lobby",
-  "status": "todo",
+  "status": "done",
   "notes": "",
   "slots": [
    120944
   ],
-  "en": ""
+  "en": "The opponent canceled the challenge."
  },
  {
   "id": "lobby_0300f0",

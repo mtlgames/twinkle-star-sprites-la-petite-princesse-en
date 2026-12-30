@@ -6,10 +6,10 @@
   "encoding": "cp932",
   "jp": "文字入力",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 300",
-  "en": ""
+  "en": "Text Entry"
  },
  {
   "id": "browser_000f",
@@ -19,9 +19,9 @@
   "jp": "これ以上入力できません<BR>入力文字数を減らしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 301",
-  "en": ""
+  "en": "No more text can be entered.<BR>Reduce the number of characters."
  },
  {
   "id": "browser_004c",
@@ -31,9 +31,9 @@
   "jp": "半角 英数 　　　　",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 302",
-  "en": ""
+  "en": "Half-width alphanumeric     "
  },
  {
   "id": "browser_0065",
@@ -43,9 +43,9 @@
   "jp": "全角 英数 　　　　",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 303",
-  "en": ""
+  "en": "Full-width alphanumeric     "
  },
  {
   "id": "browser_007e",
@@ -55,9 +55,9 @@
   "jp": "全角 かな 　　　　",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 304",
-  "en": ""
+  "en": "Full-width hiragana         "
  },
  {
   "id": "browser_0097",
@@ -67,9 +67,9 @@
   "jp": "全角 カナ 　　　　",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 305",
-  "en": ""
+  "en": "Full-width katakana         "
  },
  {
   "id": "browser_00b0",
@@ -79,9 +79,9 @@
   "jp": "全角 かな ローマ字",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 306",
-  "en": ""
+  "en": "Full-width hiragana (romaji)"
  },
  {
   "id": "browser_00c9",
@@ -91,9 +91,9 @@
   "jp": "全角 カナ ローマ字",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 307",
-  "en": ""
+  "en": "Full-width katakana (romaji)"
  },
  {
   "id": "browser_00e2",
@@ -102,10 +102,10 @@
   "encoding": "cp932",
   "jp": "入力エラー",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 310",
-  "en": ""
+  "en": "Entry Error"
  },
  {
   "id": "browser_00f3",
@@ -115,9 +115,9 @@
   "jp": "使用できない文字が入力されています<BR>入力しなおしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 311",
-  "en": ""
+  "en": "Some characters entered cannot be<BR>used. Enter the text again."
  },
  {
   "id": "browser_0136",
@@ -127,9 +127,9 @@
   "jp": "文字の入力を中止します<BR>よろしいですか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 312",
-  "en": ""
+  "en": "Text entry will be canceled.<BR>Is this OK?"
  },
  {
   "id": "browser_0167",
@@ -138,10 +138,10 @@
   "encoding": "cp932",
   "jp": "ユーザー認証",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 500",
-  "en": ""
+  "en": "User Login"
  },
  {
   "id": "browser_017a",
@@ -151,9 +151,9 @@
   "jp": "ユーザー名とパスワードを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 501",
-  "en": ""
+  "en": "Enter your user name and password."
  },
  {
   "id": "browser_01a9",
@@ -162,10 +162,10 @@
   "encoding": "cp932",
   "jp": "ユーザー名：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 502",
-  "en": ""
+  "en": "User name:"
  },
  {
   "id": "browser_01bc",
@@ -174,10 +174,10 @@
   "encoding": "cp932",
   "jp": "パスワード：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 503",
-  "en": ""
+  "en": "Password:"
  },
  {
   "id": "browser_01cf",
@@ -210,10 +210,10 @@
   "encoding": "cp932",
   "jp": "実行",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 506",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_01e8",
@@ -222,10 +222,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 507",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_01f3",
@@ -234,10 +234,10 @@
   "encoding": "cp932",
   "jp": "ユーザー認証",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 508",
-  "en": ""
+  "en": "User Login"
  },
  {
   "id": "browser_0206",
@@ -247,9 +247,9 @@
   "jp": "認証に失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 509",
-  "en": ""
+  "en": "Authentication failed."
  },
  {
   "id": "browser_021f",
@@ -259,9 +259,9 @@
   "jp": "方向キー右でリスト選択",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 511",
-  "en": ""
+  "en": "Right directional button: Select list"
  },
  {
   "id": "browser_023c",
@@ -271,9 +271,9 @@
   "jp": "□ボタンでメニュー表示",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 512",
-  "en": ""
+  "en": "Square button: Show menu"
  },
  {
   "id": "browser_0259",
@@ -294,10 +294,10 @@
   "encoding": "cp932",
   "jp": "KDDI",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 514",
-  "en": ""
+  "en": "KDDI"
  },
  {
   "id": "browser_027f",
@@ -330,10 +330,10 @@
   "encoding": "cp932",
   "jp": "タイトル",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 517",
-  "en": ""
+  "en": "Title"
  },
  {
   "id": "browser_029c",
@@ -342,10 +342,10 @@
   "encoding": "cp932",
   "jp": "ＵＲＬ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 518",
-  "en": ""
+  "en": "URL"
  },
  {
   "id": "browser_02a9",
@@ -354,10 +354,10 @@
   "encoding": "cp932",
   "jp": "登録",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 519",
-  "en": ""
+  "en": "Register"
  },
  {
   "id": "browser_02b4",
@@ -366,10 +366,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 520",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_02bf",
@@ -379,9 +379,9 @@
   "jp": "ページ選択・登録",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 521",
-  "en": ""
+  "en": "Select/Register Page"
  },
  {
   "id": "browser_02d6",
@@ -391,9 +391,9 @@
   "jp": "これ以上登録できません<BR>不要のページを削除してから登録し直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 522",
-  "en": ""
+  "en": "No more pages can be registered.<BR>Delete pages you do not need, then<BR>register again."
  },
  {
   "id": "browser_0325",
@@ -403,9 +403,9 @@
   "jp": "ＵＲＬの文字数が多すぎて登録できません<BR>短いＵＲＬに変更してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 523",
-  "en": ""
+  "en": "This URL is too long to register.<BR>Change it to a shorter URL."
  },
  {
   "id": "browser_0372",
@@ -415,9 +415,9 @@
   "jp": "タイトルの文字数が多すぎて登録できません<BR>短いタイトルに変更してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 524",
-  "en": ""
+  "en": "This title is too long to register.<BR>Change it to a shorter title."
  },
  {
   "id": "browser_03c3",
@@ -427,9 +427,9 @@
   "jp": "メモリーカード（ＰＳ２）の<BR>空き容量が不足しています<BR>不要のページを削除してから登録してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 525",
-  "en": ""
+  "en": "Not enough free space on the<BR>memory card (PS2). Delete pages you do<BR>not need, then register again."
  },
  {
   "id": "browser_042e",
@@ -439,9 +439,9 @@
   "jp": "この項目は削除・変更ができません<BR>他の項目を選択してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 526",
-  "en": ""
+  "en": "This item cannot be deleted or<BR>changed. Select another item."
  },
  {
   "id": "browser_0473",
@@ -451,9 +451,9 @@
   "jp": "このＵＲＬは既に登録されています<BR>上書きしますか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 527",
-  "en": ""
+  "en": "This URL is already registered.<BR>Do you want to overwrite it?"
  },
  {
   "id": "browser_04ae",
@@ -463,9 +463,9 @@
   "jp": "このページは追加できません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 528",
-  "en": ""
+  "en": "This page cannot be added."
  },
  {
   "id": "browser_04cf",
@@ -474,10 +474,10 @@
   "encoding": "cp932",
   "jp": "区点入力",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 536",
-  "en": ""
+  "en": "Kuten Entry"
  },
  {
   "id": "browser_04de",
@@ -487,9 +487,9 @@
   "jp": "入力したい文字の区点番号を、<BR>４桁の数字で入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 537",
-  "en": ""
+  "en": "Enter the 4-digit kuten code of the<BR>character you want to enter."
  },
  {
   "id": "browser_0521",
@@ -498,10 +498,10 @@
   "encoding": "cp932",
   "jp": "区点入力",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 538",
-  "en": ""
+  "en": "Kuten Entry"
  },
  {
   "id": "browser_0530",
@@ -511,9 +511,9 @@
   "jp": "入力値が不正です<BR>正しい区点番号を入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 539",
-  "en": ""
+  "en": "The value entered is not valid.<BR>Enter a correct kuten code."
  },
  {
   "id": "browser_056b",
@@ -522,10 +522,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 540",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_0576",
@@ -534,10 +534,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 541",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_0581",
@@ -546,10 +546,10 @@
   "encoding": "cp932",
   "jp": "ＳＳＬ証明書",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 542",
-  "en": ""
+  "en": "Certificate"
  },
  {
   "id": "browser_0594",
@@ -582,10 +582,10 @@
   "encoding": "cp932",
   "jp": "ＯＫ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 545",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_05ad",
@@ -594,10 +594,10 @@
   "encoding": "cp932",
   "jp": "バージョン：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 546",
-  "en": ""
+  "en": "Version:"
  },
  {
   "id": "browser_05c0",
@@ -607,9 +607,9 @@
   "jp": "サブジェクト：",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 547",
-  "en": ""
+  "en": "Subject:"
  },
  {
   "id": "browser_05d5",
@@ -618,10 +618,10 @@
   "encoding": "cp932",
   "jp": "発行者：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 548",
-  "en": ""
+  "en": "Issuer:"
  },
  {
   "id": "browser_05e4",
@@ -631,9 +631,9 @@
   "jp": "シリアル番号：",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 549",
-  "en": ""
+  "en": "Serial number:"
  },
  {
   "id": "browser_05f9",
@@ -643,9 +643,9 @@
   "jp": "有効期間の開始：",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 550",
-  "en": ""
+  "en": "Valid from:"
  },
  {
   "id": "browser_0610",
@@ -655,9 +655,9 @@
   "jp": "有効期間の終了：",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 551",
-  "en": ""
+  "en": "Valid until:"
  },
  {
   "id": "browser_0627",
@@ -667,9 +667,9 @@
   "jp": "署名アルゴリズム：",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 552",
-  "en": ""
+  "en": "Signature algorithm:"
  },
  {
   "id": "browser_0640",
@@ -678,10 +678,10 @@
   "encoding": "cp932",
   "jp": "ビット長：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 553",
-  "en": ""
+  "en": "Bit length:"
  },
  {
   "id": "browser_0651",
@@ -714,10 +714,10 @@
   "encoding": "cp932",
   "jp": "MD2",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 556",
-  "en": ""
+  "en": "MD2"
  },
  {
   "id": "browser_066e",
@@ -726,10 +726,10 @@
   "encoding": "cp932",
   "jp": "MD5",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 557",
-  "en": ""
+  "en": "MD5"
  },
  {
   "id": "browser_0678",
@@ -738,10 +738,10 @@
   "encoding": "cp932",
   "jp": "SHA1",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 558",
-  "en": ""
+  "en": "SHA1"
  },
  {
   "id": "browser_0683",
@@ -751,9 +751,9 @@
   "jp": "RAS Encryption",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 559",
-  "en": ""
+  "en": "RSA Encryption"
  },
  {
   "id": "browser_0698",
@@ -763,9 +763,9 @@
   "jp": "MD2 with RSA Encryption",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 560",
-  "en": ""
+  "en": "MD2 with RSA Encryption"
  },
  {
   "id": "browser_06b6",
@@ -775,9 +775,9 @@
   "jp": "MD5 with RSA Encryption",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 561",
-  "en": ""
+  "en": "MD5 with RSA Encryption"
  },
  {
   "id": "browser_06d4",
@@ -787,9 +787,9 @@
   "jp": "SHA1 with RSA Encryption",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 562",
-  "en": ""
+  "en": "SHA1 with RSA Encryption"
  },
  {
   "id": "browser_06f3",
@@ -798,10 +798,10 @@
   "encoding": "cp932",
   "jp": "(不明)",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 563",
-  "en": ""
+  "en": "(Unknown)"
  },
  {
   "id": "browser_0700",
@@ -810,10 +810,10 @@
   "encoding": "cp932",
   "jp": "ダウンロード",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 564",
-  "en": ""
+  "en": "Download"
  },
  {
   "id": "browser_0713",
@@ -823,9 +823,9 @@
   "jp": "「中止」ボタンを押すと中止します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 565",
-  "en": ""
+  "en": "Press the \\\"Cancel\\\" button to cancel."
  },
  {
   "id": "browser_073a",
@@ -834,10 +834,10 @@
   "encoding": "cp932",
   "jp": "ＵＲＬ：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 566",
-  "en": ""
+  "en": "URL:"
  },
  {
   "id": "browser_0749",
@@ -846,10 +846,10 @@
   "encoding": "cp932",
   "jp": "　種別：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 567",
-  "en": ""
+  "en": " Type:"
  },
  {
   "id": "browser_0758",
@@ -858,10 +858,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 568",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_0763",
@@ -870,10 +870,10 @@
   "encoding": "cp932",
   "jp": "ＵＲＬ入力",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 569",
-  "en": ""
+  "en": "URL Entry"
  },
  {
   "id": "browser_0774",
@@ -883,9 +883,9 @@
   "jp": "ジャンプしたいページのＵＲＬを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 570",
-  "en": ""
+  "en": "Enter the URL of the page to go to."
  },
  {
   "id": "browser_07a9",
@@ -894,10 +894,10 @@
   "encoding": "cp932",
   "jp": "文字入力",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 571",
-  "en": ""
+  "en": "Text Entry"
  },
  {
   "id": "browser_07b8",
@@ -907,9 +907,9 @@
   "jp": "これ以上入力できません<BR>入力文字数を減らしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 572",
-  "en": ""
+  "en": "No more text can be entered.<BR>Reduce the number of characters."
  },
  {
   "id": "browser_07f5",
@@ -918,10 +918,10 @@
   "encoding": "cp932",
   "jp": "了解",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 573",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_0800",
@@ -930,10 +930,10 @@
   "encoding": "cp932",
   "jp": "了解",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 574",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_080b",
@@ -942,10 +942,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 575",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_0816",
@@ -954,10 +954,10 @@
   "encoding": "cp932",
   "jp": "再試行",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 576",
-  "en": ""
+  "en": "Retry"
  },
  {
   "id": "browser_0823",
@@ -966,10 +966,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 577",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_082e",
@@ -978,10 +978,10 @@
   "encoding": "cp932",
   "jp": "はい",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 578",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "browser_0839",
@@ -990,10 +990,10 @@
   "encoding": "cp932",
   "jp": "はい",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 579",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "browser_0844",
@@ -1002,10 +1002,10 @@
   "encoding": "cp932",
   "jp": "いいえ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 580",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "browser_0851",
@@ -1014,10 +1014,10 @@
   "encoding": "cp932",
   "jp": "はい",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 581",
-  "en": ""
+  "en": "Yes"
  },
  {
   "id": "browser_085c",
@@ -1026,10 +1026,10 @@
   "encoding": "cp932",
   "jp": "いいえ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 582",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "browser_0869",
@@ -1038,10 +1038,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 583",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_0874",
@@ -1051,9 +1051,9 @@
   "jp": "MEMORY CARD差込口１",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 584",
-  "en": ""
+  "en": "MEMORY CARD slot 1"
  },
  {
   "id": "browser_088e",
@@ -1063,9 +1063,9 @@
   "jp": "MEMORY CARD差込口２",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 585",
-  "en": ""
+  "en": "MEMORY CARD slot 2"
  },
  {
   "id": "browser_08a8",
@@ -1075,9 +1075,9 @@
   "jp": "MEMORY CARD差込口１",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 586",
-  "en": ""
+  "en": "MEMORY CARD slot 1"
  },
  {
   "id": "browser_08c2",
@@ -1087,9 +1087,9 @@
   "jp": "MEMORY CARD差込口２",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 587",
-  "en": ""
+  "en": "MEMORY CARD slot 2"
  },
  {
   "id": "browser_08dc",
@@ -1098,10 +1098,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 588",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_08e7",
@@ -1110,10 +1110,10 @@
   "encoding": "cp932",
   "jp": "音声再生",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 589",
-  "en": ""
+  "en": "Play Audio"
  },
  {
   "id": "browser_08f6",
@@ -1123,9 +1123,9 @@
   "jp": "「再生」ボタンを押すと、音声を再生します<BR>「停止」ボタンを押すと、音声を停止します<BR>「終了」ボタンで以前の画面に戻ります",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 590",
-  "en": ""
+  "en": "Press \\\"Play\\\" to play the audio.<BR>Press \\\"Stop\\\" to stop the audio.<BR>Press \\\"Exit\\\" to return to the<BR>previous screen."
  },
  {
   "id": "browser_0979",
@@ -1134,10 +1134,10 @@
   "encoding": "cp932",
   "jp": "ＵＲＬ：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 591",
-  "en": ""
+  "en": "URL:"
  },
  {
   "id": "browser_0988",
@@ -1146,10 +1146,10 @@
   "encoding": "cp932",
   "jp": "サイズ：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 592",
-  "en": ""
+  "en": "Size:"
  },
  {
   "id": "browser_0997",
@@ -1158,10 +1158,10 @@
   "encoding": "cp932",
   "jp": "再生",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 593",
-  "en": ""
+  "en": "Play"
  },
  {
   "id": "browser_09a2",
@@ -1170,10 +1170,10 @@
   "encoding": "cp932",
   "jp": "停止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 594",
-  "en": ""
+  "en": "Stop"
  },
  {
   "id": "browser_09ad",
@@ -1182,10 +1182,10 @@
   "encoding": "cp932",
   "jp": "終了",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 595",
-  "en": ""
+  "en": "Exit"
  },
  {
   "id": "browser_09b8",
@@ -1195,9 +1195,9 @@
   "jp": "ＳＳＬ証明書に関する警告",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 596",
-  "en": ""
+  "en": "SSL Certificate Warning"
  },
  {
   "id": "browser_09d7",
@@ -1230,10 +1230,10 @@
   "encoding": "cp932",
   "jp": "了解",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 599",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_09f0",
@@ -1242,10 +1242,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 600",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_09fb",
@@ -1254,10 +1254,10 @@
   "encoding": "cp932",
   "jp": "警告：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 601",
-  "en": ""
+  "en": "Warning:"
  },
  {
   "id": "browser_0a08",
@@ -1267,9 +1267,9 @@
   "jp": "      ルート証明書の有効期限が切れています",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 602",
-  "en": ""
+  "en": "      Root certificate has expired."
  },
  {
   "id": "browser_0a39",
@@ -1279,9 +1279,9 @@
   "jp": "      証明書の有効期限が切れています",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 603",
-  "en": ""
+  "en": "      The certificate has expired."
  },
  {
   "id": "browser_0a64",
@@ -1291,9 +1291,9 @@
   "jp": "      証明書がありません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 604",
-  "en": ""
+  "en": "      There is no certificate."
  },
  {
   "id": "browser_0a83",
@@ -1303,9 +1303,9 @@
   "jp": "      証明書認証に失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 605",
-  "en": ""
+  "en": "      Certificate verification failed."
  },
  {
   "id": "browser_0aa8",
@@ -1314,10 +1314,10 @@
   "encoding": "cp932",
   "jp": "注：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 606",
-  "en": ""
+  "en": "Note:"
  },
  {
   "id": "browser_0ab3",
@@ -1327,9 +1327,9 @@
   "jp": "このメッセージを無視するときは「了解」ボタンを押してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 607",
-  "en": ""
+  "en": "To ignore this message, press \\\"OK\\\"."
  },
  {
   "id": "browser_0af6",
@@ -1339,9 +1339,9 @@
   "jp": "そうでなければ「中止」ボタンを押してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 608",
-  "en": ""
+  "en": "Otherwise, press \\\"Cancel\\\"."
  },
  {
   "id": "browser_0b29",
@@ -1351,9 +1351,9 @@
   "jp": "致命的なエラー： サーバー認証に失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 609",
-  "en": ""
+  "en": "Fatal error:<BR>Server authentication failed."
  },
  {
   "id": "browser_0b5b",
@@ -1363,9 +1363,9 @@
   "jp": "「了解」と「中止」のいずれのボタンを押しても先に進みません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 610",
-  "en": ""
+  "en": "Neither \\\"OK\\\" nor \\\"Cancel\\\" will let<BR>you continue."
  },
  {
   "id": "browser_0b9c",
@@ -1375,9 +1375,9 @@
   "jp": "ＪａｖａＳｃｒｉｐｔ－警告：",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 612",
-  "en": ""
+  "en": "JavaScript - Warning:"
  },
  {
   "id": "browser_0bbf",
@@ -1387,9 +1387,9 @@
   "jp": "ＪａｖａＳｃｒｉｐｔ－確認：",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 616",
-  "en": ""
+  "en": "JavaScript - Confirm:"
  },
  {
   "id": "browser_0be2",
@@ -1399,9 +1399,9 @@
   "jp": "ＪａｖａＳｃｒｉｐｔ－文字入力：",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 619",
-  "en": ""
+  "en": "JavaScript - Text entry:"
  },
  {
   "id": "browser_0c09",
@@ -1410,10 +1410,10 @@
   "encoding": "cp932",
   "jp": "実行",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 620",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_0c14",
@@ -1422,10 +1422,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 621",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_0c1f",
@@ -1434,10 +1434,10 @@
   "encoding": "cp932",
   "jp": "切断確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 629",
-  "en": ""
+  "en": "Disconnect?"
  },
  {
   "id": "browser_0c2e",
@@ -1447,9 +1447,9 @@
   "jp": "設定を行うには、回線を切断する必要があります<BR>よろしいですか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 630",
-  "en": ""
+  "en": "To change the settings, you must<BR>disconnect. Is this OK?"
  },
  {
   "id": "browser_0c75",
@@ -1459,9 +1459,9 @@
   "jp": "ブックマークの保存に失敗しました<BR>(ＭＥＭＯＲＹ　ＣＡＲＤ差込口%s)<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 662",
-  "en": ""
+  "en": "Failed to save the bookmarks.<BR>(MEMORY CARD slot %s)<BR><BR>"
  },
  {
   "id": "browser_0cc8",
@@ -1471,9 +1471,9 @@
   "jp": "ブックマークの内容が変更されました<BR>この変更をメモリーカード（ＰＳ２）に保存しますか？<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 669",
-  "en": ""
+  "en": "The bookmarks have been changed.<BR>Do you want to save the changes to the<BR>memory card (PS2)?<BR><BR>"
  },
  {
   "id": "browser_0d2f",
@@ -1482,10 +1482,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 702",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_0d3a",
@@ -1495,9 +1495,9 @@
   "jp": "ダイアルアップ",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 703",
-  "en": ""
+  "en": "Dial-up"
  },
  {
   "id": "browser_0d4f",
@@ -1506,10 +1506,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 704",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_0d5a",
@@ -1518,10 +1518,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 705",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_0d65",
@@ -1531,9 +1531,9 @@
   "jp": "接続先電話番号１が指定されていません<BR>接続先電話番号１を設定してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 706",
-  "en": ""
+  "en": "Access phone number 1 is not set.<BR>Set access phone number 1."
  },
  {
   "id": "browser_0db6",
@@ -1543,9 +1543,9 @@
   "jp": "ユーザーＩＤが設定されていません<BR>ユーザーＩＤを設定してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 707",
-  "en": ""
+  "en": "The user ID is not set.<BR>Set the user ID."
  },
  {
   "id": "browser_0dff",
@@ -1555,9 +1555,9 @@
   "jp": "パスワードが設定されていません<BR>パスワードを設定してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 708",
-  "en": ""
+  "en": "The password is not set.<BR>Set the password."
  },
  {
   "id": "browser_0e44",
@@ -1567,9 +1567,9 @@
   "jp": "プライマリＤＮＳが設定されていません<BR>プライマリＤＮＳを設定してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 709",
-  "en": ""
+  "en": "The primary DNS is not set.<BR>Set the primary DNS."
  },
  {
   "id": "browser_0e95",
@@ -1579,9 +1579,9 @@
   "jp": "モデムが接続されていません<BR>ネットワーク設定および接続機器の状態を<BR>確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 710",
-  "en": ""
+  "en": "No modem is connected.<BR>Check the network settings and the<BR>condition of the network hardware."
  },
  {
   "id": "browser_0ef4",
@@ -1591,9 +1591,9 @@
   "jp": "ネットワーク設定および接続機器の状態を<BR>確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 711",
-  "en": ""
+  "en": "Check the network settings and the<BR>condition of the network hardware."
  },
  {
   "id": "browser_0f35",
@@ -1602,10 +1602,10 @@
   "encoding": "cp932",
   "jp": "回線接続",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 712",
-  "en": ""
+  "en": "Connection"
  },
  {
   "id": "browser_0f44",
@@ -1615,9 +1615,9 @@
   "jp": "%sに電話をかけています",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 713",
-  "en": ""
+  "en": "Dialing %s."
  },
  {
   "id": "browser_0f61",
@@ -1626,10 +1626,10 @@
   "encoding": "cp932",
   "jp": "状態：",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 714",
-  "en": ""
+  "en": "Status:"
  },
  {
   "id": "browser_0f6e",
@@ -1638,10 +1638,10 @@
   "encoding": "cp932",
   "jp": "回線切断",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 715",
-  "en": ""
+  "en": "Disconnect"
  },
  {
   "id": "browser_0f7d",
@@ -1651,9 +1651,9 @@
   "jp": "回線を切断中です<BR>しばらくお待ちください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 716",
-  "en": ""
+  "en": "Disconnecting.<BR>Please wait."
  },
  {
   "id": "browser_0fae",
@@ -1662,10 +1662,10 @@
   "encoding": "cp932",
   "jp": "未オープン",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 719",
-  "en": ""
+  "en": "Not open"
  },
  {
   "id": "browser_0fbf",
@@ -1675,9 +1675,9 @@
   "jp": "オープンリクエスト後実行待ち",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 720",
-  "en": ""
+  "en": "Open requested. Waiting."
  },
  {
   "id": "browser_0fe2",
@@ -1686,10 +1686,10 @@
   "encoding": "cp932",
   "jp": "準備中",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 721",
-  "en": ""
+  "en": "Preparing"
  },
  {
   "id": "browser_0fef",
@@ -1698,10 +1698,10 @@
   "encoding": "cp932",
   "jp": "接続中",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 722",
-  "en": ""
+  "en": "Connecting"
  },
  {
   "id": "browser_0ffc",
@@ -1710,10 +1710,10 @@
   "encoding": "cp932",
   "jp": "認証確認中",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 723",
-  "en": ""
+  "en": "Verifying"
  },
  {
   "id": "browser_100d",
@@ -1722,10 +1722,10 @@
   "encoding": "cp932",
   "jp": "オープン完了",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 724",
-  "en": ""
+  "en": "Open"
  },
  {
   "id": "browser_1020",
@@ -1735,9 +1735,9 @@
   "jp": "相手から切断された",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 725",
-  "en": ""
+  "en": "Disconnected by the other side"
  },
  {
   "id": "browser_1039",
@@ -1746,10 +1746,10 @@
   "encoding": "cp932",
   "jp": "切断処理中",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 726",
-  "en": ""
+  "en": "Closing line"
  },
  {
   "id": "browser_104a",
@@ -1759,9 +1759,9 @@
   "jp": "回線切断処理中",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 727",
-  "en": ""
+  "en": "Disconnecting"
  },
  {
   "id": "browser_105f",
@@ -1770,10 +1770,10 @@
   "encoding": "cp932",
   "jp": "接続失敗",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 728",
-  "en": ""
+  "en": "Failed"
  },
  {
   "id": "browser_106e",
@@ -1795,9 +1795,9 @@
   "jp": "回線が切断されました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 730",
-  "en": ""
+  "en": "The line was disconnected."
  },
  {
   "id": "browser_1090",
@@ -1807,9 +1807,9 @@
   "jp": "モデムの初期化に失敗しました<BR>ネットワーク設定および接続機器の状態を<BR>確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 731",
-  "en": ""
+  "en": "Modem initialization failed.<BR>Check the network settings and the<BR>condition of the network hardware."
  },
  {
   "id": "browser_10f1",
@@ -1819,9 +1819,9 @@
   "jp": "回線がビジーです<BR>時間をおいて再接続してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 732",
-  "en": ""
+  "en": "The line is busy.<BR>Wait a while, then connect again."
  },
  {
   "id": "browser_112a",
@@ -1831,9 +1831,9 @@
   "jp": "ダイアルトーンが検出できません<BR>ネットワーク設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 733",
-  "en": ""
+  "en": "No dial tone was detected.<BR>Check the network settings."
  },
  {
   "id": "browser_1175",
@@ -1843,9 +1843,9 @@
   "jp": "回線接続に失敗しました（ＳＣＲＩＰＴ　ＥＲＲＯＲ）<BR>ネットワーク接続情報を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 734",
-  "en": ""
+  "en": "Connection failed. (SCRIPT ERROR)<BR>Check the network connection<BR>information."
  },
  {
   "id": "browser_11d8",
@@ -1855,9 +1855,9 @@
   "jp": "回線接続に失敗しました（Ｌｃｐ　ＥＲＲＯＲ）<BR>ネットワーク設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 735",
-  "en": ""
+  "en": "Connection failed. (LCP ERROR)<BR>Check the network settings."
  },
  {
   "id": "browser_1231",
@@ -1867,9 +1867,9 @@
   "jp": "認証に失敗しました<BR>ネットワーク設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 736",
-  "en": ""
+  "en": "Authentication failed.<BR>Check the network settings."
  },
  {
   "id": "browser_1270",
@@ -1879,9 +1879,9 @@
   "jp": "回線接続に失敗しました（Ｉｐｃｐ　ＥＲＲＯＲ）<BR>ネットワーク設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 737",
-  "en": ""
+  "en": "Connection failed. (IPCP ERROR)<BR>Check the network settings."
  },
  {
   "id": "browser_12cb",
@@ -1891,9 +1891,9 @@
   "jp": "回線接続に失敗しました（Ｔｃｐ　ＥＲＲＯＲ）<BR>ネットワーク設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 738",
-  "en": ""
+  "en": "Connection failed. (TCP ERROR)<BR>Check the network settings."
  },
  {
   "id": "browser_1324",
@@ -1903,9 +1903,9 @@
   "jp": "ネットワーク接続機器を検出できませんでした<BR>ネットワーク接続機器が<BR>接続されているか確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 739",
-  "en": ""
+  "en": "The network hardware was not detected.<BR>Check that the network hardware is<BR>connected."
  },
  {
   "id": "browser_1393",
@@ -1915,9 +1915,9 @@
   "jp": "接続タイムアウトしました<BR>時間をおいて再接続してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 740",
-  "en": ""
+  "en": "The connection timed out.<BR>Wait a while, then connect again."
  },
  {
   "id": "browser_13d4",
@@ -1927,9 +1927,9 @@
   "jp": "コマンドエラー<BR>ネットワーク設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 741",
-  "en": ""
+  "en": "Command error.<BR>Check the network settings."
  },
  {
   "id": "browser_140f",
@@ -1939,9 +1939,9 @@
   "jp": "回線接続に失敗しました<BR>ネットワーク設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 742",
-  "en": ""
+  "en": "Connection failed.<BR>Check the network settings."
  },
  {
   "id": "browser_1452",
@@ -1951,9 +1951,9 @@
   "jp": "リダイアル制限中です<BR>時間をおいて再接続してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 743",
-  "en": ""
+  "en": "Redialing is restricted.<BR>Wait a while, then connect again."
  },
  {
   "id": "browser_148f",
@@ -1962,10 +1962,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 744",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_149a",
@@ -1975,9 +1975,9 @@
   "jp": "接続を完了しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 746",
-  "en": ""
+  "en": "Connection complete."
  },
  {
   "id": "browser_14b3",
@@ -1987,9 +1987,9 @@
   "jp": "サーバー接続中",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 747",
-  "en": ""
+  "en": "Connecting to the server"
  },
  {
   "id": "browser_14c8",
@@ -1999,9 +1999,9 @@
   "jp": "サーバーを探しています<BR>「中止」ボタンを押すと中止します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 748",
-  "en": ""
+  "en": "Looking for the server.<BR>Press the \\\"Cancel\\\" button to cancel."
  },
  {
   "id": "browser_1509",
@@ -2011,9 +2011,9 @@
   "jp": "サーバー接続失敗",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 749",
-  "en": ""
+  "en": "Server connection failed"
  },
  {
   "id": "browser_1520",
@@ -2023,9 +2023,9 @@
   "jp": "ＤＮＳサーバーの応答が有りませんでした<BR>「プライマリＤＮＳ」「セカンダリＤＮＳ」<BR>の設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 750",
-  "en": ""
+  "en": "The DNS server did not respond.<BR>Check the \\\"Primary DNS\\\" and<BR>\\\"Secondary DNS\\\" settings."
  },
  {
   "id": "browser_1595",
@@ -2035,9 +2035,9 @@
   "jp": "サーバーが見つかりませんでした<BR>ＵＲＬ入力を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 751",
-  "en": ""
+  "en": "The server was not found.<BR>Check the URL you entered."
  },
  {
   "id": "browser_15da",
@@ -2046,10 +2046,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 752",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_15e5",
@@ -2058,10 +2058,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 753",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_15f0",
@@ -2071,9 +2071,9 @@
   "jp": "フリーダイヤル",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 760",
-  "en": ""
+  "en": "Toll-free number"
  },
  {
   "id": "browser_1605",
@@ -2083,9 +2083,9 @@
   "jp": "回線が使用中です<BR>次のＡＰにダイアルします",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 761",
-  "en": ""
+  "en": "The line is busy.<BR>Dialing the next access point."
  },
  {
   "id": "browser_1638",
@@ -2095,9 +2095,9 @@
   "jp": "回線が使用中です<BR>次のＡＰにダイアルします",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 762",
-  "en": ""
+  "en": "The line is busy.<BR>Dialing the next access point."
  },
  {
   "id": "browser_166b",
@@ -2107,9 +2107,9 @@
   "jp": "回線が使用中です<BR>次のＡＰにダイアルします",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 763",
-  "en": ""
+  "en": "The line is busy.<BR>Dialing the next access point."
  },
  {
   "id": "browser_169e",
@@ -2119,9 +2119,9 @@
   "jp": "回線が使用中です<BR>次のＡＰにダイアルします",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 764",
-  "en": ""
+  "en": "The line is busy.<BR>Dialing the next access point."
  },
  {
   "id": "browser_16d1",
@@ -2130,10 +2130,10 @@
   "encoding": "cp932",
   "jp": "KDDI",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 768",
-  "en": ""
+  "en": "KDDI"
  },
  {
   "id": "browser_16dc",
@@ -2142,10 +2142,10 @@
   "encoding": "cp932",
   "jp": "モデム",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 769",
-  "en": ""
+  "en": "Modem"
  },
  {
   "id": "browser_16e9",
@@ -2154,10 +2154,10 @@
   "encoding": "cp932",
   "jp": "イーサネット",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 770",
-  "en": ""
+  "en": "Ethernet"
  },
  {
   "id": "browser_16fc",
@@ -2166,10 +2166,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 772",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_1707",
@@ -2179,9 +2179,9 @@
   "jp": "イーサネット接続",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 773",
-  "en": ""
+  "en": "Ethernet Connection"
  },
  {
   "id": "browser_171e",
@@ -2191,9 +2191,9 @@
   "jp": "「中止」ボタンを押すと中止します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 774",
-  "en": ""
+  "en": "Press the \\\"Cancel\\\" button to cancel."
  },
  {
   "id": "browser_1745",
@@ -2202,10 +2202,10 @@
   "encoding": "cp932",
   "jp": "中止",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 776",
-  "en": ""
+  "en": "Cancel"
  },
  {
   "id": "browser_1750",
@@ -2214,10 +2214,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 777",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_175b",
@@ -2227,9 +2227,9 @@
   "jp": "ネットワークアダプターが接続されていません<BR>\\\"PlayStation 2\\\"本体の電源を切り、<BR>ネットワークアダプターを接続してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 778",
-  "en": ""
+  "en": "The Network Adaptor is not connected.<BR>Turn off the \\\"PlayStation 2\\\" console<BR>and connect the Network Adaptor."
  },
  {
   "id": "browser_17df",
@@ -2239,9 +2239,9 @@
   "jp": "イーサネット切断",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 779",
-  "en": ""
+  "en": "Ethernet Disconnection"
  },
  {
   "id": "browser_17f6",
@@ -2251,9 +2251,9 @@
   "jp": "切断しています",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 780",
-  "en": ""
+  "en": "Disconnecting."
  },
  {
   "id": "browser_180b",
@@ -2262,10 +2262,10 @@
   "encoding": "cp932",
   "jp": "を使用して",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 781",
-  "en": ""
+  "en": "will be used"
  },
  {
   "id": "browser_181c",
@@ -2275,9 +2275,9 @@
   "jp": "ネットワークに接続します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 782",
-  "en": ""
+  "en": "to connect to the network."
  },
  {
   "id": "browser_183b",
@@ -2287,9 +2287,9 @@
   "jp": "よろしいですか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 783",
-  "en": ""
+  "en": "Is this OK?"
  },
  {
   "id": "browser_1852",
@@ -2299,9 +2299,9 @@
   "jp": "０９９０で始まる電話番号の場合ダイヤルＱ２の利用となります",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 785",
-  "en": ""
+  "en": "Phone numbers that start with 0990 use<BR>the Dial Q2 premium-rate service."
  },
  {
   "id": "browser_1893",
@@ -2335,9 +2335,9 @@
   "jp": "プロバイダ料金が従量制となります",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 788",
-  "en": ""
+  "en": "Provider fees are charged by usage."
  },
  {
   "id": "browser_18c8",
@@ -2359,9 +2359,9 @@
   "jp": "プロバイダ料金が従量制となります",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 790",
-  "en": ""
+  "en": "Provider fees are charged by usage."
  },
  {
   "id": "browser_18f6",
@@ -2371,9 +2371,9 @@
   "jp": "ＰＰＰｏＥで接続します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 791",
-  "en": ""
+  "en": "Connecting with PPPoE."
  },
  {
   "id": "browser_1913",
@@ -2382,10 +2382,10 @@
   "encoding": "cp932",
   "jp": "接続エラー",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 792",
-  "en": ""
+  "en": "Link Error"
  },
  {
   "id": "browser_1924",
@@ -2395,9 +2395,9 @@
   "jp": "接続処理を中断しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 793",
-  "en": ""
+  "en": "The connection was canceled."
  },
  {
   "id": "browser_1941",
@@ -2407,9 +2407,9 @@
   "jp": "デバイスの初期化に失敗しました<BR>ケーブルが接続されているか確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 794",
-  "en": ""
+  "en": "Device initialization failed.<BR>Check that the cable is connected."
  },
  {
   "id": "browser_1994",
@@ -2419,9 +2419,9 @@
   "jp": "ＤＨＣＰサーバーの応答がありません<BR>ネットワーク設定および<BR>ＤＨＣＰサーバーの設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 795",
-  "en": ""
+  "en": "The DHCP server did not respond.<BR>Check the network settings and the<BR>DHCP server settings."
  },
  {
   "id": "browser_1a03",
@@ -2431,9 +2431,9 @@
   "jp": "ＤＨＣＰ処理エラーです<BR>ＤＨＣＰサーバーの設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 796",
-  "en": ""
+  "en": "DHCP process error.<BR>Check the DHCP server settings."
  },
  {
   "id": "browser_1a4c",
@@ -2443,9 +2443,9 @@
   "jp": "接続に失敗しました<BR>ネットワーク設定および接続機器の状態を<BR>確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 797",
-  "en": ""
+  "en": "Connection failed.<BR>Check the network settings and the<BR>condition of the network hardware."
  },
  {
   "id": "browser_1aa3",
@@ -2454,10 +2454,10 @@
   "encoding": "cp932",
   "jp": "ＰＰＰｏＥ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 798",
-  "en": ""
+  "en": "PPPoE"
  },
  {
   "id": "browser_1ab5",
@@ -2466,10 +2466,10 @@
   "encoding": "cp932",
   "jp": "内部エラー",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 800",
-  "en": ""
+  "en": "System Error"
  },
  {
   "id": "browser_1ac6",
@@ -2479,9 +2479,9 @@
   "jp": "メモリ不足です<BR>ゲームに戻ってやり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 801",
-  "en": ""
+  "en": "Not enough memory.<BR>Return to the game and try again."
  },
  {
   "id": "browser_1aff",
@@ -2491,9 +2491,9 @@
   "jp": "ファイルサイズが大きすぎます<BR>ダウンロードできません<BR>他のファイルを指定してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 802",
-  "en": ""
+  "en": "The file is too large.<BR>It cannot be downloaded.<BR>Select another file."
  },
  {
   "id": "browser_1b5e",
@@ -2503,9 +2503,9 @@
   "jp": "ファイルサイズが大きすぎます<BR>ダウンロードできません<BR>他のファイルを指定してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 803",
-  "en": ""
+  "en": "The file is too large.<BR>It cannot be downloaded.<BR>Select another file."
  },
  {
   "id": "browser_1bbd",
@@ -2515,9 +2515,9 @@
   "jp": "ブラウザを終了しますか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 900",
-  "en": ""
+  "en": "Do you want to exit the browser?"
  },
  {
   "id": "browser_1bdc",
@@ -2527,9 +2527,9 @@
   "jp": "ブラウザを終了します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 901",
-  "en": ""
+  "en": "Exiting the browser."
  },
  {
   "id": "browser_1bf8",
@@ -2539,9 +2539,9 @@
   "jp": "アクセス許可ファイルの取得に失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 902",
-  "en": ""
+  "en": "Failed to get the<BR>access permission file."
  },
  {
   "id": "browser_1c29",
@@ -2550,10 +2550,10 @@
   "encoding": "cp932",
   "jp": "KDDI",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 910",
-  "en": ""
+  "en": "KDDI"
  },
  {
   "id": "browser_1c34",
@@ -2563,9 +2563,9 @@
   "jp": "メモリーカード（ＰＳ２）が初期化されていません<BR>初期化します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 911",
-  "en": ""
+  "en": "The memory card (PS2) is not<BR>formatted. It will be formatted."
  },
  {
   "id": "browser_1c79",
@@ -2575,9 +2575,9 @@
   "jp": "初期化が完了しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 912",
-  "en": ""
+  "en": "Format complete."
  },
  {
   "id": "browser_1c94",
@@ -2587,9 +2587,9 @@
   "jp": "初期化に失敗しました<BR>再度、初期化を行うか<BR>初期化済みのメモリーカード（ＰＳ２）を<BR>さしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 913",
-  "en": ""
+  "en": "Format failed.<BR>Format again, or insert a formatted<BR>memory card (PS2)."
  },
  {
   "id": "browser_1d07",
@@ -2599,9 +2599,9 @@
   "jp": "メモリーカード（ＰＳ２）が変更されました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 914",
-  "en": ""
+  "en": "The memory card (PS2) was changed."
  },
  {
   "id": "browser_1d36",
@@ -2611,9 +2611,9 @@
   "jp": "メモリーカード（ＰＳ２）をさしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 915",
-  "en": ""
+  "en": "Insert a memory card (PS2)."
  },
  {
   "id": "browser_1d69",
@@ -2623,9 +2623,9 @@
   "jp": "メモリーカード（ＰＳ２）がありません<BR>メモリーカード（ＰＳ２）のさしこんである<BR>ＭＥＭＯＲＹ　ＣＡＲＤ差込口を選択してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 916",
-  "en": ""
+  "en": "There is no memory card (PS2).<BR>Select the MEMORY CARD slot that has<BR>a memory card (PS2) inserted."
  },
  {
   "id": "browser_1df2",
@@ -2634,10 +2634,10 @@
   "encoding": "cp932",
   "jp": "エラーです",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 917",
-  "en": ""
+  "en": "Error"
  },
  {
   "id": "browser_1e03",
@@ -2647,9 +2647,9 @@
   "jp": "ネットワーク設定の読み込みに失敗しました<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 918",
-  "en": ""
+  "en": "Failed to load the network settings.<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_1e66",
@@ -2659,9 +2659,9 @@
   "jp": "ネットワーク設定の読み込みに失敗しました<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 919",
-  "en": ""
+  "en": "Failed to load the network settings.<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_1ec9",
@@ -2671,9 +2671,9 @@
   "jp": "メモリーカード（ＰＳ２）から読み込めません<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 920",
-  "en": ""
+  "en": "Cannot read the memory card (PS2).<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_1f2e",
@@ -2683,9 +2683,9 @@
   "jp": "初期化されていません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 921",
-  "en": ""
+  "en": "Not formatted."
  },
  {
   "id": "browser_1f49",
@@ -2695,9 +2695,9 @@
   "jp": "初期化が完了しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 922",
-  "en": ""
+  "en": "Format complete."
  },
  {
   "id": "browser_1f64",
@@ -2707,9 +2707,9 @@
   "jp": "現在使用している”ＰｌａｙＳｔａｔｉｏｎ　２”で<BR>保存されたネットワーク設定ではありません<BR>このメモリーカード（ＰＳ２）に保存されている<BR>ネットワーク設定は使用できません<BR>現在使用している”ＰｌａｙＳｔａｔｉｏｎ　２”で<BR>保存したメモリーカード（ＰＳ２）をさしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 923",
-  "en": ""
+  "en": "These network settings were not saved<BR>on this \\\"PlayStation 2\\\" console.<BR>The network settings on this<BR>memory card (PS2) cannot be used.<BR>Insert a memory card (PS2) with<BR>settings saved on this console."
  },
  {
   "id": "browser_2087",
@@ -2719,9 +2719,9 @@
   "jp": "ネットワーク設定の読み込みに失敗しました<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 924",
-  "en": ""
+  "en": "Failed to load the network settings.<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_20ea",
@@ -2731,9 +2731,9 @@
   "jp": "メモリーカード（ＰＳ２）に保存しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 925",
-  "en": ""
+  "en": "Saved to the memory card (PS2)."
  },
  {
   "id": "browser_2117",
@@ -2743,9 +2743,9 @@
   "jp": "情報が記録されていません<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 926",
-  "en": ""
+  "en": "No information is recorded.<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_216a",
@@ -2755,9 +2755,9 @@
   "jp": "メモリーカード（ＰＳ２）に書き込めません<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 927",
-  "en": ""
+  "en": "Cannot write to the memory card (PS2).<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_21cd",
@@ -2767,9 +2767,9 @@
   "jp": "初期化されていません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 928",
-  "en": ""
+  "en": "Not formatted."
  },
  {
   "id": "browser_21e8",
@@ -2779,9 +2779,9 @@
   "jp": "メモリーカード（ＰＳ２）の<BR>空き容量が不足しています<BR>保存するには%dKB以上必要です",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 929",
-  "en": ""
+  "en": "Not enough free space on the<BR>memory card (PS2). At least %dKB is<BR>needed to save."
  },
  {
   "id": "browser_2245",
@@ -2791,9 +2791,9 @@
   "jp": "現在使用している”ＰｌａｙＳｔａｔｉｏｎ　２”で<BR>保存されたネットワーク設定ではありません<BR>このメモリーカード（ＰＳ２）に保存されている<BR>ネットワーク設定は使用できません<BR>現在使用している”ＰｌａｙＳｔａｔｉｏｎ　２”で<BR>保存したメモリーカード（ＰＳ２）をさしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 930",
-  "en": ""
+  "en": "These network settings were not saved<BR>on this \\\"PlayStation 2\\\" console.<BR>The network settings on this<BR>memory card (PS2) cannot be used.<BR>Insert a memory card (PS2) with<BR>settings saved on this console."
  },
  {
   "id": "browser_2368",
@@ -2803,9 +2803,9 @@
   "jp": "ネットワーク設定の書き込みに失敗しました<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 931",
-  "en": ""
+  "en": "Failed to save the network settings.<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_23cb",
@@ -2815,9 +2815,9 @@
   "jp": "メモリーカード（ＰＳ２）の<BR>空き容量が不足しています<BR>不要なセーブデータ等を削除して<BR>%dKB以上空き容量を増やしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 932",
-  "en": ""
+  "en": "Not enough free space on the<BR>memory card (PS2).<BR>Delete unneeded saved data to free up<BR>at least %dKB."
  },
  {
   "id": "browser_2450",
@@ -2827,9 +2827,9 @@
   "jp": "回線を切断しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1000",
-  "en": ""
+  "en": "Disconnected."
  },
  {
   "id": "browser_246a",
@@ -2839,9 +2839,9 @@
   "jp": "自動切断時間が経過しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1001",
-  "en": ""
+  "en": "The automatic disconnect time has<BR>passed."
  },
  {
   "id": "browser_248c",
@@ -2851,9 +2851,9 @@
   "jp": "回線を切断しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1002",
-  "en": ""
+  "en": "Disconnected."
  },
  {
   "id": "browser_24a6",
@@ -2863,9 +2863,9 @@
   "jp": "ケーブルが接続されているか確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1003",
-  "en": ""
+  "en": "Check that the cable is connected."
  },
  {
   "id": "browser_24d8",
@@ -2875,9 +2875,9 @@
   "jp": "回線を切断しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1004",
-  "en": ""
+  "en": "Disconnected."
  },
  {
   "id": "browser_24f2",
@@ -2887,9 +2887,9 @@
   "jp": "サーバーから切断されました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1005",
-  "en": ""
+  "en": "Disconnected by the server."
  },
  {
   "id": "browser_2514",
@@ -2899,9 +2899,9 @@
   "jp": "回線を切断しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1006",
-  "en": ""
+  "en": "Disconnected."
  },
  {
   "id": "browser_252e",
@@ -2911,9 +2911,9 @@
   "jp": "ＤＨＣＰリース更新ができませんでした<BR>ＤＨＣＰサーバーの状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1007",
-  "en": ""
+  "en": "The DHCP lease could not be renewed.<BR>Check the status of the DHCP server."
  },
  {
   "id": "browser_2586",
@@ -2923,9 +2923,9 @@
   "jp": "回線を切断しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1008",
-  "en": ""
+  "en": "Disconnected."
  },
  {
   "id": "browser_25a0",
@@ -2935,9 +2935,9 @@
   "jp": "ケーブルが接続されているか確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 1009",
-  "en": ""
+  "en": "Check that the cable is connected."
  },
  {
   "id": "browser_25d2",
@@ -2947,9 +2947,9 @@
   "jp": "メモリーカード（ＰＳ２）をチェックしています<BR>メモリーカード（ＰＳ２）を抜かないでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2001",
-  "en": ""
+  "en": "Checking the memory card (PS2).<BR>Do not remove the memory card (PS2)."
  },
  {
   "id": "browser_2636",
@@ -2959,9 +2959,9 @@
   "jp": "ダウンロードするファイルを保存する<BR>ＭＥＭＯＲＹ　ＣＡＲＤ差込口を選択してください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2002",
-  "en": ""
+  "en": "Select the MEMORY CARD slot where the<BR>downloaded file will be saved.<BR>"
  },
  {
   "id": "browser_2696",
@@ -2971,9 +2971,9 @@
   "jp": "ＭＥＭＯＲＹ　ＣＡＲＤ差込口に<BR>メモリーカード（ＰＳ２）をさしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2003",
-  "en": ""
+  "en": "Insert a memory card (PS2) into a<BR>MEMORY CARD slot."
  },
  {
   "id": "browser_26ec",
@@ -2983,9 +2983,9 @@
   "jp": "同名のデータが既にメモリーカード（ＰＳ２）にあります<BR>上書きしてよろしいですか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2004",
-  "en": ""
+  "en": "Data with the same name is already on<BR>the memory card (PS2).<BR>Do you want to overwrite it?"
  },
  {
   "id": "browser_2746",
@@ -2995,9 +2995,9 @@
   "jp": "データを保存しています<BR>メモリーカード（ＰＳ２）を抜かないでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2005",
-  "en": ""
+  "en": "Saving data.<BR>Do not remove the memory card (PS2)."
  },
  {
   "id": "browser_2794",
@@ -3007,9 +3007,9 @@
   "jp": "データを読み込んでいます<BR>メモリーカード（ＰＳ２）を抜かないでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2006",
-  "en": ""
+  "en": "Loading data.<BR>Do not remove the memory card (PS2)."
  },
  {
   "id": "browser_27e4",
@@ -3019,9 +3019,9 @@
   "jp": "メモリーカード（ＰＳ２）が初期化されていません<BR>初期化しますか？<BR>(ＭＥＭＯＲＹ　ＣＡＲＤ差込口%s)<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2007",
-  "en": ""
+  "en": "The memory card (PS2) is not<BR>formatted. Do you want to format it?<BR>(MEMORY CARD slot %s)<BR><BR>"
  },
  {
   "id": "browser_2872",
@@ -3031,9 +3031,9 @@
   "jp": "メモリーカード（ＰＳ２）ではありません<BR>メモリーカード（ＰＳ２）を接続してください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2008",
-  "en": ""
+  "en": "This is not a memory card (PS2).<BR>Connect a memory card (PS2).<BR>"
  },
  {
   "id": "browser_28d2",
@@ -3043,9 +3043,9 @@
   "jp": "メモリーカード（ＰＳ２）が接続されていません<BR>メモリーカード（ＰＳ２）を接続してください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2009",
-  "en": ""
+  "en": "No memory card (PS2) is connected.<BR>Connect a memory card (PS2).<BR>"
  },
  {
   "id": "browser_2938",
@@ -3055,9 +3055,9 @@
   "jp": "メモリーカード（ＰＳ２）の<BR>空き容量が不足しています<BR>不要なセーブデータ等を削除して<BR>%dKB空き容量を増やしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2010",
-  "en": ""
+  "en": "Not enough free space on the<BR>memory card (PS2).<BR>Delete unneeded saved data to free up<BR>%dKB."
  },
  {
   "id": "browser_29ba",
@@ -3067,9 +3067,9 @@
   "jp": "メモリーカード（ＰＳ２）に保存できません<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2011",
-  "en": ""
+  "en": "Cannot save to the memory card (PS2).<BR>"
  },
  {
   "id": "browser_29ee",
@@ -3079,9 +3079,9 @@
   "jp": "メモリーカード（ＰＳ２）に指定ファイルがありません<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2012",
-  "en": ""
+  "en": "The specified file is not on the<BR>memory card (PS2).<BR>"
  },
  {
   "id": "browser_2a2c",
@@ -3091,9 +3091,9 @@
   "jp": "メモリーカード（ＰＳ２）からの読み込みに失敗しました<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2013",
-  "en": ""
+  "en": "Failed to load from the<BR>memory card (PS2).<BR>"
  },
  {
   "id": "browser_2a6c",
@@ -3103,9 +3103,9 @@
   "jp": "ダウンロードしたファイルの保存先が<BR>メモリーカード（ＰＳ２）にありません<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2014",
-  "en": ""
+  "en": "There is no place on the<BR>memory card (PS2) to save the<BR>downloaded file.<BR>"
  },
  {
   "id": "browser_2ac2",
@@ -3115,9 +3115,9 @@
   "jp": "ダウンロードしたファイルの保存先に<BR>これ以上、ファイルを作成できません<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2015",
-  "en": ""
+  "en": "No more files can be created where the<BR>downloaded file is to be saved.<BR>"
  },
  {
   "id": "browser_2b16",
@@ -3127,9 +3127,9 @@
   "jp": "ファイルハンドルがありません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2016",
-  "en": ""
+  "en": "There is no file handle."
  },
  {
   "id": "browser_2b3a",
@@ -3138,10 +3138,10 @@
   "encoding": "cp932",
   "jp": "エラー",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2017",
-  "en": ""
+  "en": "Error"
  },
  {
   "id": "browser_2b48",
@@ -3151,9 +3151,9 @@
   "jp": "ＬＯＡＤダイアログが開けません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2018",
-  "en": ""
+  "en": "The LOAD dialog cannot be opened."
  },
  {
   "id": "browser_2b6e",
@@ -3162,10 +3162,10 @@
   "encoding": "cp932",
   "jp": "エラー",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2019",
-  "en": ""
+  "en": "Error"
  },
  {
   "id": "browser_2b7c",
@@ -3175,9 +3175,9 @@
   "jp": "ＳＡＶＥダイアログが開けません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2020",
-  "en": ""
+  "en": "The SAVE dialog cannot be opened."
  },
  {
   "id": "browser_2ba2",
@@ -3186,10 +3186,10 @@
   "encoding": "cp932",
   "jp": "メモリ不足",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2021",
-  "en": ""
+  "en": "Low Memory"
  },
  {
   "id": "browser_2bb4",
@@ -3198,10 +3198,10 @@
   "encoding": "cp932",
   "jp": "メモリ不足",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2022",
-  "en": ""
+  "en": "Low Memory"
  },
  {
   "id": "browser_2bc6",
@@ -3211,9 +3211,9 @@
   "jp": "ダイアログが開けませんでした",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2023",
-  "en": ""
+  "en": "The dialog could not be opened."
  },
  {
   "id": "browser_2bea",
@@ -3223,9 +3223,9 @@
   "jp": "ブックマークを保存する<BR>ＭＥＭＯＲＹ　ＣＡＲＤ差込口を選択してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2024",
-  "en": ""
+  "en": "Select the MEMORY CARD slot where the<BR>bookmarks will be saved."
  },
  {
   "id": "browser_2c3a",
@@ -3235,9 +3235,9 @@
   "jp": "ＳＥＧＡネットワーク情報ファイルが保存されている<BR>メモリーカード（ＰＳ２）をさしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2025",
-  "en": ""
+  "en": "Insert the memory card (PS2) that has<BR>the SEGA network information file."
  },
  {
   "id": "browser_2ca2",
@@ -3247,9 +3247,9 @@
   "jp": "このページからダウンロード<BR>することはできません<BR>正しいページでダウンロードしてください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2031",
-  "en": ""
+  "en": "Downloading is not possible from this<BR>page. Download from the correct page.<BR>"
  },
  {
   "id": "browser_2d0a",
@@ -3259,9 +3259,9 @@
   "jp": "ファイルのダウンロードに失敗しました<BR>ゲームに戻ってから再度ダウンロードしてください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2032",
-  "en": ""
+  "en": "File download failed.<BR>Return to the game and download again.<BR>"
  },
  {
   "id": "browser_2d6c",
@@ -3271,9 +3271,9 @@
   "jp": "ファイルのダウンロードに失敗しました<BR>ゲームに戻ってから再度ダウンロードしてください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2033",
-  "en": ""
+  "en": "File download failed.<BR>Return to the game and download again.<BR>"
  },
  {
   "id": "browser_2dce",
@@ -3283,9 +3283,9 @@
   "jp": "ファイルを保存する<BR>ＭＥＭＯＲＹ　ＣＡＲＤ差込口を選んでください<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2034",
-  "en": ""
+  "en": "Select the MEMORY CARD slot where the<BR>file will be saved.<BR><BR>"
  },
  {
   "id": "browser_2e20",
@@ -3295,9 +3295,9 @@
   "jp": "ＭＥＭＯＲＹ　ＣＡＲＤ差込口%sに<BR>メモリーカード（ＰＳ２）がさしこまれていません<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2035",
-  "en": ""
+  "en": "No memory card (PS2) is inserted in<BR>MEMORY CARD slot %s.<BR><BR>"
  },
  {
   "id": "browser_2e82",
@@ -3307,9 +3307,9 @@
   "jp": "メモリーカード（ＰＳ２）に<BR>ファイルの保存先がありません<BR>ゲームで利用している<BR>メモリーカード（ＰＳ２）をさしこんでください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2036",
-  "en": ""
+  "en": "There is no place to save the file on<BR>the memory card (PS2).<BR>Insert the memory card (PS2) that you<BR>use with the game.<BR>"
  },
  {
   "id": "browser_2f10",
@@ -3319,9 +3319,9 @@
   "jp": "メモリーカード（ＰＳ２）に<BR>これ以上のファイルを保存できません<BR>不要なセーブデータ等を削除して<BR>空き容量を増やしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2037",
-  "en": ""
+  "en": "No more files can be saved on the<BR>memory card (PS2).<BR>Delete unneeded saved data to<BR>increase the free space."
  },
  {
   "id": "browser_2f98",
@@ -3331,9 +3331,9 @@
   "jp": "同じ名前のファイルがあります<BR>上書きしてよろしいですか？<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2038",
-  "en": ""
+  "en": "A file with the same name exists.<BR>Do you want to overwrite it?<BR><BR>"
  },
  {
   "id": "browser_2fe2",
@@ -3343,9 +3343,9 @@
   "jp": "メモリーカード（ＰＳ２）が初期化されていません<BR>初期化済みのメモリーカード（ＰＳ２）を<BR>さしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2039",
-  "en": ""
+  "en": "The memory card (PS2) is not<BR>formatted.<BR>Insert a formatted memory card (PS2)."
  },
  {
   "id": "browser_3058",
@@ -3355,9 +3355,9 @@
   "jp": "認識できないメモリーカードがさしこまれています<BR>メモリーカード（ＰＳ２）をさしこんでください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2040",
-  "en": ""
+  "en": "An unrecognized memory card is<BR>inserted. Insert a memory card (PS2).<BR>"
  },
  {
   "id": "browser_30c2",
@@ -3367,9 +3367,9 @@
   "jp": "ＭＥＭＯＲＹ　ＣＡＲＤ差込口%sに<BR>メモリーカード（ＰＳ２）が検出できませんでした<BR>メモリーカード（ＰＳ２）をさしこんでください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2041",
-  "en": ""
+  "en": "No memory card (PS2) was detected in<BR>MEMORY CARD slot %s.<BR>Insert a memory card (PS2).<BR>"
  },
  {
   "id": "browser_3150",
@@ -3379,9 +3379,9 @@
   "jp": "メモリーカード（ＰＳ２）の<BR>空き容量が不足しています<BR>このファイルを保存するには<BR>%sKB以上必要です<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2042",
-  "en": ""
+  "en": "Not enough free space on the<BR>memory card (PS2). At least %sKB is<BR>needed to save this file.<BR><BR>"
  },
  {
   "id": "browser_31c8",
@@ -3391,9 +3391,9 @@
   "jp": "メモリーカード（ＰＳ２）へファイルを保存しました<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2043",
-  "en": ""
+  "en": "The file was saved to the<BR>memory card (PS2).<BR><BR>"
  },
  {
   "id": "browser_3208",
@@ -3403,9 +3403,9 @@
   "jp": "メモリーカード（ＰＳ２）への書き込みに失敗しました<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2044",
-  "en": ""
+  "en": "Failed to write to the<BR>memory card (PS2).<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_3276",
@@ -3415,9 +3415,9 @@
   "jp": "ダウンロードしたデータが正しくありません<BR>もう一度やり直してください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2045",
-  "en": ""
+  "en": "The downloaded data is not correct.<BR>Try again.<BR>"
  },
  {
   "id": "browser_32c8",
@@ -3427,9 +3427,9 @@
   "jp": "このページでアップロードすることはできません<BR>正しいページでアップロードしてください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2046",
-  "en": ""
+  "en": "Uploading is not possible from this<BR>page. Upload from the correct page.<BR>"
  },
  {
   "id": "browser_332a",
@@ -3439,9 +3439,9 @@
   "jp": "ＭＥＭＯＲＹ　ＣＡＲＤ差込口%sにある<BR>ファイルをアップロードします<BR>よろしいですか？<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2047",
-  "en": ""
+  "en": "The file in MEMORY CARD slot %s will<BR>be uploaded. Is this OK?<BR><BR>"
  },
  {
   "id": "browser_3392",
@@ -3451,9 +3451,9 @@
   "jp": "アップロードデータの検索が終了しました<BR>アップロードデータが見つかりませんので<BR>データの入っているメモリーカード（ＰＳ２）を<BR>さしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2048",
-  "en": ""
+  "en": "The upload data search is complete.<BR>No upload data was found. Insert the<BR>memory card (PS2) that has the data."
  },
  {
   "id": "browser_3430",
@@ -3463,9 +3463,9 @@
   "jp": "ファイルの読み込みに失敗しました<BR>ゲームに戻ってアップロードデータを再作成してください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2049",
-  "en": ""
+  "en": "Failed to load the file.<BR>Return to the game and create the<BR>upload data again.<BR>"
  },
  {
   "id": "browser_3495",
@@ -3475,9 +3475,9 @@
   "jp": "メモリーカード（ＰＳ２）に<BR>ファイルの保存先がありません<BR>ゲームで利用している<BR>メモリーカード（ＰＳ２）をさしこんでください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2050",
-  "en": ""
+  "en": "There is no place to save the file on<BR>the memory card (PS2).<BR>Insert the memory card (PS2) that you<BR>use with the game.<BR>"
  },
  {
   "id": "browser_3524",
@@ -3486,10 +3486,10 @@
   "encoding": "cp932",
   "jp": "１",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2060",
-  "en": ""
+  "en": "1"
  },
  {
   "id": "browser_352e",
@@ -3498,10 +3498,10 @@
   "encoding": "cp932",
   "jp": "２",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2061",
-  "en": ""
+  "en": "2"
  },
  {
   "id": "browser_3538",
@@ -3510,10 +3510,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2062",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_3544",
@@ -3523,9 +3523,9 @@
   "jp": "同じ名前のファイルがあります<BR>上書きしてよろしいですか？<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2063",
-  "en": ""
+  "en": "A file with the same name exists.<BR>Do you want to overwrite it?<BR>"
  },
  {
   "id": "browser_358a",
@@ -3534,10 +3534,10 @@
   "encoding": "cp932",
   "jp": "エラー",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2064",
-  "en": ""
+  "en": "Error"
  },
  {
   "id": "browser_3598",
@@ -3547,9 +3547,9 @@
   "jp": "ダウンロードに失敗しました（ディレクトリ不正）<BR>ゲームに戻ってから再度ダウンロードしてください<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2065",
-  "en": ""
+  "en": "Download failed. (Invalid directory)<BR>Return to the game and download again.<BR>"
  },
  {
   "id": "browser_3604",
@@ -3559,9 +3559,9 @@
   "jp": "ダウンロード中断後処理",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2066",
-  "en": ""
+  "en": "Processing the canceled download"
  },
  {
   "id": "browser_3622",
@@ -3571,9 +3571,9 @@
   "jp": "ダウンロードに失敗したファイルを削除しています<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2067",
-  "en": ""
+  "en": "Deleting the file that failed to<BR>download.<BR>"
  },
  {
   "id": "browser_365c",
@@ -3582,10 +3582,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2068",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_3669",
@@ -3595,9 +3595,9 @@
   "jp": "ダウンロードを中止しました<BR>上書きできないファイルが既に存在します<BR>このファイルをダウンロードしたい場合<BR>ゲームに戻って削除等をおこなってください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2069",
-  "en": ""
+  "en": "The download was canceled.<BR>A file that cannot be overwritten<BR>already exists. To download this file,<BR>return to the game and delete the<BR>existing file."
  },
  {
   "id": "browser_370a",
@@ -3607,9 +3607,9 @@
   "jp": "回線未接続のため<BR>フォーマットを中止しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2070",
-  "en": ""
+  "en": "Not connected.<BR>The format was canceled."
  },
  {
   "id": "browser_3741",
@@ -3619,9 +3619,9 @@
   "jp": "回線未接続のため<BR>ダウンロードを中止しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2071",
-  "en": ""
+  "en": "Not connected.<BR>The download was canceled."
  },
  {
   "id": "browser_377a",
@@ -3631,9 +3631,9 @@
   "jp": "タイトル：   %s<BR>製造者：     %s<BR>バージョン： %d.%02d<BR>ファイル数： %d（計%dKB）<BR><BR>このファイルをダウンロードしますか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2100",
-  "en": ""
+  "en": "Title:    %s<BR>Maker:    %s<BR>Version:  %d.%02d<BR>Files:    %d (%dKB total)<BR><BR>Do you want to download this file?"
  },
  {
   "id": "browser_3805",
@@ -3642,10 +3642,10 @@
   "encoding": "cp932",
   "jp": "ダウンロード",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2101",
-  "en": ""
+  "en": "Download"
  },
  {
   "id": "browser_381a",
@@ -3655,9 +3655,9 @@
   "jp": "メモリーカード（ＰＳ２）が変更された可能性があります<BR>はじめからやりなおしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2102",
-  "en": ""
+  "en": "The memory card (PS2) may have been<BR>changed.<BR>Start again from the beginning."
  },
  {
   "id": "browser_3879",
@@ -3667,9 +3667,9 @@
   "jp": "メモリーカード（ＰＳ２）が変更された可能性があります<BR>はじめからやりなおしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2103",
-  "en": ""
+  "en": "The memory card (PS2) may have been<BR>changed.<BR>Start again from the beginning."
  },
  {
   "id": "browser_38d8",
@@ -3679,9 +3679,9 @@
   "jp": "メモリーカード（ＰＳ２）がありません<BR>はじめからやりなおしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2104",
-  "en": ""
+  "en": "There is no memory card (PS2).<BR>Start again from the beginning."
  },
  {
   "id": "browser_3927",
@@ -3691,9 +3691,9 @@
   "jp": "メモリーカード（ＰＳ２）がありません<BR>はじめからやりなおしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2105",
-  "en": ""
+  "en": "There is no memory card (PS2).<BR>Start again from the beginning."
  },
  {
   "id": "browser_3979",
@@ -3703,9 +3703,9 @@
   "jp": "このサイトは表示しないように制限されています",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2500",
-  "en": ""
+  "en": "Viewing of this site is restricted."
  },
  {
   "id": "browser_39ad",
@@ -3714,10 +3714,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2501",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_39b9",
@@ -3727,9 +3727,9 @@
   "jp": "このサイトはダウンロード制限されています",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2502",
-  "en": ""
+  "en": "Downloads from this site are<BR>restricted."
  },
  {
   "id": "browser_39e9",
@@ -3739,9 +3739,9 @@
   "jp": "ダウンロードに失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2503",
-  "en": ""
+  "en": "Download failed."
  },
  {
   "id": "browser_3a0b",
@@ -3751,9 +3751,9 @@
   "jp": "ダウンロードしました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2504",
-  "en": ""
+  "en": "Download complete."
  },
  {
   "id": "browser_3a27",
@@ -3762,10 +3762,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2505",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_3a33",
@@ -3775,9 +3775,9 @@
   "jp": "このサイトへアップロードできません<BR>正しいサイトでアップロードしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2506",
-  "en": ""
+  "en": "Uploading is not possible to this<BR>site. Upload to the correct site."
  },
  {
   "id": "browser_3a87",
@@ -3787,9 +3787,9 @@
   "jp": "アップロードデータの取得に失敗しました<BR>ゲームに戻ってアップロードデータを再作成してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2507",
-  "en": ""
+  "en": "Failed to get the upload data.<BR>Return to the game and create the<BR>upload data again."
  },
  {
   "id": "browser_3aed",
@@ -3799,9 +3799,9 @@
   "jp": "アップロードデータの作成に失敗しました<BR>ゲームに戻ってアップロードデータを再作成してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2508",
-  "en": ""
+  "en": "Failed to create the upload data.<BR>Return to the game and create the<BR>upload data again."
  },
  {
   "id": "browser_3b53",
@@ -3811,9 +3811,9 @@
   "jp": "アップロードしました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2509",
-  "en": ""
+  "en": "Upload complete."
  },
  {
   "id": "browser_3b6f",
@@ -3822,10 +3822,10 @@
   "encoding": "cp932",
   "jp": "確認",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 2511",
-  "en": ""
+  "en": "OK"
  },
  {
   "id": "browser_3b7b",
@@ -3835,9 +3835,9 @@
   "jp": "このサイトはダウンロード制限されています",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2512",
-  "en": ""
+  "en": "Downloads from this site are<BR>restricted."
  },
  {
   "id": "browser_3bab",
@@ -3847,9 +3847,9 @@
   "jp": "ダウンロードに失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2513",
-  "en": ""
+  "en": "Download failed."
  },
  {
   "id": "browser_3bcd",
@@ -3859,9 +3859,9 @@
   "jp": "ダウンロードしました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 2514",
-  "en": ""
+  "en": "Download complete."
  },
  {
   "id": "browser_3be9",
@@ -4015,9 +4015,9 @@
   "jp": "<BR><BR><BR><BR><BR><BR>                   ”ＤＮＡＳ”認証中<BR><BR>\\\"DNAS\\\"は株式会社ソニー・コンピュータエンタテインメント<BR>の商標です。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 3100",
-  "en": ""
+  "en": "<BR><BR><BR><BR><BR>     \\\"DNAS\\\" authentication...<BR><BR>\\\"DNAS\\\" is a trademark of<BR>Sony Computer Entertainment Inc."
  },
  {
   "id": "browser_3d0b",
@@ -4110,10 +4110,10 @@
   "encoding": "cp932",
   "jp": "接続機器",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5008",
-  "en": ""
+  "en": "Hardware"
  },
  {
   "id": "browser_3d53",
@@ -4122,10 +4122,10 @@
   "encoding": "cp932",
   "jp": "ブラウザ設定",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5009",
-  "en": ""
+  "en": "Browser"
  },
  {
   "id": "browser_3d67",
@@ -4134,10 +4134,10 @@
   "encoding": "cp932",
   "jp": "サインアップ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5010",
-  "en": ""
+  "en": "Sign up"
  },
  {
   "id": "browser_3d7b",
@@ -4339,9 +4339,9 @@
   "jp": "接続先電話番号１",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5027",
-  "en": ""
+  "en": "Access phone number 1"
  },
  {
   "id": "browser_3e13",
@@ -4351,9 +4351,9 @@
   "jp": "接続先電話番号２",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5028",
-  "en": ""
+  "en": "Access phone number 2"
  },
  {
   "id": "browser_3e2b",
@@ -4363,9 +4363,9 @@
   "jp": "接続先電話番号３",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5029",
-  "en": ""
+  "en": "Access phone number 3"
  },
  {
   "id": "browser_3e43",
@@ -4374,10 +4374,10 @@
   "encoding": "cp932",
   "jp": "外線発信番号",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5030",
-  "en": ""
+  "en": "Outside line"
  },
  {
   "id": "browser_3e57",
@@ -4387,9 +4387,9 @@
   "jp": "プロキシポート番号",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5031",
-  "en": ""
+  "en": "Proxy port number"
  },
  {
   "id": "browser_3e71",
@@ -4458,10 +4458,10 @@
   "encoding": "cp932",
   "jp": "回線切断",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5038",
-  "en": ""
+  "en": "Disconnect"
  },
  {
   "id": "browser_3ec5",
@@ -4470,10 +4470,10 @@
   "encoding": "cp932",
   "jp": "回線切断",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5039",
-  "en": ""
+  "en": "Disconnect"
  },
  {
   "id": "browser_3ed5",
@@ -4483,9 +4483,9 @@
   "jp": "ユニークＩＤエラー",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5040",
-  "en": ""
+  "en": "Unique ID error"
  },
  {
   "id": "browser_3eef",
@@ -4495,9 +4495,9 @@
   "jp": "追加ＡＴコマンド",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5041",
-  "en": ""
+  "en": "Additional AT command"
  },
  {
   "id": "browser_3f08",
@@ -4507,9 +4507,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)が<BR>変更された可能\\性があります",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5101",
-  "en": ""
+  "en": "The memory card (8MB)<BR>(for \\\"PlayStation 2\\\") may have been<BR>changed."
  },
  {
   "id": "browser_3f59",
@@ -4519,9 +4519,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)が<BR>初期化されていません。初期化します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5102",
-  "en": ""
+  "en": "The memory card (8MB)<BR>(for \\\"PlayStation 2\\\") is not<BR>formatted. It will be formatted."
  },
  {
   "id": "browser_3fb1",
@@ -4531,9 +4531,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)が<BR>ありません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5103",
-  "en": ""
+  "en": "There is no memory card (8MB)<BR>(for \\\"PlayStation 2\\\")."
  },
  {
   "id": "browser_3ff1",
@@ -4543,9 +4543,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)が<BR>ありません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5104",
-  "en": ""
+  "en": "There is no memory card (8MB)<BR>(for \\\"PlayStation 2\\\")."
  },
  {
   "id": "browser_4031",
@@ -4554,10 +4554,10 @@
   "encoding": "cp932",
   "jp": "エラーです",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5105",
-  "en": ""
+  "en": "Error"
  },
  {
   "id": "browser_4043",
@@ -4567,9 +4567,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)を初期化するか<BR>初期化済みの\\\"PlayStation 2\\\"専用メモリーカード(8MB)を<BR>さしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5106",
-  "en": ""
+  "en": "Format the memory card (8MB)<BR>(for \\\"PlayStation 2\\\"), or insert a<BR>formatted memory card (8MB)<BR>(for \\\"PlayStation 2\\\")."
  },
  {
   "id": "browser_40d1",
@@ -4579,9 +4579,9 @@
   "jp": "初期化が完了しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5107",
-  "en": ""
+  "en": "Format complete."
  },
  {
   "id": "browser_40ed",
@@ -4591,9 +4591,9 @@
   "jp": "初期化に失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5108",
-  "en": ""
+  "en": "Format failed."
  },
  {
   "id": "browser_4109",
@@ -4603,9 +4603,9 @@
   "jp": "メモリーカード（ＰＳ２）にアクセスできません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5109",
-  "en": ""
+  "en": "Cannot access the memory card (PS2)."
  },
  {
   "id": "browser_413d",
@@ -4615,9 +4615,9 @@
   "jp": "初期化されていません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5110",
-  "en": ""
+  "en": "Not formatted."
  },
  {
   "id": "browser_4159",
@@ -4627,9 +4627,9 @@
   "jp": "現在使用している”ＰｌａｙＳｔａｔｉｏｎ　２”で<BR>保存されたネットワーク設定ではありません<BR>このメモリーカード（ＰＳ２）に保存されている<BR>ネットワーク設定は使用できません<BR>現在使用している”ＰｌａｙＳｔａｔｉｏｎ　２”で<BR>保存したメモリーカード（ＰＳ２）をさしこんでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5111",
-  "en": ""
+  "en": "These network settings were not saved<BR>on this \\\"PlayStation 2\\\" console.<BR>The network settings on this<BR>memory card (PS2) cannot be used.<BR>Insert a memory card (PS2) with<BR>settings saved on this console."
  },
  {
   "id": "browser_427d",
@@ -4639,9 +4639,9 @@
   "jp": "ネットワーク設定の読み込みに失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5112",
-  "en": ""
+  "en": "Failed to load the network settings."
  },
  {
   "id": "browser_42ad",
@@ -4651,9 +4651,9 @@
   "jp": "未設定の項目が選択されています<BR>編集メニューで設定を行ってください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5113",
-  "en": ""
+  "en": "An item that is not set is selected.<BR>Set it in the Edit menu."
  },
  {
   "id": "browser_42f9",
@@ -4663,9 +4663,9 @@
   "jp": "メモリーカード（ＰＳ２）が変更されています<BR>はじめからやり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5114",
-  "en": ""
+  "en": "The memory card (PS2) was changed.<BR>Start again from the beginning."
  },
  {
   "id": "browser_434b",
@@ -4675,9 +4675,9 @@
   "jp": "メモリーカード（ＰＳ２）がさしこまれていません<BR>はじめからやり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5115",
-  "en": ""
+  "en": "No memory card (PS2) is inserted.<BR>Start again from the beginning."
  },
  {
   "id": "browser_43a1",
@@ -4687,9 +4687,9 @@
   "jp": "接続機器を検出できませんでした<BR>接続機器を本体に接続し、<BR>はじめからやり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5116",
-  "en": ""
+  "en": "The network hardware was not detected.<BR>Connect the hardware to the console,<BR>then start again from the beginning."
  },
  {
   "id": "browser_4403",
@@ -4699,9 +4699,9 @@
   "jp": "接続プロバイダで「フリーダイヤル」を選択した場合は、<BR>モデム以外は使用できません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5117",
-  "en": ""
+  "en": "If you select \\\"Toll-free number\\\" as<BR>the provider, you can use only<BR>a modem."
  },
  {
   "id": "browser_445d",
@@ -4711,9 +4711,9 @@
   "jp": "「フリーダイヤル」は接続プロバイダで<BR>フリーダイヤルを選択した場合のみ<BR>使用できます",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5118",
-  "en": ""
+  "en": "\\\"Toll-free number\\\" can be used only<BR>when it is selected as the provider."
  },
  {
   "id": "browser_44bd",
@@ -4723,9 +4723,9 @@
   "jp": "接続プロバイダで「フリーダイヤル」が選択されましたので、<BR>フリーダイヤル用のブラウザ設定を使用します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5119",
-  "en": ""
+  "en": "\\\"Toll-free number\\\" is selected as<BR>the provider, so the browser setting<BR>for the toll-free number will be used."
  },
  {
   "id": "browser_452b",
@@ -4735,9 +4735,9 @@
   "jp": "接続プロバイダ設定が<BR>すでに４つ登録されているため<BR>ｉｓａｏ．ｎｅｔプロバイダ登録・復旧<BR>またはコンテンツサービスＩＤの登録・復旧を<BR>行うことができません<BR>削除メニューで接続プロバイダ設定の削除を行ってください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5120",
-  "en": ""
+  "en": "Four provider settings are already<BR>registered, so you cannot register or<BR>restore an isao.net provider or a<BR>Content Service ID.<BR>Delete a provider setting in the<BR>Delete menu."
  },
  {
   "id": "browser_460f",
@@ -4747,9 +4747,9 @@
   "jp": "ブラウザ設定が<BR>すでに４つ登録されているため<BR>ｉｓａｏ．ｎｅｔプロバイダ登録・復旧<BR>またはコンテンツサービスＩＤの登録・復旧を<BR>行うことができません<BR>削除メニューでブラウザ設定の削除を行ってください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5121",
-  "en": ""
+  "en": "Four browser settings are already<BR>registered, so you cannot register or<BR>restore an isao.net provider or a<BR>Content Service ID.<BR>Delete a browser setting in the<BR>Delete menu."
  },
  {
   "id": "browser_46e7",
@@ -4759,9 +4759,9 @@
   "jp": "接続プロバイダ設定<BR>およびブラウザ設定がすでに４つ登録されているため<BR>ｉｓａｏ．ｎｅｔプロバイダ登録・復旧<BR>またはコンテンツサービスＩＤの登録・復旧を<BR>行うことができません<BR>削除メニューでそれぞれ削除を行ってください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5122",
-  "en": ""
+  "en": "Four provider settings and four<BR>browser settings are already<BR>registered, so you cannot register or<BR>restore an isao.net provider or a<BR>Content Service ID.<BR>Delete one of each in the Delete menu."
  },
  {
   "id": "browser_47d1",
@@ -4771,9 +4771,9 @@
   "jp": "データを作成できません<BR>はじめからやり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5123",
-  "en": ""
+  "en": "The data cannot be created.<BR>Start again from the beginning."
  },
  {
   "id": "browser_480f",
@@ -4783,9 +4783,9 @@
   "jp": "メモリーカード（ＰＳ２）に書き込みます",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5124",
-  "en": ""
+  "en": "Writing to the memory card (PS2)."
  },
  {
   "id": "browser_483d",
@@ -4795,9 +4795,9 @@
   "jp": "メモリーカード（ＰＳ２）に保存しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5125",
-  "en": ""
+  "en": "Saved to the memory card (PS2)."
  },
  {
   "id": "browser_486b",
@@ -4807,9 +4807,9 @@
   "jp": "情報が記録されていません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5126",
-  "en": ""
+  "en": "No information is recorded."
  },
  {
   "id": "browser_488b",
@@ -4819,9 +4819,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)の<BR>空き容量が不足しています<BR>不要なセーブデータ等を削除して<BR>空き容量を%dKB以上にしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5127",
-  "en": ""
+  "en": "Not enough free space on the<BR>memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>Delete unneeded saved data so that at<BR>least %dKB is free."
  },
  {
   "id": "browser_491f",
@@ -4831,9 +4831,9 @@
   "jp": "ネットワーク設定の書き込みに失敗しました<BR>メモリーカード（ＰＳ２）の状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5128",
-  "en": ""
+  "en": "Failed to save the network settings.<BR>Check the memory card (PS2)."
  },
  {
   "id": "browser_4983",
@@ -4843,9 +4843,9 @@
   "jp": "接続プロバイダの名前を入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5129",
-  "en": ""
+  "en": "Enter a name for the provider."
  },
  {
   "id": "browser_49b1",
@@ -4855,9 +4855,9 @@
   "jp": "入力した名前は利用できません<BR>他の名前に変更してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5130",
-  "en": ""
+  "en": "This name cannot be used.<BR>Change it to another name."
  },
  {
   "id": "browser_49f3",
@@ -4867,9 +4867,9 @@
   "jp": "指定した名前はすでに登録されています<BR>他の名前を入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5131",
-  "en": ""
+  "en": "This name is already registered.<BR>Enter another name."
  },
  {
   "id": "browser_4a3d",
@@ -4879,9 +4879,9 @@
   "jp": "指定した名前が長すぎます<BR>名前を短くしてください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5132",
-  "en": ""
+  "en": "This name is too long.<BR>Shorten the name."
  },
  {
   "id": "browser_4a77",
@@ -4891,9 +4891,9 @@
   "jp": "ユーザーＩＤを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5133",
-  "en": ""
+  "en": "Enter the user ID."
  },
  {
   "id": "browser_4aa4",
@@ -4903,9 +4903,9 @@
   "jp": "接続先電話番号１を入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5134",
-  "en": ""
+  "en": "Enter access phone number 1."
  },
  {
   "id": "browser_4ace",
@@ -4915,9 +4915,9 @@
   "jp": "プライマリＤＮＳから入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5135",
-  "en": ""
+  "en": "Enter the primary DNS first."
  },
  {
   "id": "browser_4afa",
@@ -4927,9 +4927,9 @@
   "jp": "ＩＰアドレスの指定が間違っています<BR>次の例のように指定してください<BR>  例.  １９２．１６８．１２３．１　           <BR>（ピリオドで区切られた数値は０～２５５の<BR>  範囲で指定してください）",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5136",
-  "en": ""
+  "en": "The IP address is not correct.<BR>Enter it as in this example.<BR>  Example: 192.168.123.1           <BR>(Each number between periods must be<BR>  from 0 to 255.)"
  },
  {
   "id": "browser_4bc2",
@@ -4939,9 +4939,9 @@
   "jp": "ホスト名を入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5137",
-  "en": ""
+  "en": "Enter the host name."
  },
  {
   "id": "browser_4be4",
@@ -4951,9 +4951,9 @@
   "jp": "ＩＰアドレスを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5138",
-  "en": ""
+  "en": "Enter the IP address."
  },
  {
   "id": "browser_4c0a",
@@ -4963,9 +4963,9 @@
   "jp": "サブネットマスクを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5139",
-  "en": ""
+  "en": "Enter the subnet mask."
  },
  {
   "id": "browser_4c34",
@@ -4975,9 +4975,9 @@
   "jp": "ユーザーＩＤを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5140",
-  "en": ""
+  "en": "Enter the user ID."
  },
  {
   "id": "browser_4c63",
@@ -4987,9 +4987,9 @@
   "jp": "ブラウザ設定の名前を入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5141",
-  "en": ""
+  "en": "Enter a name for the browser setting."
  },
  {
   "id": "browser_4c8f",
@@ -4999,9 +4999,9 @@
   "jp": "選択された設定を削除します<BR>よろしいですか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5142",
-  "en": ""
+  "en": "The selected setting will be deleted.<BR>Is this OK?"
  },
  {
   "id": "browser_4cc5",
@@ -5011,9 +5011,9 @@
   "jp": "削除する設定を選択してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5143",
-  "en": ""
+  "en": "Select the setting to delete."
  },
  {
   "id": "browser_4ceb",
@@ -5023,9 +5023,9 @@
   "jp": "選択された設定を削除しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5144",
-  "en": ""
+  "en": "The selected setting was deleted."
  },
  {
   "id": "browser_4d0f",
@@ -5035,9 +5035,9 @@
   "jp": "選択された設定の削除に失敗しました<BR>メモリーカード（ＰＳ２）の状態を確認して<BR>はじめからやり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5145",
-  "en": ""
+  "en": "Failed to delete the selected setting.<BR>Check the memory card (PS2), then<BR>start again from the beginning."
  },
  {
   "id": "browser_4d85",
@@ -5047,9 +5047,9 @@
   "jp": "設定できない文字が使用されています<BR>正しい番号を入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5146",
-  "en": ""
+  "en": "A character that cannot be set is<BR>used. Enter a correct number."
  },
  {
   "id": "browser_4dcf",
@@ -5059,9 +5059,9 @@
   "jp": "数字以外は使用できません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5147",
-  "en": ""
+  "en": "Only numbers can be used."
  },
  {
   "id": "browser_4def",
@@ -5071,9 +5071,9 @@
   "jp": "プロキシポート番号は<BR>０～６５５３５の範囲で入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5148",
-  "en": ""
+  "en": "Enter a proxy port number from 0 to<BR>65535."
  },
  {
   "id": "browser_4e35",
@@ -5083,9 +5083,9 @@
   "jp": "パスワードを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5149",
-  "en": ""
+  "en": "Enter the password."
  },
  {
   "id": "browser_4e60",
@@ -5095,9 +5095,9 @@
   "jp": "パスワードを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5150",
-  "en": ""
+  "en": "Enter the password."
  },
  {
   "id": "browser_4e8d",
@@ -5107,9 +5107,9 @@
   "jp": "デフォルトルータを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5151",
-  "en": ""
+  "en": "Enter the default router."
  },
  {
   "id": "browser_4eb7",
@@ -5119,9 +5119,9 @@
   "jp": "”ＰｌａｙＳｔａｔｉｏｎ　２”本体のブラウザ画面で<BR>ネットワーク情報ファイルを削除して<BR>やり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5152",
-  "en": ""
+  "en": "On the \\\"PlayStation 2\\\" console's<BR>browser screen, delete the network<BR>information file, then try again."
  },
  {
   "id": "browser_4f2d",
@@ -5131,9 +5131,9 @@
   "jp": "ネットワーク情報ファイルが<BR>違う本体で保存されています<BR>”ＰｌａｙＳｔａｔｉｏｎ　２”本体のブラウザ画面で<BR>ネットワーク情報ファイルを削除して<BR>やり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5153",
-  "en": ""
+  "en": "The network information file was saved<BR>on a different console.<BR>On the \\\"PlayStation 2\\\" console's<BR>browser screen, delete the network<BR>information file, then try again."
  },
  {
   "id": "browser_4fdf",
@@ -5143,9 +5143,9 @@
   "jp": "ＩＰアドレス、サブネットマスク、デフォルトルータに<BR> ０．０．０．０は指定できません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5154",
-  "en": ""
+  "en": "0.0.0.0 cannot be used for the IP<BR>address, subnet mask or default<BR>router."
  },
  {
   "id": "browser_503c",
@@ -5155,9 +5155,9 @@
   "jp": "プライマリＤＮＳを入力してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5155",
-  "en": ""
+  "en": "Enter the primary DNS."
  },
  {
   "id": "browser_5066",
@@ -5167,9 +5167,9 @@
   "jp": "回線切断時間は、<BR>０～９０の範囲で指定してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5156",
-  "en": ""
+  "en": "Enter a disconnect time from 0 to 90."
  },
  {
   "id": "browser_50a2",
@@ -5179,9 +5179,9 @@
   "jp": "必ず先頭の文字はＡＴにしてください<BR>また、途中に空白は入力しないでください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5157",
-  "en": ""
+  "en": "The first characters must be AT.<BR>Do not enter spaces in the command."
  },
  {
   "id": "browser_50f6",
@@ -5191,9 +5191,9 @@
   "jp": "選択された接続プロバイダと接続機器の<BR>組み合わせが正しくありません<BR>正しい組み合わせで選択してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5158",
-  "en": ""
+  "en": "The selected provider and hardware<BR>cannot be used together.<BR>Select a correct combination."
  },
  {
   "id": "browser_5169",
@@ -5203,9 +5203,9 @@
   "jp": "接続プロバイダ設定を新規作成します<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5161",
-  "en": ""
+  "en": "A new provider setting will be<BR>created.<BR>"
  },
  {
   "id": "browser_5197",
@@ -5215,9 +5215,9 @@
   "jp": "接続プロバイダ設定を上書きします<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5162",
-  "en": ""
+  "en": "The provider setting will be<BR>overwritten.<BR>"
  },
  {
   "id": "browser_51c3",
@@ -5227,9 +5227,9 @@
   "jp": "接続機器設定を新規作成します<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5163",
-  "en": ""
+  "en": "A new hardware setting will be<BR>created.<BR>"
  },
  {
   "id": "browser_51eb",
@@ -5239,9 +5239,9 @@
   "jp": "接続機器設定を上書きします<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5164",
-  "en": ""
+  "en": "The hardware setting will be<BR>overwritten.<BR>"
  },
  {
   "id": "browser_5211",
@@ -5251,9 +5251,9 @@
   "jp": "ブラウザ設定を新規作成します<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5165",
-  "en": ""
+  "en": "A new browser setting will be<BR>created.<BR>"
  },
  {
   "id": "browser_5239",
@@ -5263,9 +5263,9 @@
   "jp": "ブラウザ設定を上書きします<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5166",
-  "en": ""
+  "en": "The browser setting will be<BR>overwritten.<BR>"
  },
  {
   "id": "browser_525f",
@@ -5275,9 +5275,9 @@
   "jp": "よろしいですか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5167",
-  "en": ""
+  "en": "Is this OK?"
  },
  {
   "id": "browser_528c",
@@ -5287,9 +5287,9 @@
   "jp": "ユニークＩＤの取得に失敗しました<BR>ネットワーク設定を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5180",
-  "en": ""
+  "en": "Failed to get the unique ID.<BR>Check the network settings."
  },
  {
   "id": "browser_52da",
@@ -5299,9 +5299,9 @@
   "jp": "取得したユニークＩＤが、<BR>保存されているユニークＩＤと<BR>一致しません<BR>”ＰｌａｙＳｔａｔｉｏｎ　２”本体のブラウザ画面で<BR>ネットワーク情報ファイルを削除して<BR>やり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5181",
-  "en": ""
+  "en": "The unique ID obtained does not match<BR>the saved unique ID.<BR>On the \\\"PlayStation 2\\\" console's<BR>browser screen, delete the network<BR>information file, then try again."
  },
  {
   "id": "browser_539c",
@@ -5311,9 +5311,9 @@
   "jp": "ユニークＩＤの取得に失敗しました<BR>ネットワーク設定の保存ができません<BR>表示されるＩＤとパスワードをメモして<BR>後日、復旧を行ってください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5182",
-  "en": ""
+  "en": "Failed to get the unique ID.<BR>The network settings cannot be saved.<BR>Write down the ID and password shown<BR>and restore the settings later."
  },
  {
   "id": "browser_5430",
@@ -5323,9 +5323,9 @@
   "jp": "取得したユニークＩＤが、<BR>保存されているユニークＩＤと<BR>一致しません<BR>”ＰｌａｙＳｔａｔｉｏｎ　２”本体のブラウザ画面で<BR>ネットワーク情報ファイルを削除して<BR>やり直してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5183",
-  "en": ""
+  "en": "The unique ID obtained does not match<BR>the saved unique ID.<BR>On the \\\"PlayStation 2\\\" console's<BR>browser screen, delete the network<BR>information file, then try again."
  },
  {
   "id": "browser_54f3",
@@ -5334,10 +5334,10 @@
   "encoding": "cp932",
   "jp": "-- 未設定 --",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5201",
-  "en": ""
+  "en": "--Not set--"
  },
  {
   "id": "browser_5507",
@@ -5346,10 +5346,10 @@
   "encoding": "cp932",
   "jp": "-- 未接続 --",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5202",
-  "en": ""
+  "en": "--Offline--"
  },
  {
   "id": "browser_551b",
@@ -5358,10 +5358,10 @@
   "encoding": "cp932",
   "jp": "･･･",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5203",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "browser_5526",
@@ -5370,10 +5370,10 @@
   "encoding": "cp932",
   "jp": "○",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5204",
-  "en": ""
+  "en": "O"
  },
  {
   "id": "browser_5530",
@@ -5395,9 +5395,9 @@
   "jp": "しんきせってい",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5206",
-  "en": ""
+  "en": "New setting"
  },
  {
   "id": "browser_5550",
@@ -5407,9 +5407,9 @@
   "jp": "フリーダイヤル",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5207",
-  "en": ""
+  "en": "Toll-free number"
  },
  {
   "id": "browser_5566",
@@ -5418,10 +5418,10 @@
   "encoding": "cp932",
   "jp": "削除しない",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5208",
-  "en": ""
+  "en": "Don't delete"
  },
  {
   "id": "browser_5579",
@@ -5431,9 +5431,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)をチェックしています<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)を抜かないでください<BR>（ＭＥＭＯＲＹ ＣＡＲＤ差込口%s）<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5210",
-  "en": ""
+  "en": "Checking the memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>Do not remove the memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>(MEMORY CARD slot %s)<BR><BR>"
  },
  {
   "id": "browser_562a",
@@ -5443,9 +5443,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)にアクセス中です<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)を抜かないでください<BR>（ＭＥＭＯＲＹ ＣＡＲＤ差込口%s）<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5211",
-  "en": ""
+  "en": "Accessing the memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>Do not remove the memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>(MEMORY CARD slot %s)<BR><BR>"
  },
  {
   "id": "browser_56d7",
@@ -5455,9 +5455,9 @@
   "jp": "保存しています<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)を抜かないでください<BR>データが破壊される可能\\性があります<BR>（ＭＥＭＯＲＹ ＣＡＲＤ差込口%s）<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5212",
-  "en": ""
+  "en": "Saving.<BR>Do not remove the memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>The data may be damaged.<BR>(MEMORY CARD slot %s)<BR><BR>"
  },
  {
   "id": "browser_5781",
@@ -5467,9 +5467,9 @@
   "jp": "削除しています<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)を抜かないでください<BR>データが破壊される可能\\性があります<BR>（ＭＥＭＯＲＹ ＣＡＲＤ差込口%s）<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5213",
-  "en": ""
+  "en": "Deleting.<BR>Do not remove the memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>The data may be damaged.<BR>(MEMORY CARD slot %s)<BR><BR>"
  },
  {
   "id": "browser_582b",
@@ -5479,9 +5479,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)を初期化しています<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)を抜かないでください<BR>（ＭＥＭＯＲＹ ＣＡＲＤ差込口%s）<BR><BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5214",
-  "en": ""
+  "en": "Formatting the memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>Do not remove the memory card (8MB)<BR>(for \\\"PlayStation 2\\\").<BR>(MEMORY CARD slot %s)<BR><BR>"
  },
  {
   "id": "browser_58da",
@@ -5490,10 +5490,10 @@
   "encoding": "cp932",
   "jp": "１",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5215",
-  "en": ""
+  "en": "1"
  },
  {
   "id": "browser_58e4",
@@ -5502,10 +5502,10 @@
   "encoding": "cp932",
   "jp": "２",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5216",
-  "en": ""
+  "en": "2"
  },
  {
   "id": "browser_58ee",
@@ -5514,10 +5514,10 @@
   "encoding": "cp932",
   "jp": "警告",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5220",
-  "en": ""
+  "en": "Warning"
  },
  {
   "id": "browser_58fa",
@@ -5527,9 +5527,9 @@
   "jp": "接続機器設定が現在利用できないものを含めて<BR>すでに４つ登録されています<BR>新規に接続機器設定を追加する場合は<BR>削除メニューで接続機器設定を削除してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5221",
-  "en": ""
+  "en": "Four hardware settings are already<BR>registered, including any that cannot<BR>be used now. To add a new hardware<BR>setting, first delete one in the<BR>Delete menu."
  },
  {
   "id": "browser_59a1",
@@ -5539,9 +5539,9 @@
   "jp": "”ＤＮＡＳ”エラー",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5300",
-  "en": ""
+  "en": "\\\"DNAS\\\" error"
  },
  {
   "id": "browser_59bb",
@@ -5551,9 +5551,9 @@
   "jp": "エラー：%d<BR>現在”ＤＮＡＳ”サーバーが<BR>処理を受け付けることができません<BR>時間をおいて再接続してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5301",
-  "en": ""
+  "en": "Error: %d<BR>The \\\"DNAS\\\" server cannot accept<BR>requests now.<BR>Wait a while, then connect again."
  },
  {
   "id": "browser_5a31",
@@ -5563,9 +5563,9 @@
   "jp": "エラー：%d<BR>”ＤＮＡＳ”認証サービス前です<BR>サービスが開始されるまでお待ちください<BR>ネットワークを切断します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5302",
-  "en": ""
+  "en": "Error: %d<BR>The \\\"DNAS\\\" authentication service<BR>has not started yet.<BR>Wait until the service starts.<BR>Disconnecting from the network."
  },
  {
   "id": "browser_5aab",
@@ -5575,9 +5575,9 @@
   "jp": "エラー：%d<BR>”ＤＮＡＳ”認証サービス期間が終了しました<BR>ネットワークを切断します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5303",
-  "en": ""
+  "en": "Error: %d<BR>The \\\"DNAS\\\" authentication service<BR>has ended.<BR>Disconnecting from the network."
  },
  {
   "id": "browser_5b07",
@@ -5587,9 +5587,9 @@
   "jp": "エラー：%d<BR>”ＤＮＡＳ”サーバー上の<BR>すべてのサービスが終了しました<BR>ネットワークを切断します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5304",
-  "en": ""
+  "en": "Error: %d<BR>All services on the \\\"DNAS\\\" server<BR>have ended.<BR>Disconnecting from the network."
  },
  {
   "id": "browser_5b73",
@@ -5599,9 +5599,9 @@
   "jp": "エラー：%d<BR>セッションタイムアウト<BR>時間をおいてやり直してください<BR>ネットワークを切断します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5305",
-  "en": ""
+  "en": "Error: %d<BR>Session timeout.<BR>Wait a while, then try again.<BR>Disconnecting from the network."
  },
  {
   "id": "browser_5bdd",
@@ -5611,9 +5611,9 @@
   "jp": "エラー：%d<BR>不正なサーバーと接続しました<BR>接続プロバイダおよびサポートセンターに<BR>連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5306",
-  "en": ""
+  "en": "Error: %d<BR>Connected to an invalid server.<BR>Contact your provider and the support<BR>center."
  },
  {
   "id": "browser_5c4d",
@@ -5623,9 +5623,9 @@
   "jp": "エラー：%d<BR>”ＤＮＡＳ”ライブラリ内部でエラーが発生しました<BR>サポートセンターに連絡してください<BR>ネットワークを切断します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5307",
-  "en": ""
+  "en": "Error: %d<BR>An error occurred in the \\\"DNAS\\\"<BR>library.<BR>Contact the support center.<BR>Disconnecting from the network."
  },
  {
   "id": "browser_5cd5",
@@ -5635,9 +5635,9 @@
   "jp": "エラー：%d<BR>その他”ＤＮＡＳ”サーバー側でエラーが発生しました<BR>サポートセンターに連絡してください<BR>ネットワークを切断します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5308",
-  "en": ""
+  "en": "Error: %d<BR>Another error occurred on the \\\"DNAS\\\"<BR>server.<BR>Contact the support center.<BR>Disconnecting from the network."
  },
  {
   "id": "browser_5d5f",
@@ -5647,9 +5647,9 @@
   "jp": "エラー：%d<BR>前回と異なるハードディスクでアクセスしています<BR>前回使用したハードディスクを使用してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5309",
-  "en": ""
+  "en": "Error: %d<BR>This is not the hard disk used last<BR>time. Use the hard disk that you used<BR>last time."
  },
  {
   "id": "browser_5dd3",
@@ -5659,9 +5659,9 @@
   "jp": "エラー：%d<BR>ダウンロードするデータがありません<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5310",
-  "en": ""
+  "en": "Error: %d<BR>There is no data to download.<BR>Contact the support center."
  },
  {
   "id": "browser_5e31",
@@ -5671,9 +5671,9 @@
   "jp": "エラー：%d<BR>データ交換サービスが開始されていません<BR>サービスが開始されるまでお待ちください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5311",
-  "en": ""
+  "en": "Error: %d<BR>The data exchange service has not<BR>started yet.<BR>Wait until the service starts."
  },
  {
   "id": "browser_5e97",
@@ -5683,9 +5683,9 @@
   "jp": "エラー：%d<BR>データ交換サービスが終了しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5312",
-  "en": ""
+  "en": "Error: %d<BR>The data exchange service has ended."
  },
  {
   "id": "browser_5ecd",
@@ -5695,9 +5695,9 @@
   "jp": "エラー：%d<BR>新しいデータがありません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5313",
-  "en": ""
+  "en": "Error: %d<BR>There is no new data."
  },
  {
   "id": "browser_5efb",
@@ -5707,9 +5707,9 @@
   "jp": "エラー：%d<BR>アップロード領域がありません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5314",
-  "en": ""
+  "en": "Error: %d<BR>There is no upload area."
  },
  {
   "id": "browser_5f2d",
@@ -5719,9 +5719,9 @@
   "jp": "エラー：%d<BR>データ交換サービスが開始されていません<BR>サービスが開始されるまでお待ちください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5315",
-  "en": ""
+  "en": "Error: %d<BR>The data exchange service has not<BR>started yet.<BR>Wait until the service starts."
  },
  {
   "id": "browser_5f93",
@@ -5731,9 +5731,9 @@
   "jp": "エラー：%d<BR>データ交換サービスが終了しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5316",
-  "en": ""
+  "en": "Error: %d<BR>The data exchange service has ended."
  },
  {
   "id": "browser_5fc9",
@@ -5743,9 +5743,9 @@
   "jp": "エラー：%d<BR>”ＰｌａｙＳｔａｔｉｏｎ　２”の<BR>機器情報にアクセス失敗しました<BR>”ＰｌａｙＳｔａｔｉｏｎ　２”本体および<BR>周辺機器の接続状態を確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5317",
-  "en": ""
+  "en": "Error: %d<BR>Failed to access the hardware<BR>information of the \\\"PlayStation 2\\\".<BR>Check the connections of the<BR>\\\"PlayStation 2\\\" console and<BR>peripherals."
  },
  {
   "id": "browser_6075",
@@ -5755,9 +5755,9 @@
   "jp": "エラー：%d<BR>メディアアクセスに失敗しました<BR>ディスクメディア表面に傷がないか<BR>確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5318",
-  "en": ""
+  "en": "Error: %d<BR>Failed to access the media.<BR>Check that the disc surface is not<BR>scratched."
  },
  {
   "id": "browser_60e1",
@@ -5767,9 +5767,9 @@
   "jp": "エラー：%d<BR>認証データに異常があります<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5319",
-  "en": ""
+  "en": "Error: %d<BR>There is a problem with the<BR>authentication data.<BR>Contact the support center."
  },
  {
   "id": "browser_6137",
@@ -5779,9 +5779,9 @@
   "jp": "エラー：%d<BR>ハードディスクに関連付けした<BR>”ＰｌａｙＳｔａｔｉｏｎ　２”ではありません<BR>前回使用したハードディスクを使用してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5320",
-  "en": ""
+  "en": "Error: %d<BR>This \\\"PlayStation 2\\\" is not the one<BR>linked to the hard disk.<BR>Use the hard disk that you used<BR>last time."
  },
  {
   "id": "browser_61c9",
@@ -5791,9 +5791,9 @@
   "jp": "エラー：%d<BR>ユニークＩＤ発行サービスに登録されていません<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5321",
-  "en": ""
+  "en": "Error: %d<BR>Not registered with the unique ID<BR>issuing service.<BR>Contact the support center."
  },
  {
   "id": "browser_6231",
@@ -5803,9 +5803,9 @@
   "jp": "エラー：%d<BR>指定されたカテゴリが存在しません<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5322",
-  "en": ""
+  "en": "Error: %d<BR>The specified category does not exist.<BR>Contact the support center."
  },
  {
   "id": "browser_628d",
@@ -5815,9 +5815,9 @@
   "jp": "エラー：%d<BR>カテゴリに参加していません<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5323",
-  "en": ""
+  "en": "Error: %d<BR>You have not joined the category.<BR>Contact the support center."
  },
  {
   "id": "browser_62e3",
@@ -5827,9 +5827,9 @@
   "jp": "エラー：%d<BR>”ＤＮＡＳ”認証エラーが発生しました<BR>サポートセンターに連絡してください<BR>ネットワークを切断します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5324",
-  "en": ""
+  "en": "Error: %d<BR>A \\\"DNAS\\\" authentication error<BR>occurred.<BR>Contact the support center.<BR>Disconnecting from the network."
  },
  {
   "id": "browser_635f",
@@ -5839,9 +5839,9 @@
   "jp": "エラー：%d<BR>タイムアウト<BR>ネットワーク設定および接続機器の状態を<BR>確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5325",
-  "en": ""
+  "en": "Error: %d<BR>Timeout.<BR>Check the network settings and the<BR>condition of the network hardware."
  },
  {
   "id": "browser_63bf",
@@ -5851,9 +5851,9 @@
   "jp": "エラー：%d<BR>プロトコルスタックの初期化がされていません<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5326",
-  "en": ""
+  "en": "Error: %d<BR>The protocol stack is not initialized.<BR>Contact the support center."
  },
  {
   "id": "browser_6425",
@@ -5863,9 +5863,9 @@
   "jp": "エラー：%d<BR>インタフェースが起動されていません<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5327",
-  "en": ""
+  "en": "Error: %d<BR>The interface has not been started.<BR>Contact the support center."
  },
  {
   "id": "browser_6483",
@@ -5875,9 +5875,9 @@
   "jp": "エラー：%d<BR>ネットワーク接続のためのメモリ領域が不足しています<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5328",
-  "en": ""
+  "en": "Error: %d<BR>Not enough memory for the network<BR>connection.<BR>Contact the support center."
  },
  {
   "id": "browser_64f1",
@@ -5887,9 +5887,9 @@
   "jp": "エラー：%d<BR>接続先アドレス / ポートが不正です<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5329",
-  "en": ""
+  "en": "Error: %d<BR>Invalid destination address / port.<BR>Contact the support center."
  },
  {
   "id": "browser_654e",
@@ -5899,9 +5899,9 @@
   "jp": "エラー：%d<BR>コネクションが確立していません<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5330",
-  "en": ""
+  "en": "Error: %d<BR>The connection is not established.<BR>Contact the support center."
  },
  {
   "id": "browser_65a8",
@@ -5911,9 +5911,9 @@
   "jp": "エラー：%d<BR>コネクションがクローズ状態です<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5331",
-  "en": ""
+  "en": "Error: %d<BR>The connection is closed.<BR>Contact the support center."
  },
  {
   "id": "browser_6602",
@@ -5923,9 +5923,9 @@
   "jp": "エラー：%d<BR>コネクションがリセットされました<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5332",
-  "en": ""
+  "en": "Error: %d<BR>The connection was reset.<BR>Contact the support center."
  },
  {
   "id": "browser_665e",
@@ -5935,9 +5935,9 @@
   "jp": "エラー：%d<BR>不正な引数が指定されました<BR>サポートセンターに連絡してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5333",
-  "en": ""
+  "en": "Error: %d<BR>An invalid argument was specified.<BR>Contact the support center."
  },
  {
   "id": "browser_66b4",
@@ -5947,9 +5947,9 @@
   "jp": "エラー：%d<BR>接続先への経路が存在しません<BR>ネットワーク設定および接続機器の状態を<BR>確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5334",
-  "en": ""
+  "en": "Error: %d<BR>There is no route to the destination.<BR>Check the network settings and the<BR>condition of the network hardware."
  },
  {
   "id": "browser_6724",
@@ -5959,9 +5959,9 @@
   "jp": "エラー：%d<BR>ＳＳＬセッションでのエラーが発生しました<BR>ネットワーク設定および接続機器の状態を<BR>確認してください",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5335",
-  "en": ""
+  "en": "Error: %d<BR>An SSL session error occurred.<BR>Check the network settings and the<BR>condition of the network hardware."
  },
  {
   "id": "browser_67a0",
@@ -5971,9 +5971,9 @@
   "jp": "エラー：%d<BR>通信エラーが発生しました<BR>サポートセンターに連絡してください<BR>ネットワークを切断します",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5336",
-  "en": ""
+  "en": "Error: %d<BR>A communication error occurred.<BR>Contact the support center.<BR>Disconnecting from the network."
  },
  {
   "id": "browser_6810",
@@ -5982,10 +5982,10 @@
   "encoding": "cp932",
   "jp": "中止しました",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5337",
-  "en": ""
+  "en": "Canceled"
  },
  {
   "id": "browser_6824",
@@ -5995,9 +5995,9 @@
   "jp": "”ＤＮＡＳ”認証処理を中断しています",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5338",
-  "en": ""
+  "en": "Canceling \\\"DNAS\\\" authentication."
  },
  {
   "id": "browser_6850",
@@ -6007,9 +6007,9 @@
   "jp": "”ＤＮＡＳ”認証に失敗しました。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5339",
-  "en": ""
+  "en": "\\\"DNAS\\\" authentication failed."
  },
  {
   "id": "browser_687c",
@@ -6019,9 +6019,9 @@
   "jp": "あなたのネットワーク設定ファイルを読み込みます。<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5500",
-  "en": ""
+  "en": "Your Network Configuration file will<BR>be loaded.<BR>"
  },
  {
   "id": "browser_68b8",
@@ -6031,9 +6031,9 @@
   "jp": "<GAME_NAME_NETFILE                                                                                                             >を読み込みます。<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5501",
-  "en": ""
+  "en": "<GAME_NAME_NETFILE                                                                                                             ><BR>will be loaded.<BR>"
  },
  {
   "id": "browser_6954",
@@ -6043,9 +6043,9 @@
   "jp": "<GAME_NAME_NETFILE                                                                                                             >を書き込みます。<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5502",
-  "en": ""
+  "en": "<GAME_NAME_NETFILE                                                                                                             ><BR>will be saved.<BR>"
  },
  {
   "id": "browser_69f0",
@@ -6067,9 +6067,9 @@
   "jp": "ＭＥＭＯＲＹ ＣＡＲＤ差込口に<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)を差し込んでください。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5504",
-  "en": ""
+  "en": "Insert a memory card (8MB)<BR>(for \\\"PlayStation 2\\\") into a<BR>MEMORY CARD slot."
  },
  {
   "id": "browser_6a5f",
@@ -6079,9 +6079,9 @@
   "jp": "上書きしてもよろしいですか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5505",
-  "en": ""
+  "en": "Do you want to overwrite it?"
  },
  {
   "id": "browser_6a83",
@@ -6091,9 +6091,9 @@
   "jp": "\\\"PlayStation 2\\\"専用メモリーカード(8MB)への<BR>書き込みに失敗しました。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5506",
-  "en": ""
+  "en": "Failed to write to the<BR>memory card (8MB)<BR>(for \\\"PlayStation 2\\\")."
  },
  {
   "id": "browser_6ad3",
@@ -6103,9 +6103,9 @@
   "jp": "<GAME_NAME_NETFILE                                                                                                             >の書き込みを、再度、やり直しますか？<BR><GAME_NAME_NETFILE                                                                                                             >の書き込みを中止しますか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5507",
-  "en": ""
+  "en": "Do you want to try again to save<BR><GAME_NAME_NETFILE                                                                                                             >?<BR>Do you want to cancel saving<BR><GAME_NAME_NETFILE                                                                                                             >?"
  },
  {
   "id": "browser_6c1d",
@@ -6115,9 +6115,9 @@
   "jp": "<GAME_NAME_NETFILE                                                                                                             >を読み込みました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5508",
-  "en": ""
+  "en": "<GAME_NAME_NETFILE                                                                                                             ><BR>was loaded."
  },
  {
   "id": "browser_6cb5",
@@ -6127,9 +6127,9 @@
   "jp": "<GAME_NAME_NETFILE                                                                                                             >を書き込みました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5509",
-  "en": ""
+  "en": "<GAME_NAME_NETFILE                                                                                                             ><BR>was saved."
  },
  {
   "id": "browser_6d4d",
@@ -6139,9 +6139,9 @@
   "jp": "あなたのネットワーク設定ファイルを読み込みました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5510",
-  "en": ""
+  "en": "Your Network Configuration file was<BR>loaded."
  },
  {
   "id": "browser_6d85",
@@ -6151,9 +6151,9 @@
   "jp": "<GAME_NAME_NETFILE                                                                                                             >の書き込みに失敗しました",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5511",
-  "en": ""
+  "en": "Failed to save<BR><GAME_NAME_NETFILE                                                                                                             >."
  },
  {
   "id": "browser_6e25",
@@ -6163,9 +6163,9 @@
   "jp": "<GAME_NAME_NETFILE                                                                                                             >がありません。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5512",
-  "en": ""
+  "en": "<GAME_NAME_NETFILE                                                                                                             ><BR>was not found."
  },
  {
   "id": "browser_6ebb",
@@ -6175,9 +6175,9 @@
   "jp": "他の\\\"PlayStation 2\\\"本体で作成された<BR>あなたのネットワーク設定ファイルです<BR>使用できません",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5513",
-  "en": ""
+  "en": "This Your Network Configuration file<BR>was created on another<BR>\\\"PlayStation 2\\\" console.<BR>It cannot be used."
  },
  {
   "id": "browser_6f22",
@@ -6187,9 +6187,9 @@
   "jp": "<GAME_NAME_NETFILE                                                                                                             >が壊れています。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5514",
-  "en": ""
+  "en": "<GAME_NAME_NETFILE                                                                                                             ><BR>is corrupted."
  },
  {
   "id": "browser_6fba",
@@ -6199,9 +6199,9 @@
   "jp": "あなたのネットワーク設定ファイルがありません。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5515",
-  "en": ""
+  "en": "Your Network Configuration file was<BR>not found."
  },
  {
   "id": "browser_6ff0",
@@ -6211,9 +6211,9 @@
   "jp": "ネットワーク接続するには<BR>あなたのネットワーク設定ファイルが必要です。<BR>あなたのネットワーク設定ファイルは<BR><NETWORK_CONNECTION_CONFIGURATION                                                                                              >で作成されます。<BR>あなたのネットワーク設定ファイルの読み込みを再度行ないますか？<BR>中止してゲームに戻りますか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5516",
-  "en": ""
+  "en": "To connect to the network, you need<BR>Your Network Configuration file.<BR>Create it with<BR><NETWORK_CONNECTION_CONFIGURATION                                                                                              >.<BR>Do you want to load<BR>Your Network Configuration file again?<BR>Do you want to cancel and return to<BR>the game?"
  },
  {
   "id": "browser_715c",
@@ -6223,9 +6223,9 @@
   "jp": "あなたのネットワーク設定ファイルがありません。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5517",
-  "en": ""
+  "en": "Your Network Configuration file was<BR>not found."
  },
  {
   "id": "browser_7192",
@@ -6235,9 +6235,9 @@
   "jp": "あなたのネットワーク設定ファイルが壊れています。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5518",
-  "en": ""
+  "en": "Your Network Configuration file is<BR>corrupted."
  },
  {
   "id": "browser_71ca",
@@ -6247,9 +6247,9 @@
   "jp": "あなたのネットワーク設定ファイルの読み込みに失敗しました。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5519",
-  "en": ""
+  "en": "Failed to load<BR>Your Network Configuration file."
  },
  {
   "id": "browser_720c",
@@ -6259,9 +6259,9 @@
   "jp": "接続プロバイダー設定に対応する組み合わせが複数存在します。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5520",
-  "en": ""
+  "en": "There are multiple combinations for<BR>the provider setting."
  },
  {
   "id": "browser_724e",
@@ -6271,9 +6271,9 @@
   "jp": "ＭＥＭＯＲＹ ＣＡＲＤ差込口１に<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)を差し込んでください。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5521",
-  "en": ""
+  "en": "Insert a memory card (8MB)<BR>(for \\\"PlayStation 2\\\") into<BR>MEMORY CARD slot 1."
  },
  {
   "id": "browser_72b7",
@@ -6283,9 +6283,9 @@
   "jp": "ＭＭＢＢのログインＩＤをお持ちですか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5600",
-  "en": ""
+  "en": "Do you have an MMBB login ID?"
  },
  {
   "id": "browser_72e5",
@@ -6295,9 +6295,9 @@
   "jp": "再度、最初からやり直しますか？<BR><GAME_NAME_NETFILE                                                                                                             >を読み込まずに次へ進みますか？<BR>※他のゲームでＭＭＢＢのログインＩＤをお持ちの場合は<BR>「次へ」を選択し、他のゲームで取得したＭＭＢＢログインＩＤで<BR>ログイン後、そのログインＩＤ、パスワードを<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)に保存してください。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5601",
-  "en": ""
+  "en": "Do you want to start again from the<BR>beginning? Or do you want to go to the<BR>next step without loading<BR><GAME_NAME_NETFILE                                                                                                             >?<BR>* If you have an MMBB login ID from<BR>another game, select \\\"Next\\\", log in<BR>with that ID, then save the login ID<BR>and password to the memory card (8MB)<BR>(for \\\"PlayStation 2\\\")."
  },
  {
   "id": "browser_7493",
@@ -6306,10 +6306,10 @@
   "encoding": "cp932",
   "jp": " 持っている ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5700",
-  "en": ""
+  "en": " Yes "
  },
  {
   "id": "browser_74a7",
@@ -6318,10 +6318,10 @@
   "encoding": "cp932",
   "jp": "持っていない",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5701",
-  "en": ""
+  "en": "No"
  },
  {
   "id": "browser_74bb",
@@ -6330,10 +6330,10 @@
   "encoding": "cp932",
   "jp": "再試行",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5702",
-  "en": ""
+  "en": "Retry"
  },
  {
   "id": "browser_74c9",
@@ -6342,10 +6342,10 @@
   "encoding": "cp932",
   "jp": " 次へ ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 5703",
-  "en": ""
+  "en": " Next "
  },
  {
   "id": "browser_74d7",
@@ -6355,9 +6355,9 @@
   "jp": "<BR>この接続設定は使用できます。<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5750",
-  "en": ""
+  "en": "<BR>This connection setting can be used.<BR>"
  },
  {
   "id": "browser_7503",
@@ -6367,9 +6367,9 @@
   "jp": "\\\"PlayStation 2\\\"専用ネットワークアダプター<BR>(Ethernet) (EXPANSION BAY タイプ/PC CARD タイプ)<BR>での接続のみに対応しております。<BR>その他の接続機器には対応しておりません。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5751",
-  "en": ""
+  "en": "Only the Network Adaptor (Ethernet)<BR>(EXPANSION BAY type/PC CARD type)<BR>(for \\\"PlayStation 2\\\") is supported.<BR>Other network hardware is not<BR>supported."
  },
  {
   "id": "browser_75ba",
@@ -6379,9 +6379,9 @@
   "jp": "接続プロバイダー設定がダイアルアップ用の設定です。ダイアルアップには対応していません。<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5752",
-  "en": ""
+  "en": "The provider setting is for dial-up.<BR>Dial-up is not supported.<BR>"
  },
  {
   "id": "browser_761c",
@@ -6391,9 +6391,9 @@
   "jp": "<BR>この接続設定は使用できません。<BR>",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5753",
-  "en": ""
+  "en": "<BR>This connection setting<BR>cannot be used.<BR>"
  },
  {
   "id": "browser_764a",
@@ -6403,9 +6403,9 @@
   "jp": "この接続設定は使用できません。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5754",
-  "en": ""
+  "en": "This connection setting<BR>cannot be used."
  },
  {
   "id": "browser_7670",
@@ -6415,9 +6415,9 @@
   "jp": "あなたのネットワーク設定ファイルを削除しますか？",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5755",
-  "en": ""
+  "en": "Do you want to delete<BR>Your Network Configuration file?"
  },
  {
   "id": "browser_76a8",
@@ -6427,9 +6427,9 @@
   "jp": "あなたのネットワーク設定ファイルを削除しました。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5756",
-  "en": ""
+  "en": "Your Network Configuration file was<BR>deleted."
  },
  {
   "id": "browser_76e0",
@@ -6439,9 +6439,9 @@
   "jp": "あなたのネットワーク設定ファイルの削除に失敗しました。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5757",
-  "en": ""
+  "en": "Failed to delete<BR>Your Network Configuration file."
  },
  {
   "id": "browser_771e",
@@ -6451,9 +6451,9 @@
   "jp": "接続プロバイダー設定がありません。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5758",
-  "en": ""
+  "en": "There is no provider setting."
  },
  {
   "id": "browser_7748",
@@ -6463,9 +6463,9 @@
   "jp": "MEMORY CARD差込口%sの<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)に<BR>保存されている<BR>あなたのネットワーク設定ファイルには、<BR>使用できない設定があります。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5759",
-  "en": ""
+  "en": "Your Network Configuration file saved<BR>on the memory card (8MB)<BR>(for \\\"PlayStation 2\\\") in<BR>MEMORY CARD slot %s contains settings<BR>that cannot be used."
  },
  {
   "id": "browser_77ef",
@@ -6475,9 +6475,9 @@
   "jp": "MEMORY CARD差込口%sの<BR>\\\"PlayStation 2\\\"専用メモリーカード(8MB)に<BR>保存されている<BR>あなたのネットワーク設定ファイルは、使用できません。",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 5760",
-  "en": ""
+  "en": "Your Network Configuration file saved<BR>on the memory card (8MB)<BR>(for \\\"PlayStation 2\\\") in<BR>MEMORY CARD slot %s cannot be used."
  },
  {
   "id": "browser_78ab",
@@ -6487,9 +6487,9 @@
   "jp": "ネットワーク接続情報",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6000",
-  "en": ""
+  "en": "Network connection information"
  },
  {
   "id": "browser_78c7",
@@ -6498,10 +6498,10 @@
   "encoding": "cp932",
   "jp": "-----",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6001",
-  "en": ""
+  "en": "-----"
  },
  {
   "id": "browser_78d4",
@@ -6511,9 +6511,9 @@
   "jp": "使用モジュール",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6002",
-  "en": ""
+  "en": "Module in use"
  },
  {
   "id": "browser_78ea",
@@ -6522,10 +6522,10 @@
   "encoding": "cp932",
   "jp": "機器ベンダ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6003",
-  "en": ""
+  "en": "Vendor"
  },
  {
   "id": "browser_78fc",
@@ -6535,9 +6535,9 @@
   "jp": "機器プロダクト",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6004",
-  "en": ""
+  "en": "Product"
  },
  {
   "id": "browser_7912",
@@ -6546,10 +6546,10 @@
   "encoding": "cp932",
   "jp": "機器タイプ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6005",
-  "en": ""
+  "en": "Type"
  },
  {
   "id": "browser_7924",
@@ -6558,10 +6558,10 @@
   "encoding": "cp932",
   "jp": "USB",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6006",
-  "en": ""
+  "en": "USB"
  },
  {
   "id": "browser_792f",
@@ -6570,10 +6570,10 @@
   "encoding": "cp932",
   "jp": "NIC",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6007",
-  "en": ""
+  "en": "NIC"
  },
  {
   "id": "browser_793a",
@@ -6582,10 +6582,10 @@
   "encoding": "cp932",
   "jp": "MODEM",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6008",
-  "en": ""
+  "en": "MODEM"
  },
  {
   "id": "browser_7947",
@@ -6594,10 +6594,10 @@
   "encoding": "cp932",
   "jp": "Ethernet",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6009",
-  "en": ""
+  "en": "Ethernet"
  },
  {
   "id": "browser_7957",
@@ -6606,10 +6606,10 @@
   "encoding": "cp932",
   "jp": "不明",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6010",
-  "en": ""
+  "en": "Unknown"
  },
  {
   "id": "browser_7963",
@@ -6619,9 +6619,9 @@
   "jp": "ＭＡＣアドレス",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6011",
-  "en": ""
+  "en": "MAC address"
  },
  {
   "id": "browser_7979",
@@ -6630,10 +6630,10 @@
   "encoding": "cp932",
   "jp": "接続方法",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6012",
-  "en": ""
+  "en": "Connection"
  },
  {
   "id": "browser_7989",
@@ -6642,10 +6642,10 @@
   "encoding": "cp932",
   "jp": "ＰＰＰｏＥ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6013",
-  "en": ""
+  "en": "PPPoE"
  },
  {
   "id": "browser_799b",
@@ -6655,9 +6655,9 @@
   "jp": "ダイアルアップ",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6014",
-  "en": ""
+  "en": "Dial-up"
  },
  {
   "id": "browser_79b1",
@@ -6666,10 +6666,10 @@
   "encoding": "cp932",
   "jp": "イーサネット",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6015",
-  "en": ""
+  "en": "Ethernet"
  },
  {
   "id": "browser_79c5",
@@ -6678,10 +6678,10 @@
   "encoding": "cp932",
   "jp": "--接続中--",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6016",
-  "en": ""
+  "en": "--Online--"
  },
  {
   "id": "browser_79d7",
@@ -6690,10 +6690,10 @@
   "encoding": "cp932",
   "jp": "--未接続--",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6017",
-  "en": ""
+  "en": "--Offline--"
  },
  {
   "id": "browser_79e9",
@@ -6702,10 +6702,10 @@
   "encoding": "cp932",
   "jp": "ダイアル方法",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6018",
-  "en": ""
+  "en": "Dial method"
  },
  {
   "id": "browser_79fd",
@@ -6714,10 +6714,10 @@
   "encoding": "cp932",
   "jp": "パルス",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6019",
-  "en": ""
+  "en": "Pulse"
  },
  {
   "id": "browser_7a0b",
@@ -6726,10 +6726,10 @@
   "encoding": "cp932",
   "jp": "トーン",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6020",
-  "en": ""
+  "en": "Tone"
  },
  {
   "id": "browser_7a19",
@@ -6738,10 +6738,10 @@
   "encoding": "cp932",
   "jp": "外線発信番号",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6021",
-  "en": ""
+  "en": "Outside line"
  },
  {
   "id": "browser_7a2d",
@@ -6751,9 +6751,9 @@
   "jp": "接続先電話番号",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6022",
-  "en": ""
+  "en": "Access phone number"
  },
  {
   "id": "browser_7a43",
@@ -6763,9 +6763,9 @@
   "jp": "サーバー側ＩＰアドレス",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6023",
-  "en": ""
+  "en": "Server IP address"
  },
  {
   "id": "browser_7a61",
@@ -6774,10 +6774,10 @@
   "encoding": "cp932",
   "jp": "ＤＨＣＰ",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6024",
-  "en": ""
+  "en": "DHCP"
  },
  {
   "id": "browser_7a71",
@@ -6786,10 +6786,10 @@
   "encoding": "cp932",
   "jp": "使用",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6025",
-  "en": ""
+  "en": "Used"
  },
  {
   "id": "browser_7a7d",
@@ -6798,10 +6798,10 @@
   "encoding": "cp932",
   "jp": "未使用",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6026",
-  "en": ""
+  "en": "Not used"
  },
  {
   "id": "browser_7a8b",
@@ -6811,9 +6811,9 @@
   "jp": "ＤＨＣＰ用ホスト名",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6027",
-  "en": ""
+  "en": "DHCP host name"
  },
  {
   "id": "browser_7aa5",
@@ -6822,10 +6822,10 @@
   "encoding": "cp932",
   "jp": "リースタイム",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6028",
-  "en": ""
+  "en": "Lease time"
  },
  {
   "id": "browser_7ab9",
@@ -6835,9 +6835,9 @@
   "jp": "%d 秒",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6029",
-  "en": ""
+  "en": "%d sec."
  },
  {
   "id": "browser_7ac6",
@@ -6846,10 +6846,10 @@
   "encoding": "cp932",
   "jp": "Ｔ１ / Ｔ２",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6030",
-  "en": ""
+  "en": "T1 / T2"
  },
  {
   "id": "browser_7ad9",
@@ -6859,9 +6859,9 @@
   "jp": "%d 秒 / %d 秒",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6031",
-  "en": ""
+  "en": "%d sec. / %d sec."
  },
  {
   "id": "browser_7aee",
@@ -6870,10 +6870,10 @@
   "encoding": "cp932",
   "jp": "ＩＰアドレス",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6032",
-  "en": ""
+  "en": "IP address"
  },
  {
   "id": "browser_7b02",
@@ -6883,9 +6883,9 @@
   "jp": "サブネットマスク",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6033",
-  "en": ""
+  "en": "Subnet mask"
  },
  {
   "id": "browser_7b1a",
@@ -6895,9 +6895,9 @@
   "jp": "ブロードキャストアドレス",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6034",
-  "en": ""
+  "en": "Broadcast address"
  },
  {
   "id": "browser_7b3a",
@@ -6907,9 +6907,9 @@
   "jp": "デフォルトルータ",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6035",
-  "en": ""
+  "en": "Default router"
  },
  {
   "id": "browser_7b52",
@@ -6919,9 +6919,9 @@
   "jp": "プライマリＤＮＳ",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6036",
-  "en": ""
+  "en": "Primary DNS"
  },
  {
   "id": "browser_7b6a",
@@ -6931,9 +6931,9 @@
   "jp": "セカンダリＤＮＳ",
   "max": null,
   "box": "browser",
-  "status": "todo",
+  "status": "done",
   "notes": "NetFront message 6037",
-  "en": ""
+  "en": "Secondary DNS"
  },
  {
   "id": "browser_7b82",
@@ -6942,10 +6942,10 @@
   "encoding": "cp932",
   "jp": "ドメイン名",
   "max": null,
-  "box": "browser",
-  "status": "todo",
+  "box": "choice",
+  "status": "done",
   "notes": "NetFront message 6038",
-  "en": ""
+  "en": "Domain name"
  },
  {
   "id": "browser_7b94",

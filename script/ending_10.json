@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743603_005",
@@ -72,10 +72,10 @@
   "size": 56,
   "jp": "{color1}メ、メヴィウス様の魔力を{br}元に戻してあげてください！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}P-Please give Mevious-sama{br}his magic power back!"
  },
  {
   "id": "1743603_006",
@@ -85,10 +85,10 @@
   "size": 34,
   "jp": "{color1}それにはおよばーーーーーん！！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Noooooo need for that!!"
  },
  {
   "id": "1743603_007",
@@ -98,10 +98,10 @@
   "size": 18,
   "jp": "{color1}メヴィウス様！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Mevious-sama!"
  },
  {
   "id": "1743603_008",
@@ -111,10 +111,10 @@
   "size": 114,
   "jp": "{color1}はーーーっはっはっはっはっはっ！{br}あんな小娘の禁呪に負けるような、{br}私ではない！！！{br}もうあっさり復活したわ！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Bwaaahahahahaha!{br}You think I would ever lose to{br}a little girl's forbidden spell!?{br}I'm already back, good as new!"
  },
  {
   "id": "1743603_009",
@@ -124,10 +124,10 @@
   "size": 130,
   "jp": "{color1}ダークランよ！特別にお前の好きな{br}願いをかなえてもよいぞ！{br}例えば・・・・に、人形から・・・{br}人間になるとかなあ・・おほん・・",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Dark Ran! As a special favor,{br}you may have a wish of your own!{br}Say... t-turning from a doll...{br}into a human, perhaps... ahem..."
  },
  {
   "id": "1743603_010",
@@ -137,10 +137,10 @@
   "size": 32,
   "jp": "{color1}・・・・・メヴィウス様・・・",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}.....Mevious-sama..."
  },
  {
   "id": "1743603_011",
@@ -150,10 +150,10 @@
   "size": 48,
   "jp": "{color1}お願い！{br}メヴィウス様の魔力を戻してあげて！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Please!{br}Give Mevious-sama his magic back!"
  },
  {
   "id": "1743603_012",
@@ -163,10 +163,10 @@
   "size": 44,
   "jp": "{color1}よし！わかった！！{br}元の魔力にもどれー！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Okay! Gotcha!!{br}Magic power, back to normal!"
  },
  {
   "id": "1743603_013",
@@ -176,10 +176,10 @@
   "size": 48,
   "jp": "{color1}ダークラン・・・{br}お前、わかっていたのか・・",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Dark Ran...{br}So you knew all along..."
  },
  {
   "id": "1743603_014",
@@ -189,10 +189,10 @@
   "size": 44,
   "jp": "{color1}メヴィウス様は{br}やせ我慢しすぎなんです！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Mevious-sama, you put on{br}a brave face way too much!"
  },
  {
   "id": "1743603_015",
@@ -202,10 +202,10 @@
   "size": 34,
   "jp": "{color1}あ、ありがとう・・・ダークラン",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Th-Thank you... Dark Ran."
  },
  {
   "id": "1743603_016",
@@ -215,10 +215,10 @@
   "size": 66,
   "jp": "{color1}・・・メヴィウス様、一つだけ・・{br}私の願い、かなえてくれます？",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...Mevious-sama, just one thing...{br}Will you grant a wish of mine?"
  },
  {
   "id": "1743603_017",
@@ -228,10 +228,10 @@
   "size": 36,
   "jp": "{color1}私を名前だけで呼んでほしいんです",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}I'd like you to call me{br}by just my name."
  },
  {
   "id": "1743603_018",
@@ -241,10 +241,10 @@
   "size": 110,
   "jp": "{color1}・・と、いうことは“ラン”か・・・{br}それも問題あるなあ・・・そうだ！！{br}私がお前に新しい名前をつけてやろう",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}...Which would make it \"Ran\"...{br}That's got problems, too... I know!!{br}I'll give you a brand-new name!"
  },
  {
   "id": "1743603_019",
@@ -254,10 +254,10 @@
   "size": 20,
   "jp": "{color1}メヴィウス様・・",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Mevious-sama..."
  },
  {
   "id": "1743603_020",
@@ -267,10 +267,10 @@
   "size": 62,
   "jp": "{color1}ヴィヴィ子！とかどうだ？{br}うーん・・・メヴィリータ！とか？",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Vivi-ko! How's that?{br}Hmmm... Or maybe Mevilita?"
  },
  {
   "id": "1743603_021",
@@ -280,10 +280,10 @@
   "size": 26,
   "jp": "{color1}・・・・　　　　　　　",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}.... "
  },
  {
   "id": "1743603_022",
@@ -293,10 +293,10 @@
   "size": 30,
   "jp": "{color1}ダサすぎる名前ばかりニャー",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Those names are all so lame, nya..."
  },
  {
   "id": "1743603_023",
@@ -306,10 +306,10 @@
   "size": 60,
   "jp": "{color1}うるさいわ！{br}じゃあ、お前は今日から{br}“便座サブ郎”だ！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Quiet, you!{br}From today on, your name{br}is \"Toilet-Seat Saburo\"!"
  },
  {
   "id": "1743603_024",
@@ -319,10 +319,10 @@
   "size": 26,
   "jp": "{color1}わー！ひどいニャー！！",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Waaah! That's so mean, nya!!"
  },
  {
   "id": "1743603_025",
@@ -332,9 +332,9 @@
   "size": 38,
   "jp": "{color1}ふふっ{br}帰るまでに考えてくださいね",
   "max": null,
-  "box": "ending_10",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Heehee!{br}Please think of one by the time{br}we get home, all right?"
  }
 ]

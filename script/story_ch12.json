@@ -59,10 +59,11 @@
   "size": 8,
   "jp": "さて！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Okay!",
+  "speaker": "Time"
  },
  {
   "id": "1738640_005",
@@ -72,10 +73,11 @@
   "size": 52,
   "jp": "ティンクルスターを探す旅に・・{br}{scale5}しゅっぱ～っつ！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Our journey to find the Twinkle Star...{br}{scale5}is off to a staaart!",
+  "speaker": "Time"
  },
  {
   "id": "1738640_006",
@@ -85,10 +87,11 @@
   "size": 20,
   "jp": "{color3}おい タイム・・",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Hey, Time...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1738640_007",
@@ -98,10 +101,11 @@
   "size": 68,
   "jp": "{color3}いきなり、ブタに囲まれているぜ？{br}しょっぱなから やな旅だな・・",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Barely out the door, and{br}we're surrounded by pigs already?{br}Not a great start to the trip...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1738640_008",
@@ -111,10 +115,11 @@
   "size": 18,
   "jp": "{color2}{scale3}ブヒ、ブヒ！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}Oink, oink!",
+  "speaker": "Flying pigs"
  },
  {
   "id": "1738640_009",
@@ -124,10 +129,11 @@
   "size": 26,
   "jp": "{color8}{scale5}ブタじゃないモン！！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale5}They're NOT pigs, they're not!!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_010",
@@ -137,10 +143,11 @@
   "size": 56,
   "jp": "{color8}{scale2}あたいはビーストマスター！{br}ヤン・ヤンヤンだモン！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale2}I'm a Beast Master, I am!{br}Yan Yanyan, that's who!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_011",
@@ -150,10 +157,11 @@
   "size": 44,
   "jp": "{color8}{scale2}こいつらは、{br}あたいのトリブタだモン！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale2}And these...{br}are my flying pigs, they are!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_012",
@@ -163,10 +171,11 @@
   "size": 58,
   "jp": "{color8}{scale13}・・・なんか、{br}このセリフ聞いたことがあるモン・・・",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale13}...Hey, I feel like{br}I've said this before, I do...",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_013",
@@ -176,10 +185,11 @@
   "size": 56,
   "jp": "{color3}オマエみたいな お子ちゃまに{br}かまってるヒマはない！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}We've got no time to play around{br}with a little squirt like you!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1738640_014",
@@ -189,10 +199,11 @@
   "size": 26,
   "jp": "{color8}{scale3}子供じゃないモン！！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale3}I'm NOT a little kid, I'm not!!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_015",
@@ -202,10 +213,11 @@
   "size": 42,
   "jp": "{color8}{scale2}前はたしかに、実力不足だったモン！ ",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale2}Last time I wasn't strong enough, fine! ",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_016",
@@ -215,10 +227,11 @@
   "size": 80,
   "jp": "{color8}{scale2}この森を守るため！{br}あらためて あたいは{br}３日前から修行に励んでいるモン！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale2}But to protect this forest,{br}I started training all over again...{br}three days ago, I did!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_017",
@@ -228,10 +241,11 @@
   "size": 44,
   "jp": "{color3}・・たった３日で、変わるわけねーだろ！！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}...Nobody changes in three days!!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1738640_018",
@@ -241,10 +255,11 @@
   "size": 48,
   "jp": "あやしげなツーシン販売でも{br}こうは行かないね～",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Not even a shady mail-order course{br}would promise that!",
+  "speaker": "Time"
  },
  {
   "id": "1738640_019",
@@ -254,10 +269,11 @@
   "size": 40,
   "jp": "{color8}{scale3}うるさーーーーーーーいだモン！！！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale3}SHUT UUUUUUUP, YOUUUUU!!!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_020",
@@ -267,10 +283,11 @@
   "size": 60,
   "jp": "{color8}{scale2}と、とにかく修行した結果{br}アタイはパワーアップ！！！！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale2}A-Anyway! Thanks to my training,{br}I've POWERED UP!!!!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_021",
@@ -280,10 +297,11 @@
   "size": 48,
   "jp": "{color8}{scale2}トリブタは・・{br}ブタに見えなくなったモン！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale2}And my flying pigs...{br}don't look like pigs now, they don't!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_022",
@@ -293,10 +311,11 @@
   "size": 52,
   "jp": "{color3}ありえねー{br}どう修行しても、ブタはブタだろーが！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}No way.{br}Train 'em all you like, a pig's a pig!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1738640_023",
@@ -306,10 +325,11 @@
   "size": 22,
   "jp": "ブタだね～！ぶーぶー",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "They're pigs, all right! Oink oink!",
+  "speaker": "Time"
  },
  {
   "id": "1738640_024",
@@ -319,10 +339,11 @@
   "size": 66,
   "jp": "{color8}{scale2}アタイをぶじょくするのかモン！{br}もう許せない！{scale5}勝負だモン！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale2}Are you insulting me, are you!?{br}I can't forgive you!{scale5} Let's fight!",
+  "speaker": "Yan Yanyan"
  },
  {
   "id": "1738640_025",
@@ -332,10 +353,11 @@
   "size": 14,
   "jp": "{color2}{scale5}ブーブー",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale5}Oink oink!",
+  "speaker": "Flying pigs"
  },
  {
   "id": "1738640_026",
@@ -345,9 +367,10 @@
   "size": 32,
   "jp": "{color8}{scale4}おまえたちも喜ぶなモン！！",
   "max": null,
-  "box": "story_ch12",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color8}{scale4}Don't YOU lot get happy about it!!",
+  "speaker": "Yan Yanyan"
  }
 ]

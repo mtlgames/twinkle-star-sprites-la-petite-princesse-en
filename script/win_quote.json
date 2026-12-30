@@ -59,10 +59,10 @@
   "size": 56,
   "jp": "{scale12}ヒロインの座{speed3}？{speed0}渡してもいい{speed2}よ{speed0}{br}渡すなニャ！！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The heroine spot{speed3}?{speed0} All yours{speed2}!{speed0}{br}Don't give it away, nya!!"
  },
  {
   "id": "1739256_005",
@@ -72,10 +72,10 @@
   "size": 60,
   "jp": "{scale12}たっのしかったねえ～{speed2}！{speed0}{br}向こうはそう思ってないニャ～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}That was sooo much fun{speed2}!{speed0}{br}I don't think they agree, nya..."
  },
  {
   "id": "1739256_006",
@@ -85,10 +85,10 @@
   "size": 28,
   "jp": "{scale12}次の世界へアクセスだね！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Accessing the next world!"
  },
  {
   "id": "1739256_007",
@@ -98,10 +98,10 @@
   "size": 44,
   "jp": "{scale12}ヤッピールッピー{speed3}！{speed0}{br}ランの勝ちだね！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Yippee-lippee{speed3}!{speed0}{br}Ran wins!"
  },
  {
   "id": "1739256_008",
@@ -111,10 +111,10 @@
   "size": 58,
   "jp": "{scale12}チョロいもんだったニャ{speed2}～{speed0}{br}ねえねえ{speed3}、{speed0}大丈夫～？",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}That was a cinch, nya{speed2}~{speed0}{br}Hey, hey{speed3},{speed0} are you okay?"
  },
  {
   "id": "1739256_009",
@@ -124,10 +124,10 @@
   "size": 44,
   "jp": "{scale12}やったね{speed3}！{speed0}ラビキャッ{speed3}ト{speed0}{br}ウニャー",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}We did it{speed3}!{speed0} Rabicat{speed3}!{speed0}{br}Meow!"
  },
  {
   "id": "1739256_010",
@@ -137,10 +137,10 @@
   "size": 54,
   "jp": "{scale12}がんばって{speed3}、{speed0}本当の・・{speed2}・{speed0}{br}元気を出すニャー",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Hang in there{speed3},{speed0} and find...{speed2}.{speed0}{br}some real cheer, nya!"
  },
  {
   "id": "1739256_011",
@@ -150,10 +150,10 @@
   "size": 66,
   "jp": "{scale12}ニャンニャンニャスラ～{speed2}♪{speed0}{br}ラビキャッ{speed3}ト・・{speed0}ごきげんだね",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Meow meow meowza{speed2}~{speed0}{br}Rabicat{speed3}...{speed0} you're in a good mood"
  },
  {
   "id": "1739256_012",
@@ -163,10 +163,10 @@
   "size": 52,
   "jp": "{scale12}ふざけた戦いしてる{speed3}と{speed0}{br}ドラピーが怒るわよ～！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Fight like it's a joke{speed3},{speed0}{br}and Drapy will get mad!"
  },
  {
   "id": "1739256_013",
@@ -176,10 +176,10 @@
   "size": 60,
   "jp": "{scale12}ラン{speed3}、{speed0}悪いわね{speed3}　{speed0}妖精族には{br}負けてられないのよね",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Sorry{speed3},{speed0} Ran{speed3},{speed0} but I can't go{br}losing to a fairy!"
  },
  {
   "id": "1739256_014",
@@ -189,10 +189,10 @@
   "size": 44,
   "jp": "{scale12}ま{speed3}、{speed0}勝ってみたって{br}ところかしらね！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Well{speed3},{speed0} I suppose you could say{br}I won!"
  },
  {
   "id": "1739256_015",
@@ -202,10 +202,10 @@
   "size": 60,
   "jp": "{scale12}ドラピーファイヤー{speed2}！{speed0}{br}あン{speed3}、{speed0}もう勝っちゃったのね",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Drapy Fire{speed2}!{speed0}{br}Aww{speed3},{speed0} did I win already?"
  },
  {
   "id": "1739256_016",
@@ -215,10 +215,10 @@
   "size": 64,
   "jp": "{scale12}ドラゴンスターの名にかけ{speed3}て{speed0}{br}こんな所で止まってられない！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}By the name of the Dragon Star{speed3},{speed0}{br}I can't stop here!"
  },
  {
   "id": "1739256_017",
@@ -228,10 +228,10 @@
   "size": 52,
   "jp": "{scale12}龍族の力{speed3}、{speed0}見せちゃったわね{speed2}！{speed0}{br}ピッピ～♪",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Dragon power{speed3},{speed0} on full display{speed2}!{speed0}{br}Pip pip~"
  },
  {
   "id": "1739256_018",
@@ -241,10 +241,10 @@
   "size": 44,
   "jp": "{scale12}次の世界へアクセスって{br}ところかしらね！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Time to access the next world,{br}I guess you could say!"
  },
  {
   "id": "1739256_019",
@@ -254,10 +254,10 @@
   "size": 52,
   "jp": "{scale12}ピッピピー{speed2}！{speed0}{br}そうね{speed3}、{speed0}次行きましょうか？",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Pip pippip{speed2}!{speed0}{br}Right{speed3},{speed0} shall we move on?"
  },
  {
   "id": "1739256_020",
@@ -267,10 +267,10 @@
   "size": 66,
   "jp": "{scale12}うふゅ{speed2}、{speed0}また勉{speed3}強{speed0}教えてねえ{speed2}～{speed0}{br}冗談じゃねっつーの！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Eheh{speed2},{speed0} help me stu{speed3}dy{speed0} again{speed2}~{speed0}{br}No freakin' way!"
  },
  {
   "id": "1739256_021",
@@ -280,10 +280,10 @@
   "size": 60,
   "jp": "{scale12}タイムには{speed3}、{speed0}もっ{speed3}と{speed0}大切な{br}ものがあると思うんだ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I think{speed3},{speed0} for Time{speed3},{speed0} there's{br}something more important!"
  },
  {
   "id": "1739256_022",
@@ -293,10 +293,10 @@
   "size": 54,
   "jp": "{scale12}不思議なことだーいす{speed2}き{speed0}{br}これからもよろしくね～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I looove strange stuff{speed2}!{speed0}{br}Here's to lots more of it!"
  },
  {
   "id": "1739256_023",
@@ -306,10 +306,10 @@
   "size": 54,
   "jp": "{scale12}あれ{speed3}？{speed0}タイム勝っちゃったの{speed2}？{speed0}{br}ごめんねぇ～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Huh{speed3}?{speed0} Did Time win{speed2}?{speed0}{br}Sorryyy~"
  },
  {
   "id": "1739256_024",
@@ -319,10 +319,10 @@
   "size": 68,
   "jp": "{scale12}見る見るみるる{speed3}、{speed0}勝ったよん{speed2}！{speed0}{br}ハイハイ{speed3}、{speed0}すごいすごい",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Look-ook-ook{speed3},{speed0} I won{speed2}!{speed0}{br}Yeah, yeah{speed3},{speed0} very impressive."
  },
  {
   "id": "1739256_025",
@@ -332,10 +332,10 @@
   "size": 64,
   "jp": "{scale12}やっぱツインほうきって最高{speed2}！{speed0}{br}そろそろ１本のに乗ろうぜ～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Twin brooms really are the best{speed2}!{speed0}{br}Try riding just one for once..."
  },
  {
   "id": "1739256_026",
@@ -345,10 +345,10 @@
   "size": 56,
   "jp": "{scale12}次の世界では{speed2}、{speed0}どんな{br}不思議なことがあるんだろ～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}In the next world{speed2},{speed0} I wonder{br}what strange things we'll see~"
  },
  {
   "id": "1739256_027",
@@ -358,10 +358,10 @@
   "size": 66,
   "jp": "{scale12}ヘッ、たいしたことなかった{speed2}な{speed0}{br}メッ{speed3}！{speed0}ちょっと口悪すぎ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Heh, that was nothing{speed2}.{speed0}{br}Hey{speed3}!{speed0} Watch your mouth!"
  },
  {
   "id": "1739256_028",
@@ -371,10 +371,10 @@
   "size": 52,
   "jp": "{scale12}２本のホウキに乗るなんて{br}ダッサダサだモ～ン！！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Riding two brooms is{br}so totally lame, it is!!"
  },
  {
   "id": "1739256_029",
@@ -384,10 +384,10 @@
   "size": 66,
   "jp": "{scale12}すごいロボットだったモン・{speed2}・{speed0}{br}あたい{speed3}、{speed0}おどろきだモン！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}That was one amazing robot..{speed2}.{speed0}{br}I'm{speed3},{speed0} like, shocked, I am!"
  },
  {
   "id": "1739256_030",
@@ -397,10 +397,10 @@
   "size": 40,
   "jp": "{scale12}あたいにできないことはない{br}モ～ン！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}There's nothing I can't do,{br}there isn't!"
  },
  {
   "id": "1739256_031",
@@ -410,10 +410,10 @@
   "size": 40,
   "jp": "{scale12}修行の成果がゾンブンに出た{br}モ～ン！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}My training really paid off,{br}it did!"
  },
  {
   "id": "1739256_032",
@@ -423,10 +423,10 @@
   "size": 46,
   "jp": "{scale12}空の戦いなら{br}誰にも負ける気がしないモン！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}In a sky battle,{br}I can't lose to anyone, I can't!"
  },
  {
   "id": "1739256_033",
@@ -436,10 +436,10 @@
   "size": 48,
   "jp": "{scale12}ブビビビビ～{speed2}♪{speed0}{br}トリブタがご機嫌だモ～ン",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Oinky-oinky-oink{speed2}~{speed0}{br}Happy flying pigs, they are!"
  },
  {
   "id": "1739256_034",
@@ -449,10 +449,10 @@
   "size": 56,
   "jp": "{scale12}やっぱり・{speed3}・{speed0}このカッコだと{br}ちょっと寒いモン・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Brr..{speed3}.{speed0} This outfit really is{br}a little chilly, it is..."
  },
  {
   "id": "1739256_035",
@@ -462,10 +462,10 @@
   "size": 56,
   "jp": "{scale12}ブビッ{speed3}、{speed0}ブビビビビ～{speed2}！{speed0}{br}トリブタは強いモン！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Oink{speed3},{speed0} oinky-oink{speed2}!{speed0}{br}Flying pigs are tough, they are!"
  },
  {
   "id": "1739256_036",
@@ -475,10 +475,10 @@
   "size": 54,
   "jp": "{scale12}だ{speed3}、{speed0}大丈夫かい？{speed2}？{speed0}{br}妙にやさしいであります",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}A{speed3}-{speed0}Are you all right?{speed2}?{speed0}{br}You are oddly kind today, sir!"
  },
  {
   "id": "1739256_037",
@@ -488,10 +488,10 @@
   "size": 66,
   "jp": "{scale12}勉強ばかりじゃ体がなまるぜ{speed2}！{speed0}{br}子供は風の子、外に出ろだぜ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}All study makes you soft{speed2}!{speed0}{br}You're a kid! Go play outside!"
  },
  {
   "id": "1739256_038",
@@ -501,10 +501,10 @@
   "size": 64,
   "jp": "{scale12}推理はいつもばっちりＯＫ{speed2}！{speed0}{br}これがガオガオ様の戦いだぜ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}My deductions are always OK{speed2}!{speed0}{br}That's how Gaogao-sama fights!"
  },
  {
   "id": "1739256_039",
@@ -514,10 +514,10 @@
   "size": 52,
   "jp": "{scale12}デビポリス！タイホしろ{speed2}！{speed0}{br}了解であります！！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Devi Police! Arrest them{speed2}!{speed0}{br}Roger that, sir!!"
  },
  {
   "id": "1739256_040",
@@ -527,10 +527,10 @@
   "size": 54,
   "jp": "{scale12}お前にはベンゴシを呼ぶ権利{speed3}が{speed0}{br}あるであります！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}You have the ri{speed3}ght{speed0}{br}to an attorney, sir!"
  },
  {
   "id": "1739256_041",
@@ -540,10 +540,10 @@
   "size": 54,
   "jp": "{scale12}そんな操縦技術じ{speed3}ゃ{speed0}{br}ガオガオ様には勝てないぜ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}With flying like that{speed3},{speed0}{br}you can't beat Gaogao-sama!"
  },
  {
   "id": "1739256_042",
@@ -553,10 +553,10 @@
   "size": 70,
   "jp": "{scale12}あっはっはっはっはっはっは{speed2}！{speed0}{br}もうおしまいか～{speed3}！{speed0}元気だせ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Ahahahahahaha{speed2}!{speed0}{br}Done already{speed3}!?{speed0} Cheer up!"
  },
  {
   "id": "1739256_043",
@@ -566,10 +566,10 @@
   "size": 54,
   "jp": "{scale12}この魔界銃が火を吹く前に{br}決着がついてよかったな！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Lucky you, losing before{br}my demon gun started blazing!"
  },
  {
   "id": "1739256_044",
@@ -579,10 +579,10 @@
   "size": 28,
   "jp": "{scale12}少女{speed3}、{speed0}許してくれ・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Girl{speed3},{speed0} forgive me..."
  },
  {
   "id": "1739256_045",
@@ -592,10 +592,10 @@
   "size": 56,
   "jp": "{scale12}シエル{speed3}、{speed0}これに懲りたら{br}二度と俺に逆らうな・・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Ciel{speed3},{speed0} learn your lesson.{br}Never defy me again..."
  },
  {
   "id": "1739256_046",
@@ -605,10 +605,10 @@
   "size": 26,
   "jp": "{scale12}俺に・・{speed2}・{speed0}かまうな",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Leave me..{speed2}.{speed0} alone."
  },
  {
   "id": "1739256_047",
@@ -618,10 +618,10 @@
   "size": 34,
   "jp": "{scale12}もう{speed3}、{speed0}放っておいてくれ・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Just{speed3},{speed0} let me be already..."
  },
  {
   "id": "1739256_048",
@@ -631,10 +631,10 @@
   "size": 30,
   "jp": "{scale12}無駄な戦いはしたくない・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I want no pointless battles..."
  },
  {
   "id": "1739256_049",
@@ -644,10 +644,10 @@
   "size": 20,
   "jp": "{scale12}順当な勝利か・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}A fitting victory..."
  },
  {
   "id": "1739256_050",
@@ -657,10 +657,10 @@
   "size": 34,
   "jp": "{scale12}はやく{speed3}、{speed0}呪いを解かなければ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Quickly{speed3},{speed0} I must break the curse."
  },
  {
   "id": "1739256_051",
@@ -670,10 +670,10 @@
   "size": 46,
   "jp": "{scale12}この呪われた体・{speed2}・{speed0}{br}俺の運命なのか・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}This cursed body..{speed2}.{speed0}{br}Is it my fate...?"
  },
  {
   "id": "1739256_052",
@@ -683,10 +683,10 @@
   "size": 48,
   "jp": "{scale12}イヌだけにはぜーったいに{br}負けたくないでしゅ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I absholuuutely will not{br}lose to a mere dog!"
  },
  {
   "id": "1739256_053",
@@ -696,10 +696,10 @@
   "size": 56,
   "jp": "{scale12}おねーたま{speed3}、{speed0}とっても{br}ごめんなしゃいでしゅぅ・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Big shister{speed3},{speed0} I'm very,{br}very shorryyy..."
  },
  {
   "id": "1739256_054",
@@ -709,10 +709,10 @@
   "size": 42,
   "jp": "{scale12}ボクの魔力におそれいった{br}でしゅか～？",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Doesh my magic power{br}leave you in awe?"
  },
  {
   "id": "1739256_055",
@@ -722,10 +722,10 @@
   "size": 44,
   "jp": "{scale12}おとーたまのために{br}ボク頑張るでしゅ！！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I'm doing my besht{br}for Daddy!!"
  },
  {
   "id": "1739256_056",
@@ -735,10 +735,10 @@
   "size": 60,
   "jp": "{scale12}しかし{speed3}、{speed0}“はーれむ”って{br}なんのことでしゅかねえ・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}But shtill{speed3},{speed0} I wonder{br}what a \"harem\" ish..."
  },
  {
   "id": "1739256_057",
@@ -748,10 +748,10 @@
   "size": 56,
   "jp": "{scale12}ボクの魔導ネコパンチの威力は{br}誰にも負けないでしゅ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}My Magic Cat Punch{br}ish shecond to none!"
  },
  {
   "id": "1739256_058",
@@ -761,10 +761,10 @@
   "size": 70,
   "jp": "{scale12}よくやったでしゅ{speed3}！{speed0}魔導ネコ{speed2}！{speed0}{br}しっかり整備してやるでしゅよ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Well done{speed3}!{speed0} Magic Cat{speed2}!{speed0}{br}You'll get a nishe tune-up!"
  },
  {
   "id": "1739256_059",
@@ -774,10 +774,10 @@
   "size": 58,
   "jp": "{scale12}もう少し、魔法力をあげた{br}ほうがいいと思いますでしゅよ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I think you should raishe{br}your magic power a bit more!"
  },
  {
   "id": "1739256_060",
@@ -787,10 +787,10 @@
   "size": 76,
   "jp": "{scale12}しっぽ{speed3}、{speed0}シッポ{speed3}・・{speed0}研究{speed3}・・{speed2}・{speed0}{br}リ{speed3}、{speed0}リータムが怖いのだ～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Tail{speed3},{speed0} tail{speed3}...{speed0} research{speed3}..{speed2}.{speed0}{br}R{speed3}-{speed0}Ritam's scary, yessiree..."
  },
  {
   "id": "1739256_061",
@@ -800,10 +800,10 @@
   "size": 54,
   "jp": "{scale12}水をかけてやるの{speed2}だ{speed0}{br}お、お花じゃないんだから！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I'm gonna water you, yessiree{speed2}!{speed0}{br}Th-They're not a flower!"
  },
  {
   "id": "1739256_062",
@@ -813,10 +813,10 @@
   "size": 52,
   "jp": "{scale12}治療が必要なようですね・{speed2}・{speed0}{br}治してやるのだ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}You seem to need treatment..{speed2}.{speed0}{br}We'll fix you up, yessiree!"
  },
  {
   "id": "1739256_063",
@@ -826,10 +826,10 @@
   "size": 54,
   "jp": "{scale12}痛いの痛いの飛んでいけ{speed2}～{speed0}{br}放っとけば治るのだ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Pain, pain, go away{speed2}~{speed0}{br}Leave it, it'll heal, yessiree!"
  },
  {
   "id": "1739256_064",
@@ -839,10 +839,10 @@
   "size": 62,
   "jp": "{scale12}わはははは！勝ったのだぁ{speed2}！{speed0}{br}少しはおしとやかにしなさい",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Wahahaha! We won, yessiree{speed2}!{speed0}{br}Do try to be a little ladylike."
  },
  {
   "id": "1739256_065",
@@ -852,10 +852,10 @@
   "size": 62,
   "jp": "{scale12}ふふふ・{speed3}・{speed0}治療・・{speed2}・{speed0}{br}リータムを怒らせたら怖いのだ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Hee hee..{speed3}.{speed0} Treatment...{speed2}.{speed0}{br}Don't make Ritam mad, yessiree!"
  },
  {
   "id": "1739256_066",
@@ -865,10 +865,10 @@
   "size": 56,
   "jp": "{scale12}メーリィ、怪我はなかった{speed2}？{speed0}{br}たまにはやさしいのだ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Merry, you're not hurt{speed2}?{speed0}{br}She's nice sometimes, yessiree."
  },
  {
   "id": "1739256_067",
@@ -878,10 +878,10 @@
   "size": 56,
   "jp": "{scale12}メーリィ、怪我はなかった{speed2}？{speed0}{br}たまにはやさしいのだ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Merry, you're not hurt{speed2}?{speed0}{br}She's nice sometimes, yessiree."
  },
  {
   "id": "1739256_068",
@@ -891,10 +891,10 @@
   "size": 48,
   "jp": "{scale12}この力・{speed2}・{speed0}{br}おまえ、は一{speed3}体・・{speed0}何者？",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}This power..{speed2}.{speed0}{br}What in the world{speed3}...{speed0} are you?"
  },
  {
   "id": "1739256_069",
@@ -904,10 +904,10 @@
   "size": 50,
   "jp": "{scale12}ふざけすぎだ{speed2}！{speed0}{br}もっと真剣にかかってこい！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}You jest too much{speed2}!{speed0}{br}Come at me in earnest!"
  },
  {
   "id": "1739256_070",
@@ -917,10 +917,10 @@
   "size": 34,
   "jp": "{scale12}星を汚す愚か者には{br}よい戒めだ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}A fitting lesson for a fool{br}who sullies the stars."
  },
  {
   "id": "1739256_071",
@@ -930,10 +930,10 @@
   "size": 66,
   "jp": "{scale12}神道の歴史は{speed3}、{speed0}この世界と{br}同じだけある{speed3}、{speed0}負けはしない！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Shinto is as old{speed3} {speed0}as this world{br}itself{speed3}.{speed0} I shall not lose!"
  },
  {
   "id": "1739256_072",
@@ -943,10 +943,10 @@
   "size": 58,
   "jp": "{scale12}この星の矢は{speed3}、{speed0}おまえの{br}曲がった心を治すだろう・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}These star arrows{speed3}...{speed0} shall mend{br}your twisted heart..."
  },
  {
   "id": "1739256_073",
@@ -956,10 +956,10 @@
   "size": 22,
   "jp": "{scale12}天の聖なる裁きだ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The holy judgment of heaven!"
  },
  {
   "id": "1739256_074",
@@ -969,10 +969,10 @@
   "size": 48,
   "jp": "{scale12}星の矢が、お前のせいで{br}汚れてしまったな・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}You have sullied{br}my star arrows..."
  },
  {
   "id": "1739256_075",
@@ -982,10 +982,10 @@
   "size": 48,
   "jp": "{scale12}私の矢の痛み{speed3}は{speed0}{br}星の神様の制裁だと思え！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Take the sting of my arrow{speed3}s{speed0}{br}as the star god's punishment!"
  },
  {
   "id": "1739256_076",
@@ -995,10 +995,10 @@
   "size": 56,
   "jp": "{scale12}メヴィウス様をバカにする者{speed3}は{speed0}{br}絶対に許さない！！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Anyone who mocks Mevious-sama{speed3},{speed0}{br}I will never forgive!!"
  },
  {
   "id": "1739256_077",
@@ -1008,10 +1008,10 @@
   "size": 52,
   "jp": "{scale12}悪いけど{speed3}、{speed0}あなただけには{br}負けたくないの・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Sorry{speed3},{speed0} but you're the one person{br}I don't want to lose to..."
  },
  {
   "id": "1739256_078",
@@ -1021,10 +1021,10 @@
   "size": 28,
   "jp": "{scale12}たいしたことなかったわね",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}You weren't much at all."
  },
  {
   "id": "1739256_079",
@@ -1034,10 +1034,10 @@
   "size": 36,
   "jp": "{scale12}メヴィウス様{speed3}、{speed0}勝ちましたぁ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Mevious-sama{speed3},{speed0} I wooon!"
  },
  {
   "id": "1739256_080",
@@ -1047,10 +1047,10 @@
   "size": 38,
   "jp": "{scale12}私の魔力の方が{br}上回っていたようね",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}It seems my magic{br}was stronger than yours."
  },
  {
   "id": "1739256_081",
@@ -1060,10 +1060,10 @@
   "size": 60,
   "jp": "{scale12}生まれて６日と３時間で{speed3}も{speed0}{br}戦いの経験じゃ負けないわ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I'm 6 days and 3 hours old{speed3},{speed0}{br}but I've battled more than you!"
  },
  {
   "id": "1739256_082",
@@ -1073,10 +1073,10 @@
   "size": 56,
   "jp": "{scale12}ちょっと卑怯っぽいニャ{speed2}～{speed0}{br}ダラビ{speed3}、{speed0}おだまり！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}That was kinda dirty, nya{speed2}~{speed0}{br}Darabi{speed3},{speed0} hush!"
  },
  {
   "id": "1739256_083",
@@ -1086,10 +1086,10 @@
   "size": 62,
   "jp": "{scale12}ダラビ！やったわね{speed2}！{speed0}{br}あの・{speed3}・{speed0}ダラビはちょっと・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Darabi! We did it{speed2}!{speed0}{br}Um..{speed3}.{speed0} \"Darabi\" is a bit much..."
  },
  {
   "id": "1739256_084",
@@ -1099,10 +1099,10 @@
   "size": 60,
   "jp": "{scale12}不法侵入者はババっと排除{speed2}！{speed0}{br}す{speed3}、{speed0}すいませんです～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Trespassers go KAPOW{speed2}!{speed0}{br}S{speed3}-{speed0}So sorry about this!"
  },
  {
   "id": "1739256_085",
@@ -1112,10 +1112,10 @@
   "size": 66,
   "jp": "{scale12}ポ{speed3}っ{speed0}とステキな人だったわ{speed2}ね{speed0}{br}それにしては完膚なく・・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Swoo{speed3}oon{speed0}, what a dreamboat{speed2}~{speed0}{br}You still beat them to a pulp..."
  },
  {
   "id": "1739256_086",
@@ -1125,10 +1125,10 @@
   "size": 70,
   "jp": "{scale12}ズバっと爽快{speed3}！{speed0}勝利だわ{speed2}！{speed0}{br}うう・{speed3}・{speed0}ごめんなさいです・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}SLASH{speed3}!{speed0} A refreshing win{speed2}!{speed0}{br}Uuu..{speed3}.{speed0} We're so sorry..."
  },
  {
   "id": "1739256_087",
@@ -1138,10 +1138,10 @@
   "size": 56,
   "jp": "{scale12}超無敵の天使コンビね{speed2}！{speed0}{br}戦ってるのはボクです！！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Invincible angel duo{speed2}!{speed0}{br}I'm the one doing the fighting!!"
  },
  {
   "id": "1739256_088",
@@ -1151,10 +1151,10 @@
   "size": 66,
   "jp": "{scale12}あう・{speed3}・{speed0}すいません・{speed2}・{speed0}{br}勝てばいいのよ{speed3}！{speed0}勝てば！！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Auu..{speed3}.{speed0} I'm sorry..{speed2}.{speed0}{br}Winning's what counts{speed3}!{speed0} Winning!!"
  },
  {
   "id": "1739256_089",
@@ -1164,10 +1164,10 @@
   "size": 74,
   "jp": "{scale12}ぼ{speed3}、{speed0}ボク・{speed3}・{speed0}悪気はな・{speed2}・{speed0}{br}ウラア{speed3}！{speed0}とっとと次行くわよ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I{speed3},{speed0} I..{speed3}.{speed0} didn't mean any h..{speed2}.{speed0}{br}HEY{speed3}!{speed0} Let's move it already!"
  },
  {
   "id": "1739256_090",
@@ -1177,10 +1177,10 @@
   "size": 58,
   "jp": "{scale12}本当にすいませんです{speed2}！{speed0}{br}敗者に情けは無用なのよ！！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I really am sorry{speed2}!{speed0}{br}No mercy for the loser!!"
  },
  {
   "id": "1739256_091",
@@ -1190,10 +1190,10 @@
   "size": 60,
   "jp": "{scale12}天使ポイントがたまるたまる{speed2}～{speed0}{br}それって、なんですか？",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The Angel Points keep coming{speed2}~{speed0}{br}What ARE those, anyway?"
  },
  {
   "id": "1739256_092",
@@ -1203,10 +1203,10 @@
   "size": 42,
   "jp": "{scale12}食後すぐの運動{speed3}は{speed0}{br}体に毒ですわよ～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Exercise right after a mea{speed3}l{speed0}{br}is bad for you, dear."
  },
  {
   "id": "1739256_093",
@@ -1216,10 +1216,10 @@
   "size": 60,
   "jp": "{scale12}私の大切な大切な{speed3}娘・・{speed2}・{speed0}{br}絶対に連れ戻します{speed3}・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}My precious, precious{speed3} girl..{speed2}.{speed0}{br}I will bring her home, surely{speed3}..."
  },
  {
   "id": "1739256_094",
@@ -1229,10 +1229,10 @@
   "size": 52,
   "jp": "{scale12}あなたの攻撃{speed3}は{speed0}チョコのように{br}甘いですわね～",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Your attack{speed3}s{speed0} are as sweet{br}as chocolate, dear."
  },
  {
   "id": "1739256_095",
@@ -1242,10 +1242,10 @@
   "size": 56,
   "jp": "{scale12}あなたの攻めは{speed3}、{speed0}ケーキよりも{br}スイートでしたわね",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Your offense{speed3},{speed0} my dear,{br}was sweeter than cake."
  },
  {
   "id": "1739256_096",
@@ -1255,10 +1255,10 @@
   "size": 68,
   "jp": "{scale12}まあ{speed3}、{speed0}そんなにボロボロに{speed3}・{speed2}・{speed0}{br}あんまんでもどうですか？",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}My{speed3},{speed0} you're all tattered{speed3}..{speed2}.{speed0}{br}Care for a sweet bun?"
  },
  {
   "id": "1739256_097",
@@ -1268,10 +1268,10 @@
   "size": 42,
   "jp": "{scale12}食後の運動に{speed3}は{speed0}{br}ピッタリでしたわね",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}That was just righ{speed3}t{speed0}{br}for an after-dinner workout."
  },
  {
   "id": "1739256_098",
@@ -1281,10 +1281,10 @@
   "size": 40,
   "jp": "{scale12}あらら{speed2}？{speed0}{br}おかわりは必要ですか？",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Oh my{speed2}?{speed0}{br}Do you need a second helping?"
  },
  {
   "id": "1739256_099",
@@ -1294,10 +1294,10 @@
   "size": 66,
   "jp": "{scale12}今の攻撃{speed2}で{speed0}ポケットのアメを{br}全部落としちゃいましたわ{speed3}・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}That attack{speed2}...{speed0} I dropped all{br}the candy in my pocket{speed3}..."
  },
  {
   "id": "1739256_100",
@@ -1307,10 +1307,10 @@
   "size": 56,
   "jp": "{scale12}タイムさん{speed3}、{speed0}ふざけていては{br}成長は望めないのです",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Time-san{speed3},{speed0} you will never grow{br}if you keep fooling around."
  },
  {
   "id": "1739256_101",
@@ -1320,10 +1320,10 @@
   "size": 72,
   "jp": "{scale12}フリーシア様{speed3}、{speed0}つらそうです{speed2}な{speed0}{br}だ{speed3}、{speed0}だまるのですブーバー！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Freesia-sama{speed3},{speed0} you look worn out{speed2}.{speed0}{br}B{speed3}-{speed0}Be quiet, Buber!"
  },
  {
   "id": "1739256_102",
@@ -1333,10 +1333,10 @@
   "size": 54,
   "jp": "{scale12}計算どおりの勝利なので{speed2}す{speed0}{br}さすがはフリーシア様",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Victory, just as calculated{speed2}.{speed0}{br}Splendid as ever, Freesia-sama!"
  },
  {
   "id": "1739256_103",
@@ -1346,10 +1346,10 @@
   "size": 58,
   "jp": "{scale12}このフリーシア{speed3}{speed0}にミスという{br}ミスは絶対にないのです",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I, Freesia,{speed3}{speed0} do not make{br}mistakes. That is a fact."
  },
  {
   "id": "1739256_104",
@@ -1359,10 +1359,10 @@
   "size": 60,
   "jp": "{scale12}無駄な動きは一切しな{speed2}い{speed0}{br}それが花の王女の戦いなのです",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Not one wasted movement{speed2}.{speed0}{br}So fights the flower princess."
  },
  {
   "id": "1739256_105",
@@ -1372,10 +1372,10 @@
   "size": 48,
   "jp": "{scale12}素晴らしい動きでした{speed2}！{speed0}{br}計算ずくなのです",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Magnificent moves{speed2}!{speed0}{br}All part of the calculations."
  },
  {
   "id": "1739256_106",
@@ -1385,10 +1385,10 @@
   "size": 58,
   "jp": "{scale12}フラワー辞典による{speed3}と{speed0}{br}この勝利は決まっていたのです",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}The Flower Dictionary say{speed3}s{speed0}{br}this victory was certain."
  },
  {
   "id": "1739256_107",
@@ -1398,10 +1398,10 @@
   "size": 54,
   "jp": "{scale12}もう少し、手ごわい相手だと{br}思っていたのですが・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I had expected you{br}to be a tougher opponent..."
  },
  {
   "id": "1739256_108",
@@ -1411,10 +1411,10 @@
   "size": 70,
   "jp": "{scale12}恋敵は無関係でも{speed3}倒ーす{speed2}！{speed0}{br}もう・{speed3}・{speed0}めちゃくちゃですわ・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Love rival or not{speed3}, you're toast{speed2}!{speed0}{br}This..{speed3}.{speed0} is madness..."
  },
  {
   "id": "1739256_109",
@@ -1424,10 +1424,10 @@
   "size": 62,
   "jp": "{scale12}ハイこれで邪魔者はきえ{speed2}た{speed0}{br}あ～ん、シュミットさまぁ～ん",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}There, no one's in my way now{speed2}~{speed0}{br}Ohhh, Schmidt-samaaa!"
  },
  {
   "id": "1739256_110",
@@ -1437,10 +1437,10 @@
   "size": 66,
   "jp": "{scale12}あはっ{speed3}、{speed0}かっちゃいましたぁ{speed2}！{speed0}{br}この笑顔が怖いですわ・・",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Teehee{speed3},{speed0} I wooon{speed2}!{speed0}{br}That smile is terrifying..."
  },
  {
   "id": "1739256_111",
@@ -1450,10 +1450,10 @@
   "size": 68,
   "jp": "{scale12}なかなか、つよかったですねっ{speed2}！{speed0}{br}（ちっ、ちょこざいな・・・）",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}My, you were so strong{speed2}!{speed0}{br}(Tch, annoying little...)"
  },
  {
   "id": "1739256_112",
@@ -1463,10 +1463,10 @@
   "size": 70,
   "jp": "{scale12}この{speed3}、{speed0}てめ・{speed3}・{speed0}いや{speed3}、{speed0}あなた{br}もうあきらめた方がいいわね",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}You{speed3},{speed0} you pun..{speed3}.{speed0} I mean{speed3},{speed0} dear,{br}you'd best give up now."
  },
  {
   "id": "1739256_113",
@@ -1476,10 +1476,10 @@
   "size": 64,
   "jp": "{scale12}あー肩こる{speed2}、{speed0}だるぅ{speed2}～{speed0}{br}リィズ{speed3}、{speed0}素に戻ってますわ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Ugh, stiff neck{speed2},{speed0} what a drag{speed2}~{speed0}{br}Liz{speed3},{speed0} your real self's showing!"
  },
  {
   "id": "1739256_114",
@@ -1489,10 +1489,10 @@
   "size": 82,
   "jp": "{scale12}シュミット様との恋{speed3}を{speed0}邪魔する奴{br}{speed3}・{speed2}・{speed0}方はぶっ倒{speed3}・{speed2}・{speed0}許さないわ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Get between{speed3} me{speed0} and Schmidt-sama{br}{speed3}.{speed2}.{speed0}and I'll murd{speed3}.{speed2}.{speed0} be so cross!"
  },
  {
   "id": "1739256_115",
@@ -1502,10 +1502,10 @@
   "size": 68,
   "jp": "{scale12}どうして放っといてくれないの{speed2}？{speed0}{br}リィズから攻撃してるんですわ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Why can't you leave me alone{speed2}?{speed0}{br}Liz, you're the one attacking."
  },
  {
   "id": "1739256_116",
@@ -1515,10 +1515,10 @@
   "size": 42,
   "jp": "{scale12}大丈夫かい{speed2}？{speed0}{br}ホラ、おぶってやるよ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}You okay{speed2}?{speed0}{br}C'mon, I'll carry ya."
  },
  {
   "id": "1739256_117",
@@ -1528,10 +1528,10 @@
   "size": 54,
   "jp": "{scale12}すまねーが{speed3}、{speed0}アニキの考えには{br}ついていけないぜ",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Sorry{speed3},{speed0} but I can't go along{br}with how my bro thinks."
  },
  {
   "id": "1739256_118",
@@ -1541,10 +1541,10 @@
   "size": 34,
   "jp": "{scale12}へへへへ{speed2}！{speed0}これが俺の力さ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Heheheh{speed2}!{speed0} That's my power!"
  },
  {
   "id": "1739256_119",
@@ -1554,10 +1554,10 @@
   "size": 50,
   "jp": "{scale12}獣人の力を存分に{br}見せてやったな{speed3}、{speed0}イエィ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}I showed off everything{br}a beastman's got{speed3},{speed0} yeah!"
  },
  {
   "id": "1739256_120",
@@ -1567,10 +1567,10 @@
   "size": 54,
   "jp": "{scale12}相手に撃たせてカウンター{speed3}！{speed0}{br}セオリーどおりさ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Let 'em shoot, then counter{speed3}!{speed0}{br}Straight outta the playbook!"
  },
  {
   "id": "1739256_121",
@@ -1580,10 +1580,10 @@
   "size": 46,
   "jp": "{scale12}ひねるようにして撃つ{speed2}！{speed0}{br}コレがコツさ！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Shoot with a li'l twist{speed2}!{speed0}{br}That's the trick!"
  },
  {
   "id": "1739256_122",
@@ -1593,10 +1593,10 @@
   "size": 58,
   "jp": "{scale12}はっはっはっはは～{speed2}！{speed0}{br}そんなことでバテてどうする！",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}Hahahahaha{speed2}!{speed0}{br}Can't get winded from just that!"
  },
  {
   "id": "1739256_123",
@@ -1606,9 +1606,9 @@
   "size": 44,
   "jp": "{scale12}体力がたんねーな{speed2}！{speed0}{br}鍛えてやろうか？",
   "max": null,
-  "box": "win_quote",
-  "status": "todo",
+  "box": "win",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale12}You got no stamina{speed2}!{speed0}{br}Want me to whip you into shape?"
  }
 ]

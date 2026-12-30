@@ -59,10 +59,11 @@
   "size": 22,
   "jp": "{color4}{scale5}だあぁぁぁ～！！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale5}GYAAAAAAAH!!",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_005",
@@ -72,10 +73,11 @@
   "size": 68,
   "jp": "{color4}な・・なんで私が・・{br}こんなコトをしなければ、いけないんだぁ～！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Wh-Why must I, of all people,{br}do a thing like thiiis!?",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_006",
@@ -85,10 +87,11 @@
   "size": 38,
   "jp": "{color4}腰にも、ひびくし{br}{scale13}タハハハ・・・",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}And it's murder on my back...{br}{scale13}Ha ha haa...",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_007",
@@ -98,10 +101,11 @@
   "size": 56,
   "jp": "{color6}我慢です、メヴィウス様・・{br}いつか復活の時が来ます！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}Bear with it, Mevious-sama...{br}The day of your return will come!",
+  "speaker": "Dark Ran"
  },
  {
   "id": "1730928_008",
@@ -111,10 +115,11 @@
   "size": 24,
   "jp": "あの～ もしもし・・？",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Umm, excuse me...?",
+  "speaker": "Time"
  },
  {
   "id": "1730928_009",
@@ -124,10 +129,11 @@
   "size": 88,
   "jp": "{color4}ったく・・{br}たかが、ティンクルスターを使って{br}世界征服をしようとしただけじゃないか！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Honestly...{br}All I did was try to conquer the world{br}with the Twinkle Star!",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_010",
@@ -137,10 +143,11 @@
   "size": 28,
   "jp": "{color4}それを アイツときたら！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}And just look what that brat did to me!",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_011",
@@ -150,10 +157,11 @@
   "size": 54,
   "jp": "{scale3}ねー！{br}{scale0}いま、ティンクルスターって言わなかった？",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}Hey!{br}{scale0}Did you just say \"Twinkle Star\"?",
+  "speaker": "Time"
  },
  {
   "id": "1730928_012",
@@ -163,10 +171,11 @@
   "size": 60,
   "jp": "{color4}{scale5}どわあ{scale4}あ{scale3}あ{scale2}あ{scale1}あ{scale0}あ{scale5}！！{br}誰だぁ！お前はあ！？",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale5}Waa{scale4}a{scale3}a{scale2}a{scale1}a{scale0}a{scale5}gh!!{br}Who the heck are you!?",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_013",
@@ -176,10 +185,11 @@
   "size": 62,
   "jp": "{color3}オマエ・・たしか先の大戦で{br}スプライツにやっつけられた・・",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Hold on... Aren't you the guy{br}the Sprites beat up in the last war...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1730928_014",
@@ -189,10 +199,11 @@
   "size": 48,
   "jp": "{color3}ダークエンパイアの{br}悪の帝王じゃなかったか？",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}The evil emperor{br}of the Dark Empire?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1730928_015",
@@ -202,10 +213,11 @@
   "size": 40,
   "jp": "超説明的なセリフだね{br}パウンドドック！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "That was some seriously handy exposition,{br}Pound Dog!",
+  "speaker": "Time"
  },
  {
   "id": "1730928_016",
@@ -215,10 +227,11 @@
   "size": 44,
   "jp": "わたしタイム！{br}ヨロシクね、悪の帝王さん！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I'm Time!{br}Nice to meet you, Evil Emperor-san!",
+  "speaker": "Time"
  },
  {
   "id": "1730928_017",
@@ -228,10 +241,11 @@
   "size": 62,
   "jp": "{color4}ふふふふふふふ！{br}私の名前も・・有名になったものだなぁ～！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Fuhahahahaha!{br}So even my name has grown famous!",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_018",
@@ -241,10 +255,11 @@
   "size": 64,
   "jp": "{color4}{scale3}さすが！{br}{scale0}悪の帝王メヴィウス様と・・{br}言わざるを得まい！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}As expected!{br}{scale0}Truly, one has no choice but to call me...{br}the Evil Emperor, Mevious-sama!",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_019",
@@ -254,10 +269,11 @@
   "size": 28,
   "jp": "{color3}いや、名前は知らない・・",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Nah, never caught your name.",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1730928_020",
@@ -267,10 +283,11 @@
   "size": 18,
   "jp": "{color4}{scale5}ズコー！！！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale5}*FACEPLANT!!!*",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_021",
@@ -280,10 +297,11 @@
   "size": 60,
   "jp": "ねえ～？　なんで悪の帝王が・・{br}ここでお掃除さんしてるの？",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Say, how come an evil emperor...{br}is doing the cleaning around here?",
+  "speaker": "Time"
  },
  {
   "id": "1730928_022",
@@ -293,10 +311,11 @@
   "size": 62,
   "jp": "{color4}{scale3}うう！　{scale0}い、痛いとこを・・{br}{scale13}・・・ああ・・腰も痛い！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}Urk! {scale0}Y-You've hit a sore spot...{br}{scale13}...Ohh... and my back is sore, too!",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_023",
@@ -306,10 +325,11 @@
   "size": 92,
   "jp": "{color6}メヴィウス様は{br}あるお方に罰として魔力を取られ{br}ここの掃除を１００年間いいつけられました",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}As punishment, a certain someone took{br}Mevious-sama's magic and ordered him{br}to clean this place for 100 years.",
+  "speaker": "Dark Ran"
  },
  {
   "id": "1730928_024",
@@ -319,10 +339,11 @@
   "size": 44,
   "jp": "{color6}ですから{br}このような情けないお姿です・・",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}And that is why...{br}you see him in this pitiful state.",
+  "speaker": "Dark Ran"
  },
  {
   "id": "1730928_025",
@@ -332,10 +353,11 @@
   "size": 64,
   "jp": "あなたは関係ないのに{br}悪の帝王さんにつきあってて{br}偉いねえ～？",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "You had nothing to do with it,{br}but you're sticking by Evil Emperor-san?{br}You're so nice!",
+  "speaker": "Time"
  },
  {
   "id": "1730928_026",
@@ -345,10 +367,11 @@
   "size": 38,
   "jp": "{color6}だって・・{br}メヴィウス様は私の・・",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}Well... you see...{br}Mevious-sama is my...",
+  "speaker": "Dark Ran"
  },
  {
   "id": "1730928_027",
@@ -358,10 +381,11 @@
   "size": 12,
   "jp": "{color6}・・ポッ",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}...*blush*",
+  "speaker": "Dark Ran"
  },
  {
   "id": "1730928_028",
@@ -371,10 +395,11 @@
   "size": 66,
   "jp": "{color4}{scale13}ぬぅ・・{scale0}　私の恥ずかしい秘密を{br}いろいろ知ってしまった以上",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale13}Nngh... {scale0}Now that you know{br}so many of my embarrassing secrets...",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_029",
@@ -384,10 +409,11 @@
   "size": 36,
   "jp": "{color4}ここを通すわけには、いかんぞ！！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}I cannot possibly let you pass!!",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_030",
@@ -397,10 +423,11 @@
   "size": 68,
   "jp": "{color4}魔王の力を思いし・・{scale3}アタ！{br}{scale0}あいたたたたた{scale12} ・・腰がぁ～！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Taste the might of the Demon K--{scale3} OW!{br}{scale0}Owowowowow...{scale12} my baaack!",
+  "speaker": "Mevious"
  },
  {
   "id": "1730928_031",
@@ -410,9 +437,10 @@
   "size": 42,
   "jp": "{color6}メヴィウス様！{br}私が代わりに戦います！",
   "max": null,
-  "box": "story_ch01",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}Mevious-sama!{br}I'll fight in your place!",
+  "speaker": "Dark Ran"
  }
 ]

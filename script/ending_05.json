@@ -59,10 +59,10 @@
   "size": 60,
   "jp": "{color1}よくここまで来はったなー{br}なんでも願いをかなえまっせー！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Well, well, look who made it!{br}Step right up, I'll grant any wish!"
  },
  {
   "id": "1743242_005",
@@ -72,10 +72,10 @@
   "size": 48,
   "jp": "{color1}うおー！やったー！！{br}ついにここまできたぜ！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Woohoo! Yeaaah!!{br}We finally made it here!"
  },
  {
   "id": "1743242_006",
@@ -85,10 +85,10 @@
   "size": 36,
   "jp": "{color1}オレの推理が正しかった証明だな！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Proof that my deductions were right!"
  },
  {
   "id": "1743242_007",
@@ -98,10 +98,10 @@
   "size": 44,
   "jp": "{color1}ガオガオ様の推理は{br}関係ないであります！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Gaogao-sama's deductions{br}had nothing to do with it, sir!"
  },
  {
   "id": "1743242_008",
@@ -111,10 +111,10 @@
   "size": 62,
   "jp": "{color1}うるさい！えーオレの願い事は・・{br}背を大きくして欲しいんだ",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Shut up! Ahem, my wish is...{br}I want you to make me bigger."
  },
  {
   "id": "1743242_009",
@@ -124,10 +124,10 @@
   "size": 42,
   "jp": "{color1}そうすれば、{br}ますます推理もさえるしな",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}That way, my deductions{br}will be even sharper."
  },
  {
   "id": "1743242_010",
@@ -137,10 +137,10 @@
   "size": 34,
   "jp": "{color1}背と推理は関係ないであります！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Height has nothing to do{br}with deduction, sir!"
  },
  {
   "id": "1743242_011",
@@ -150,10 +150,10 @@
   "size": 56,
   "jp": "{color1}うるさい！これで身心ともに{br}完璧な魔界探偵になれる！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Shut up! With this, I'll be{br}the perfect demon-world detective,{br}body and mind!"
  },
  {
   "id": "1743242_012",
@@ -163,10 +163,10 @@
   "size": 56,
   "jp": "{color1}チビチビと言われた{br}恥ずかしい思い出ともさらばだぜ！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}And farewell to the shameful days{br}of being called a shrimp!"
  },
  {
   "id": "1743242_013",
@@ -176,10 +176,10 @@
   "size": 30,
   "jp": "{color1}おれたちを大きくしてくれ！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Make us big!"
  },
  {
   "id": "1743242_014",
@@ -189,10 +189,10 @@
   "size": 28,
   "jp": "{color1}では、大きくなれ～！！！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Okey-doke, get biiiiig!!!"
  },
  {
   "id": "1743242_015",
@@ -202,10 +202,10 @@
   "size": 60,
   "jp": "{color1}うわあああ、体がでかくなってる！{br}こういう意味じゃねええ",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Waaah, my body's getting HUGE!{br}This isn't what I meaaant!"
  },
  {
   "id": "1743242_016",
@@ -215,10 +215,10 @@
   "size": 46,
   "jp": "{color1}こっちは微妙な体に{br}なっているであります！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}My body has become{br}something rather awkward, sir!"
  },
  {
   "id": "1743242_017",
@@ -228,10 +228,10 @@
   "size": 50,
   "jp": "{color1}あ、ガオガオがいるるる～{br}お風呂にでも入るる？",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Oh, it's Gaogao-ao-ao!{br}Wanna go take a bath-ath?"
  },
  {
   "id": "1743242_018",
@@ -241,10 +241,10 @@
   "size": 26,
   "jp": "{color1}げ、下品なのです・・・",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}H-How vulgar..."
  },
  {
   "id": "1743242_019",
@@ -254,10 +254,10 @@
   "size": 62,
   "jp": "{color1}うわあああああ！服があああ！{br}こっちのほうが恥ずかしい～！",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Waaaaaah! My clothes are gone!{br}This is way more embarrassing!!"
  },
  {
   "id": "1743242_020",
@@ -267,9 +267,9 @@
   "size": 32,
   "jp": "{color1}でかいのも考えモンでんがな～",
   "max": null,
-  "box": "ending_05",
-  "status": "todo",
+  "box": "ending",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color1}Bein' big ain't all{br}it's cracked up to be, huh?"
  }
 ]

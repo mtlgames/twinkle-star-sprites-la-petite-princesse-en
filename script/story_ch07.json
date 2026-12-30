@@ -59,10 +59,11 @@
   "size": 62,
   "jp": "ここが星界のはざま・・・{br}人々の願いが、たどり着く場所・・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "So this is the gap between the stars...{br}the place where everyone's wishes arrive...",
+  "speaker": "Time"
  },
  {
   "id": "1735143_005",
@@ -72,10 +73,11 @@
   "size": 48,
   "jp": "{color3}よい願い、悪い願いが、{br}うずまいているな・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Good wishes and bad wishes,{br}all swirling around together...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735143_006",
@@ -85,10 +87,11 @@
   "size": 30,
   "jp": "{color3}タイム、これは危険だぜ・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Time, this is bad news...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735143_007",
@@ -98,10 +101,11 @@
   "size": 36,
   "jp": "星界にこんな場所があったなんて・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "I never knew the star world{br}had a place like this...",
+  "speaker": "Time"
  },
  {
   "id": "1735143_008",
@@ -111,10 +115,11 @@
   "size": 38,
   "jp": "それよりも{br}ティンクルスターはどこ？",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "More importantly,{br}where's the Twinkle Star?",
+  "speaker": "Time"
  },
  {
   "id": "1735143_009",
@@ -124,10 +129,11 @@
   "size": 28,
   "jp": "{color6}{scale2}それがいけないのだ！！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}{scale2}There lies your sin!!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_010",
@@ -137,10 +143,11 @@
   "size": 8,
   "jp": "{scale5}！？",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale5}!?",
+  "speaker": "Time"
  },
  {
   "id": "1735143_011",
@@ -150,10 +157,11 @@
   "size": 76,
   "jp": "{color6}おぬしら、人間や魔族、妖精どもは・・{br}この「願い星様」に頼りすぎている！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}You humans, demons, and fairies...{br}you lean far too heavily{br}upon Wishing Star-sama!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_012",
@@ -163,10 +171,11 @@
   "size": 46,
   "jp": "{color6}願うばかりで{br}自分はなにもしようとしない！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}All you do is wish,{br}and never lift a finger yourselves!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_013",
@@ -176,10 +185,11 @@
   "size": 86,
   "jp": "{color6}そのやましい心が{br}このような「闇」を生み出し・・・{br}この現象の引き金を引いたのだ！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}Those unworthy hearts gave birth{br}to this \"darkness\"...{br}and pulled the trigger on all of this!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_014",
@@ -189,10 +199,11 @@
   "size": 20,
   "jp": "あ・・・あなたは？",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Wh... Who are you?",
+  "speaker": "Time"
  },
  {
   "id": "1735143_015",
@@ -202,10 +213,11 @@
   "size": 68,
   "jp": "{color6}私は代々、願い星様を影から守り{br}正しい方向へ導いてきた星守人・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}I am a star guardian. For generations,{br}we have watched over Wishing Star-sama{br}and guided it upon the right path...",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_016",
@@ -215,10 +227,11 @@
   "size": 24,
   "jp": "{color6}巫女族の天神ミコト！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}Mikoto Tenjin, of the shrine maidens!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_017",
@@ -228,10 +241,11 @@
   "size": 72,
   "jp": "{color6}おぬしらは、絶え間なく欲望をむき出しにし{br}争いの歴史を繰り返している",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}You bare your greed without cease,{br}and repeat your history of strife.",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_018",
@@ -241,10 +255,11 @@
   "size": 18,
   "jp": "{color6}{scale2}これをみろ！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}{scale2}Behold!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_019",
@@ -254,10 +269,11 @@
   "size": 28,
   "jp": "{scale2}あ！ティンクルスター！！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale2}Ah! The Twinkle Star!!",
+  "speaker": "Time"
  },
  {
   "id": "1735143_020",
@@ -267,10 +283,11 @@
   "size": 34,
   "jp": "{color3}石のようになってしまっているぜ",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}It's turned to stone or something...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735143_021",
@@ -280,10 +297,11 @@
   "size": 66,
   "jp": "{color6}願い星様はもう限界だ！{br}これ以上、夢を受け止めることはできん！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}Wishing Star-sama has reached its limit!{br}It can bear no more of your dreams!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_022",
@@ -293,10 +311,11 @@
   "size": 82,
   "jp": "{color6}お前たちは夢の代償に{br}このスター・ディストーションで{br}裁かれなければならない！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}As the price for those dreams,{br}you must all be judged{br}by this Star Distortion!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_023",
@@ -306,10 +325,11 @@
   "size": 48,
   "jp": "{color6}身のほどにあった夢を{br}持つべきだったのだ・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}You should have kept to dreams{br}that befit your station...",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_024",
@@ -319,10 +339,11 @@
   "size": 72,
   "jp": "・・・あなたの言うこと、ひょっとして{br}きっと正しいのかもしれない・・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "...You know, what you're saying...{br}It might really be true...",
+  "speaker": "Time"
  },
  {
   "id": "1735143_025",
@@ -332,10 +353,11 @@
   "size": 74,
   "jp": "{scale1}でも、星に願っちゃいけないの？{br}夢のためにがんばってる人だっているよ！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale1}But is it wrong to wish upon a star?{br}There are people out there working hard{br}to make their dreams come true!",
+  "speaker": "Time"
  },
  {
   "id": "1735143_026",
@@ -345,10 +367,11 @@
   "size": 30,
   "jp": "{scale5}そんなのおかしいよ！！！！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale5}That's just not riiiight!!!!",
+  "speaker": "Time"
  },
  {
   "id": "1735143_027",
@@ -358,10 +381,11 @@
   "size": 30,
   "jp": "{color3}タイム、様子がおかしいぜ！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Time, something's wrong with her!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735143_028",
@@ -371,10 +395,11 @@
   "size": 80,
   "jp": "{color3}見ろ！{br}スター・ディストーションの波動と{br}あのミコトの精神がクロスしている！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Look!{br}The Star Distortion's waves{br}are crossing with Mikoto's mind!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735143_029",
@@ -384,10 +409,11 @@
   "size": 10,
   "jp": "{scale3}えっ？",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}What?",
+  "speaker": "Time"
  },
  {
   "id": "1735143_030",
@@ -397,10 +423,11 @@
   "size": 38,
   "jp": "{color9}ふふふふ・・・よく気がついたな・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}Heh heh heh heh... So you noticed...",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_031",
@@ -410,10 +437,11 @@
   "size": 78,
   "jp": "{color9}私は何千年もの間、ティンクルスターによって{br}積み重ねられた人々の心の欲望だ",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}I am the desire of every heart,{br}heaped up by the Twinkle Star{br}over thousands of years.",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_032",
@@ -423,10 +451,11 @@
   "size": 78,
   "jp": "{color9}古代から、人々は私を{br}“スター・ディストーション”とも{br}呼んでおるがな・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}Since ancient times, people have also{br}known me by the name{br}of \"Star Distortion\"...",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_033",
@@ -436,10 +465,11 @@
   "size": 32,
   "jp": "{color9}人々の欲望には限りがない・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}There is no end to people's desires...",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_034",
@@ -449,10 +479,11 @@
   "size": 102,
   "jp": "{color9}ティンクルスターで解消しても{br}災いを“スプライツ”の力で抑え付けても{br}ただの一時しのぎにすぎん・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}Sate them with the Twinkle Star, or stem{br}the disaster with the power of the \"Sprites,\"{br}and still you only buy time...",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_035",
@@ -462,10 +493,11 @@
   "size": 46,
   "jp": "{color9}そう・・{br}私はお前たち自身の欲望なのだ・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}Yes...{br}I am your very own desire...",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_036",
@@ -475,10 +507,11 @@
   "size": 68,
   "jp": "{color9}ならば、私がお前たちの代わりになっても{br}不自然ではあるまい・・？",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}Then would it be so unnatural{br}for me to take your place...?",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_037",
@@ -488,10 +521,11 @@
   "size": 82,
   "jp": "{color9}この・・「人々の心を粛清しよう」という{br}欲望を持った、巫女族の娘のようにな・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}Just as I did with this shrine maiden,{br}who desired to \"purge the people's hearts\"...",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_038",
@@ -501,10 +535,11 @@
   "size": 32,
   "jp": "{color9}取り込むのは簡単だったぞ！！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color9}Taking her over was child's play!!",
+  "speaker": "Star Distortion"
  },
  {
   "id": "1735143_039",
@@ -514,10 +549,11 @@
   "size": 18,
   "jp": "{color6}フフフフ・・・",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}Heh heh heh heh...",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_040",
@@ -527,10 +563,11 @@
   "size": 52,
   "jp": "{color6}お前たちさえ去ねば{br}この世界は浄化される・・・！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}If only you would perish,{br}this world would be purified...!",
+  "speaker": "Mikoto"
  },
  {
   "id": "1735143_041",
@@ -540,9 +577,10 @@
   "size": 34,
   "jp": "{color6}{scale3}さあ！{br}天罰を受けなさい！！",
   "max": null,
-  "box": "story_ch07",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color6}{scale3}Now!{br}Receive the punishment of heaven!!",
+  "speaker": "Mikoto"
  }
 ]

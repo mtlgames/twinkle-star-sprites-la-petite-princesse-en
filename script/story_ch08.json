@@ -59,10 +59,11 @@
   "size": 14,
   "jp": "{scale5}うわぁぁ～",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale5}Waaaaaah!",
+  "speaker": "Time"
  },
  {
   "id": "1735914_005",
@@ -72,10 +73,11 @@
   "size": 26,
   "jp": "{scale3}落ちるるるるるる～！！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}I'm falling-ing-ing-ing!!",
+  "speaker": "Time"
  },
  {
   "id": "1735914_006",
@@ -85,10 +87,11 @@
   "size": 16,
   "jp": "{color3}{scale5}あぎゃあ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}{scale5}OOF!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735914_007",
@@ -98,10 +101,11 @@
   "size": 14,
   "jp": "あいたたたた",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Owowowow...",
+  "speaker": "Time"
  },
  {
   "id": "1735914_008",
@@ -111,10 +115,11 @@
   "size": 56,
   "jp": "{color3}だいたいタイムは{br}ホウキに乗るのがヘタすぎるんだよ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}This is 'cause you stink{br}at riding a broom, Time!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735914_009",
@@ -124,10 +129,11 @@
   "size": 20,
   "jp": "{color3}早くどいてくれ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Now get off me already!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735914_010",
@@ -137,10 +143,11 @@
   "size": 12,
   "jp": "ごめんね～",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Sorryyy!",
+  "speaker": "Time"
  },
  {
   "id": "1735914_011",
@@ -150,10 +157,11 @@
   "size": 38,
   "jp": "{color7}リータム！{br}患者が落ちてきたのだ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}Ritam!{br}A patient fell from the sky, yessiree!",
+  "speaker": "Merry"
  },
  {
   "id": "1735914_012",
@@ -163,10 +171,11 @@
   "size": 40,
   "jp": "{color2}あらあら・・お嬢さん{br}大丈夫ですか？",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Oh my... Are you{br}all right, young lady?",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_013",
@@ -176,10 +185,11 @@
   "size": 50,
   "jp": "{color2}痛いの痛いの飛んでいけ～{br}どこかにとんでいけ～",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Pain, pain, go away!{br}Fly off somewhere far away!",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_014",
@@ -189,10 +199,11 @@
   "size": 44,
   "jp": "あれ？ 痛くなくなったよ？{br}{scale3}ありがとう！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Huh? It doesn't hurt anymore!{br}{scale3}Thank you!",
+  "speaker": "Time"
  },
  {
   "id": "1735914_015",
@@ -202,10 +213,11 @@
   "size": 32,
   "jp": "{color7}{scale3}痛いの、ここに落ちるのだ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale3}And the pain lands here, yessiree!",
+  "speaker": "Merry"
  },
  {
   "id": "1735914_016",
@@ -215,10 +227,11 @@
   "size": 40,
   "jp": "{color3}{scale3}あいたたたた！！{br}倍痛くなった！！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}{scale3}OWOWOWOW!!{br}Now it hurts twice as much!!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735914_017",
@@ -228,10 +241,11 @@
   "size": 32,
   "jp": "{color3}{scale3}なにしやがんだコノヤロウ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}{scale3}What the heck'd you do that for!?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735914_018",
@@ -241,10 +255,11 @@
   "size": 24,
   "jp": "{color7}{scale3}わはは、許すのだ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}{scale3}Wahaha! You gotta forgive me!",
+  "speaker": "Merry"
  },
  {
   "id": "1735914_019",
@@ -254,10 +269,11 @@
   "size": 58,
   "jp": "{color2}わたしたちは{br}ナースの国アンフェアミ族のリータムと・・",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}We are from the land of nurses,{br}home of the Anfermi. I am Ritam, and...",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_020",
@@ -267,10 +283,11 @@
   "size": 20,
   "jp": "{color7}メーリィなのだ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}I'm Merry, yessiree!",
+  "speaker": "Merry"
  },
  {
   "id": "1735914_021",
@@ -280,10 +297,11 @@
   "size": 74,
   "jp": "{color7}ティンクルスターを見つけて・・{br}研究、カイボーするために旅してるのだ！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}We're on a journey to find{br}the Twinkle Star... and study it,{br}and DISSECT it, yessiree!",
+  "speaker": "Merry"
  },
  {
   "id": "1735914_022",
@@ -293,10 +311,11 @@
   "size": 24,
   "jp": "{scale3}看護師さんなんだね！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}Oh, you're nurses!",
+  "speaker": "Time"
  },
  {
   "id": "1735914_023",
@@ -306,10 +325,11 @@
   "size": 38,
   "jp": "{color3}{scale3}いてて・・{scale0}ひでぇナースだよ・・",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}{scale3}Owww...{scale0} Some nurse you are...",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1735914_024",
@@ -319,10 +339,11 @@
   "size": 24,
   "jp": "{color2}ごめんなさいね・・{br}",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}I am so sorry...",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_025",
@@ -332,10 +353,11 @@
   "size": 50,
   "jp": "{color2}メーリィは腕はいいんだけど{br}ちょっと乱暴な・・",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Merry's very good at her job,{br}but she can be a little rough...",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_026",
@@ -345,10 +367,11 @@
   "size": 16,
   "jp": "{color2}・・あらら？",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}...Oh my?",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_027",
@@ -358,10 +381,11 @@
   "size": 6,
   "jp": "{scale3}？",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}?",
+  "speaker": "Time"
  },
  {
   "id": "1735914_028",
@@ -371,10 +395,11 @@
   "size": 46,
   "jp": "{color2}あなた・・{br}変わった尻尾してるのねぇ・・？",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}My, my...{br}What an unusual tail you have...?",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_029",
@@ -384,10 +409,11 @@
   "size": 52,
   "jp": "{color2}ちょっとぉ・・{br}しらべさせてくれませぇ～～ん？？",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Would you miiind...{br}if I examined it just a teensy biiit??",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_030",
@@ -397,10 +423,11 @@
   "size": 30,
   "jp": "{scale3}うわ～！切らないでぇ～！！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale3}Waaah! Don't cut it off!!",
+  "speaker": "Time"
  },
  {
   "id": "1735914_031",
@@ -410,10 +437,11 @@
   "size": 50,
   "jp": "{color2}{scale3}切らせてぇ～～！！{br}痛くしないからぁ～ん！！",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}Let me cuuut iiit!!{br}It won't hurt a biiit!!",
+  "speaker": "Ritam"
  },
  {
   "id": "1735914_032",
@@ -423,9 +451,10 @@
   "size": 52,
   "jp": "{color7}また、リータムの“ビョーキ”が{br}始まったのだ・・",
   "max": null,
-  "box": "story_ch08",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}There goes Ritam's{br}\"sickness\" again, yessiree...",
+  "speaker": "Merry"
  }
 ]

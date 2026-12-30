@@ -59,10 +59,11 @@
   "size": 24,
   "jp": "{color4}ううぅ・・・・・・{br}",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Uuugh......",
+  "speaker": "Schmidt"
  },
  {
   "id": "1736602_005",
@@ -72,10 +73,11 @@
   "size": 42,
   "jp": "{color4}もう３日も、ランさんに会っていない・・",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}It's been three whole days{br}since I last saw Ran-san...",
+  "speaker": "Schmidt"
  },
  {
   "id": "1736602_006",
@@ -85,10 +87,11 @@
   "size": 20,
   "jp": "{color4}ランさん・・・ ",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Ran-san... ",
+  "speaker": "Schmidt"
  },
  {
   "id": "1736602_007",
@@ -98,10 +101,11 @@
   "size": 40,
   "jp": "ラン？{br}あなたロードランを知ってるの？",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Ran?{br}Do you know Load Ran?",
+  "speaker": "Time"
  },
  {
   "id": "1736602_008",
@@ -111,10 +115,11 @@
   "size": 16,
   "jp": "{color4}キ、キミは？",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}Wh-Who are you?",
+  "speaker": "Schmidt"
  },
  {
   "id": "1736602_009",
@@ -124,10 +129,11 @@
   "size": 68,
   "jp": "{color2}{scale3}あ～ん！シュミットさまぁあああん！{br}やっと見つけましたぁ～！！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}Ohhh! Schmidt-samaaaa!{br}I've finally found youuu!!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_010",
@@ -137,10 +143,11 @@
   "size": 38,
   "jp": "{color4}{scale5}うわあ！{scale3}キ、キミはリィズ君！！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale5}Waaah! {scale3}L-Liz-kun, it's you!!",
+  "speaker": "Schmidt"
  },
  {
   "id": "1736602_011",
@@ -150,10 +157,11 @@
   "size": 66,
   "jp": "{color2}あんなへんちくりんのガキ{scale13}・・いや・・ {br}{scale0}お子様のランや・・",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}That weird little brat{scale13}... I mean...{br}{scale0}that weird little child, Ran...",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_012",
@@ -163,10 +171,11 @@
   "size": 62,
   "jp": "{color2}ワガママなアネ{scale13}キ・・・{scale0}{br}お姉さまなんて、放っておいて！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}And that selfish old ba{scale13}g...{scale0}{br}dear big sister of mine... Forget them!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_013",
@@ -176,10 +185,11 @@
   "size": 62,
   "jp": "{color2}このリアリー・リィズと{br}スゥィートな一日を過ごしましょう！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Come and spend a suh-weet day{br}with me, Really Liz!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_014",
@@ -189,10 +199,11 @@
   "size": 20,
   "jp": "{color2}{scale3}うふふふふふ～",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}Tee hee hee hee hee!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_015",
@@ -202,10 +213,11 @@
   "size": 56,
   "jp": "{color3}なんだ、コイツだってガキじゃねえか{br}なあ？　タイム！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}What, she's just a brat herself!{br}Right, Time?",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1736602_016",
@@ -215,10 +227,11 @@
   "size": 56,
   "jp": "{color4}ぼ・・僕には、ランさんという{br}大事な人がいるんだ～！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}I-I already have someone{br}precious to me, and it's Ran-san!!",
+  "speaker": "Schmidt"
  },
  {
   "id": "1736602_017",
@@ -228,10 +241,11 @@
   "size": 18,
   "jp": "{color4}{scale3}バイナラ～！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color4}{scale3}Toodle-ooo!",
+  "speaker": "Schmidt"
  },
  {
   "id": "1736602_018",
@@ -241,10 +255,11 @@
   "size": 52,
   "jp": "{color2}ああ・・・{br}愛しのシュミット様が・・{scale13}うう・・・",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Ohh...{br}My beloved Schmidt-sama...{scale13} *sniff*...",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_019",
@@ -254,10 +269,11 @@
   "size": 32,
   "jp": "{color7}また逃してしまいましたわね！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}You let him get away again!",
+  "speaker": "Liz's partner"
  },
  {
   "id": "1736602_020",
@@ -267,10 +283,11 @@
   "size": 46,
   "jp": "ねえねえ、あなたさっき{br}ランって言ったよね？",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Say, just now you{br}said \"Ran,\" didn't you?",
+  "speaker": "Time"
  },
  {
   "id": "1736602_021",
@@ -280,10 +297,11 @@
   "size": 28,
   "jp": "{color2}・・・・・・キサマ・・・",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}......You...",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_022",
@@ -293,10 +311,11 @@
   "size": 40,
   "jp": "{color2}{scale3}人の恋路を邪魔しくさってえぇぇ！！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}You messed with my looove liiife!!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_023",
@@ -306,10 +325,11 @@
   "size": 72,
   "jp": "{color2}{scale1}もう少しで、シュミット様が！{br}その気になってくれそうだったのに！！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale1}Schmidt-sama was THIS close!{br}He was just about to come around!!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_024",
@@ -319,10 +339,11 @@
   "size": 26,
   "jp": "{color2}{scale5}おのれええええ！！！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale5}CURSE YOUUUUUUU!!!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_025",
@@ -332,10 +353,11 @@
   "size": 34,
   "jp": "{scale5}わぁー！{br}性格が変わったぁ！！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale5}Whoa!{br}Her whole personality changed!!",
+  "speaker": "Time"
  },
  {
   "id": "1736602_026",
@@ -345,10 +367,11 @@
   "size": 46,
   "jp": "{color2}{scale3}こーの憎たらしい{br}ロードランめええええ！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}You rotten little...{br}LOAD RAN, YOU'RE DEAAAAD!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_027",
@@ -358,10 +381,11 @@
   "size": 48,
   "jp": "{color3}おいおい！！{br}なんか人違いじゃないのか？？？",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color3}Hey, hey!!{br}I think you've got the wrong girl!!",
+  "speaker": "Pound Dog"
  },
  {
   "id": "1736602_028",
@@ -371,10 +395,11 @@
   "size": 34,
   "jp": "{color7}リィズ、よく見てごらんなさいな",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color7}Liz, do take a good look.",
+  "speaker": "Liz's partner"
  },
  {
   "id": "1736602_029",
@@ -384,10 +409,11 @@
   "size": 14,
   "jp": "{color2}{scale3}・・・？",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}...?",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_030",
@@ -397,10 +423,11 @@
   "size": 20,
   "jp": "{color2}アラ・・人違い？",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}Oh... wrong person?",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_031",
@@ -410,10 +437,11 @@
   "size": 46,
   "jp": "{color2}私ったらはしたない{br}ごめんなさい、おほほほ",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}How unladylike of me!{br}Do forgive me, ohohoho!",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_032",
@@ -423,10 +451,11 @@
   "size": 6,
   "jp": "ほっ",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "Phew.",
+  "speaker": "Time"
  },
  {
   "id": "1736602_033",
@@ -436,10 +465,11 @@
   "size": 14,
   "jp": "{color2}でも・・・",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}But...",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_034",
@@ -449,10 +479,11 @@
   "size": 38,
   "jp": "{color2}{scale3}人の恋路を邪魔した罪は別じゃい！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{color2}{scale3}Messin' with my love life{br}is another matter, ya hear!?",
+  "speaker": "Really Liz"
  },
  {
   "id": "1736602_035",
@@ -462,9 +493,10 @@
   "size": 26,
   "jp": "{scale5}びえええええええ～！！",
   "max": null,
-  "box": "story_ch09",
-  "status": "todo",
+  "box": "speech",
+  "status": "done",
   "notes": "",
-  "en": ""
+  "en": "{scale5}Waaaaaaaaaah!!",
+  "speaker": "Time"
  }
 ]
