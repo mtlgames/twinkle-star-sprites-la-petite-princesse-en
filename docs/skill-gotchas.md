@@ -4,4 +4,5 @@ One line each: the reference file it belongs in, then the fact.
 
 - `emulator-qa.md`: PCSX2 QA fork qa-2 exited 1 once with an empty `log.txt`, after frame 2244 (opening movie) of a run that had formatted the card and created a save; two 3,700-frame runs through the same movie without a save were clean. Not reproduced; repeat a failed run once before looking for a game bug.
 - `platform-ps2.md`: `emu.py`'s fresh memory card is unformatted for this game: creating save data asks to format first, with the cursor on No (Left, then Circle).
+- `setup.md`: `doctor.py`'s `rom_sha1` reads the whole dump with `read_bytes()`, so a 3.7 GB DVD image fails with `MemoryError` when RAM is short. Skill not changed; `tools/doctor_check.py` swaps in the streaming hash of `tools/check_rom.py`. Fix there: `hashlib.file_digest`.
 - `setup.md`: emulator slots are shared by every project on the machine (`waiting for a free emulator slot`), so a run's wall time says little about the game.
