@@ -2,6 +2,9 @@
 
 One line each: the reference file it belongs in, then the fact.
 
+- `pipeline.md` §Extract: a printable-only scan skipped eight SLPS-25534 lobby descriptions beginning with 0B 32 37. Check nonprinting prefixes and pointer targets, including references to empty strings inside apparent padding.
+- `platform-ps2.md`: in PSMT4 texture uploads, palette patterns can decode as printable CP932 kana runs. Check hits against the GS IMAGE tag's NLOOP qword count before treating them as script.
+
 - `pipeline.md` §Identity: a greedy longest match can still have different distances near EOF. For SLPS-25534, retain the original tie choices only within the final incomplete lookahead, checking each against the new match bytes and length.
 
 - `emulator-qa.md`: PCSX2 QA fork qa-2 exited 1 once with an empty `log.txt`, after frame 2244 (opening movie) of a run that had formatted the card and created a save; two 3,700-frame runs through the same movie without a save were clean. Not reproduced; repeat a failed run once before looking for a game bug.

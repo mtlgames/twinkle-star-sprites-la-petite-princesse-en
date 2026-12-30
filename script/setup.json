@@ -1,0 +1,5616 @@
+[
+ {
+  "id": "setup_180368",
+  "offset": 1573736,
+  "size": 80,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n\"PlayStation BB Unit\"がフォーマットされていません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573732
+  ],
+  "copies": {
+   "1641": 3437144,
+   "13196": 3436760
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1803b8",
+  "offset": 1573816,
+  "size": 90,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "コピーが完了するまでメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573724,
+   1573728
+  ],
+  "copies": {
+   "1641": 3437224,
+   "13196": 3436840
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180418",
+  "offset": 1573912,
+  "size": 43,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "コピー元を選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573708
+  ],
+  "copies": {
+   "1641": 3437320,
+   "13196": 3436936
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180448",
+  "offset": 1573960,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "コピー元選択",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573704
+  ],
+  "copies": {
+   "1641": 3437368,
+   "13196": 3436984
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180460",
+  "offset": 1573984,
+  "size": 166,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "メモリーカード(PS2)に保存されている\"あなたのネットワーク設定ファイル\"全体を別のメモリーカード(PS2)にコピーします。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573700
+  ],
+  "copies": {
+   "1641": 3437392,
+   "13196": 3437008
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180508",
+  "offset": 1574152,
+  "size": 223,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "メモリーカード(PS2)に保存されている\"あなたのネットワーク設定ファイル\"全体を別のメモリーカード(PS2)にコピーします。\"PlayStation BB Unit\"からはコピーできません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573692
+  ],
+  "copies": {
+   "1641": 3437560,
+   "13196": 3437176
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1805e8",
+  "offset": 1574376,
+  "size": 93,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "\"PlayStation BB Navigator\"のネットワーク設定を基に自動設定を行います。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573688,
+   1573696
+  ],
+  "copies": {
+   "1641": 3437784,
+   "13196": 3437400
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180648",
+  "offset": 1574472,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "バックアップ",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573684
+  ],
+  "copies": {
+   "1641": 3437880,
+   "13196": 3437496
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180660",
+  "offset": 1574496,
+  "size": 13,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "自動設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573680
+  ],
+  "copies": {
+   "1641": 3437904,
+   "13196": 3437520
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180670",
+  "offset": 1574512,
+  "size": 28,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "オプションメニュー",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573676
+  ],
+  "copies": {
+   "1641": 3437920,
+   "13196": 3437536
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180690",
+  "offset": 1574544,
+  "size": 66,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続テストを開始します。%sボタンを押してくだ",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573664
+  ],
+  "copies": {
+   "1641": 3437952,
+   "13196": 3437568
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1806d8",
+  "offset": 1574616,
+  "size": 25,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続テストの開始",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573660
+  ],
+  "copies": {
+   "1641": 3438024,
+   "13196": 3437640
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1806f8",
+  "offset": 1574648,
+  "size": 31,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続機器の動作モード",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573652
+  ],
+  "copies": {
+   "1641": 3438056,
+   "13196": 3437672
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180718",
+  "offset": 1574680,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DNSサーバー",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573648
+  ],
+  "copies": {
+   "1641": 3438088,
+   "13196": 3437704
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180728",
+  "offset": 1574696,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ダイアル方法",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573644
+  ],
+  "copies": {
+   "1641": 3438104,
+   "13196": 3437720
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180740",
+  "offset": 1574720,
+  "size": 10,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "未設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573636,
+   1573656
+  ],
+  "copies": {
+   "1641": 3438128,
+   "13196": 3437744
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180750",
+  "offset": 1574736,
+  "size": 13,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続機器",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573632
+  ],
+  "copies": {
+   "1641": 3438144,
+   "13196": 3437760
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180760",
+  "offset": 1574752,
+  "size": 70,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続テストを行う接続プロバイダー設定を選択して",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573624
+  ],
+  "copies": {
+   "1641": 3438160,
+   "13196": 3437776
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1807a8",
+  "offset": 1574824,
+  "size": 73,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除する接続プロバイダー設定を選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573616
+  ],
+  "copies": {
+   "1641": 3438232,
+   "13196": 3437848
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1807f8",
+  "offset": 1574904,
+  "size": 70,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認・変更を行う接続プロバイダー設定を選択して",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573608
+  ],
+  "copies": {
+   "1641": 3438312,
+   "13196": 3437928
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180840",
+  "offset": 1574976,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定の選択",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573604
+  ],
+  "copies": {
+   "1641": 3438384,
+   "13196": 3438000
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180850",
+  "offset": 1574992,
+  "size": 57,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "よろしければ%sボタンを押してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573600
+  ],
+  "copies": {
+   "1641": 3438400,
+   "13196": 3438016
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180890",
+  "offset": 1575056,
+  "size": 37,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "以下の設定で保存します。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573596
+  ],
+  "copies": {
+   "1641": 3438464,
+   "13196": 3438080
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1808b8",
+  "offset": 1575096,
+  "size": 25,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定の確認と保存",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573592
+  ],
+  "copies": {
+   "1641": 3438504,
+   "13196": 3438120
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1808d8",
+  "offset": 1575128,
+  "size": 25,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "デフォルトルータ",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573576
+  ],
+  "copies": {
+   "1641": 3438536,
+   "13196": 3438152
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1808f8",
+  "offset": 1575160,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ネットマスク",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573572
+  ],
+  "copies": {
+   "1641": 3438568,
+   "13196": 3438184
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180910",
+  "offset": 1575184,
+  "size": 15,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "IPアドレス",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573568
+  ],
+  "copies": {
+   "1641": 3438592,
+   "13196": 3438208
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180920",
+  "offset": 1575200,
+  "size": 46,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "以下の項目を入力してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573560
+  ],
+  "copies": {
+   "1641": 3438608,
+   "13196": 3438224
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180950",
+  "offset": 1575248,
+  "size": 24,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "IPアドレスの入力",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573556
+  ],
+  "copies": {
+   "1641": 3438656,
+   "13196": 3438272
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180968",
+  "offset": 1575272,
+  "size": 53,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DHCP自動取得の詳細設定を終了します。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573544
+  ],
+  "copies": {
+   "1641": 3438680,
+   "13196": 3438296
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1809a0",
+  "offset": 1575328,
+  "size": 20,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DHCP用ホスト名",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573532
+  ],
+  "copies": {
+   "1641": 3438736,
+   "13196": 3438352
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1809b8",
+  "offset": 1575352,
+  "size": 50,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DHCP用ホスト名を入力してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573524
+  ],
+  "copies": {
+   "1641": 3438760,
+   "13196": 3438376
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1809f0",
+  "offset": 1575408,
+  "size": 13,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定する",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573508
+  ],
+  "copies": {
+   "1641": 3438816,
+   "13196": 3438432
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180a00",
+  "offset": 1575424,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定しない",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573504
+  ],
+  "copies": {
+   "1641": 3438832,
+   "13196": 3438448
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180a10",
+  "offset": 1575440,
+  "size": 44,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DHCP用ホスト名を設定しますか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573496
+  ],
+  "copies": {
+   "1641": 3438848,
+   "13196": 3438464
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180a40",
+  "offset": 1575488,
+  "size": 32,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DHCP自動取得の詳細設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573492,
+   1573520,
+   1573540
+  ],
+  "copies": {
+   "1641": 3438896,
+   "13196": 3438512
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180a60",
+  "offset": 1575520,
+  "size": 125,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DHCP用ホスト名は現在\"\n%s\n\"と設定されています。変更する場合は詳細設定を行ってください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573488
+  ],
+  "copies": {
+   "1641": 3438928,
+   "13196": 3438544
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180ae0",
+  "offset": 1575648,
+  "size": 87,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "IPアドレスを手動で指定する場合はこちらを選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573484
+  ],
+  "copies": {
+   "1641": 3439056,
+   "13196": 3438672
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180b38",
+  "offset": 1575736,
+  "size": 83,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DHCP用ホスト名を設定する場合は詳細設定を行ってください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573480
+  ],
+  "copies": {
+   "1641": 3439144,
+   "13196": 3438760
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180b90",
+  "offset": 1575824,
+  "size": 64,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "IPアドレスを自動設定しますか？（DHCPを使用）",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573464
+  ],
+  "copies": {
+   "1641": 3439232,
+   "13196": 3438848
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180bd0",
+  "offset": 1575888,
+  "size": 30,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "IPアドレスの自動設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573460
+  ],
+  "copies": {
+   "1641": 3439296,
+   "13196": 3438912
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180bf0",
+  "offset": 1575920,
+  "size": 215,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ユーザーIDの設定が不要な接続プロバイダーや、ルータを使用する場合（ルータ側にユーザーIDやパスワードを設定する場合）は、こちらを選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573456
+  ],
+  "copies": {
+   "1641": 3439328,
+   "13196": 3438944
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180cc8",
+  "offset": 1576136,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "必要ではない",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573448
+  ],
+  "copies": {
+   "1641": 3439544,
+   "13196": 3439160
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180ce0",
+  "offset": 1576160,
+  "size": 51,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "必要なタイプですか？（PPPoEを使用）",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573440
+  ],
+  "copies": {
+   "1641": 3439568,
+   "13196": 3439184
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180d18",
+  "offset": 1576216,
+  "size": 66,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続プロバイダーは、ユーザーIDとパスワードが",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573436
+  ],
+  "copies": {
+   "1641": 3439624,
+   "13196": 3439240
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180d60",
+  "offset": 1576288,
+  "size": 21,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "PPPoEの使用確認",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573432
+  ],
+  "copies": {
+   "1641": 3439696,
+   "13196": 3439312
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180d78",
+  "offset": 1576312,
+  "size": 15,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "せってい%s",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573428
+  ],
+  "copies": {
+   "1641": 3439720,
+   "13196": 3439336
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180d88",
+  "offset": 1576328,
+  "size": 18,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "%sのせってい",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573424
+  ],
+  "copies": {
+   "1641": 3439736,
+   "13196": 3439352
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180da0",
+  "offset": 1576352,
+  "size": 10,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定名",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573416
+  ],
+  "copies": {
+   "1641": 3439760,
+   "13196": 3439376
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180db0",
+  "offset": 1576368,
+  "size": 67,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定名を変更したい場合は、ここで編集してくだ",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573408
+  ],
+  "copies": {
+   "1641": 3439776,
+   "13196": 3439392
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180df8",
+  "offset": 1576440,
+  "size": 10,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "さい。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573404,
+   1573412,
+   1573668
+  ],
+  "copies": {
+   "1641": 3439848,
+   "13196": 3439464
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180e08",
+  "offset": 1576456,
+  "size": 70,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "作成した接続プロバイダー設定に名前をつけてくだ",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573400
+  ],
+  "copies": {
+   "1641": 3439864,
+   "13196": 3439480
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180e50",
+  "offset": 1576528,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定名の入力",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573396
+  ],
+  "copies": {
+   "1641": 3439936,
+   "13196": 3439552
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180e68",
+  "offset": 1576552,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "セカンダリDNS",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573384
+  ],
+  "copies": {
+   "1641": 3439960,
+   "13196": 3439576
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180e80",
+  "offset": 1576576,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "プライマリDNS",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573380
+  ],
+  "copies": {
+   "1641": 3439984,
+   "13196": 3439600
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180e98",
+  "offset": 1576600,
+  "size": 58,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DNSサーバーアドレスを入力してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573372
+  ],
+  "copies": {
+   "1641": 3440008,
+   "13196": 3439624
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180ed8",
+  "offset": 1576664,
+  "size": 37,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DNSサーバーアドレスの入力",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573368
+  ],
+  "copies": {
+   "1641": 3440072,
+   "13196": 3439688
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180f00",
+  "offset": 1576704,
+  "size": 100,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DNSサーバーアドレスを手動で指定する場合はこちらを選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573364
+  ],
+  "copies": {
+   "1641": 3440112,
+   "13196": 3439728
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180f68",
+  "offset": 1576808,
+  "size": 109,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DNSサーバーアドレスを特に指定されていない場合はこちらを選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573360
+  ],
+  "copies": {
+   "1641": 3440216,
+   "13196": 3439832
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180fd8",
+  "offset": 1576920,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "自動設定しない",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573356,
+   1573476
+  ],
+  "copies": {
+   "1641": 3440328,
+   "13196": 3439944
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_180ff0",
+  "offset": 1576944,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "自動設定する",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573352,
+   1573472
+  ],
+  "copies": {
+   "1641": 3440352,
+   "13196": 3439968
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181008",
+  "offset": 1576968,
+  "size": 52,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "通常は自動設定を選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573348,
+   1573468
+  ],
+  "copies": {
+   "1641": 3440376,
+   "13196": 3439992
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181040",
+  "offset": 1577024,
+  "size": 46,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DNSサーバーを自動設定しますか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573344
+  ],
+  "copies": {
+   "1641": 3440432,
+   "13196": 3440048
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181070",
+  "offset": 1577072,
+  "size": 31,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "DNSサーバーの自動設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573340
+  ],
+  "copies": {
+   "1641": 3440480,
+   "13196": 3440096
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181090",
+  "offset": 1577104,
+  "size": 66,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "例として 03-XXXX-XXXX のように入力してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573328,
+   1573332,
+   1573336
+  ],
+  "copies": {
+   "1641": 3440512,
+   "13196": 3440128
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1810d8",
+  "offset": 1577176,
+  "size": 23,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続先電話番号3",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573324
+  ],
+  "copies": {
+   "1641": 3440584,
+   "13196": 3440200
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1810f0",
+  "offset": 1577200,
+  "size": 23,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続先電話番号2",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573320
+  ],
+  "copies": {
+   "1641": 3440608,
+   "13196": 3440224
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181108",
+  "offset": 1577224,
+  "size": 23,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続先電話番号1",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573316
+  ],
+  "copies": {
+   "1641": 3440632,
+   "13196": 3440248
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181120",
+  "offset": 1577248,
+  "size": 56,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "さい。電話番号は3つまで設定可能です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573312
+  ],
+  "copies": {
+   "1641": 3440656,
+   "13196": 3440272
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181158",
+  "offset": 1577304,
+  "size": 70,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続プロバイダーの接続先電話番号を入力してくだ",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573308
+  ],
+  "copies": {
+   "1641": 3440712,
+   "13196": 3440328
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1811a0",
+  "offset": 1577376,
+  "size": 31,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続先電話番号の入力",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573304
+  ],
+  "copies": {
+   "1641": 3440784,
+   "13196": 3440400
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1811c0",
+  "offset": 1577408,
+  "size": 78,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "入力したパスワードは、画面上では\"＊\"で表示されます。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573300
+  ],
+  "copies": {
+   "1641": 3440816,
+   "13196": 3440432
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181210",
+  "offset": 1577488,
+  "size": 139,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ユーザーIDは接続プロバイダーによってはアクセスIDやログインIDなど、呼び方が違う場合があります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573296
+  ],
+  "copies": {
+   "1641": 3440896,
+   "13196": 3440512
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1812a0",
+  "offset": 1577632,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "パスワード",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573292
+  ],
+  "copies": {
+   "1641": 3441040,
+   "13196": 3440656
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1812b0",
+  "offset": 1577648,
+  "size": 15,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ユーザーID",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573288
+  ],
+  "copies": {
+   "1641": 3441056,
+   "13196": 3440672
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1812c0",
+  "offset": 1577664,
+  "size": 28,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "入力してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573284
+  ],
+  "copies": {
+   "1641": 3441072,
+   "13196": 3440688
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1812e0",
+  "offset": 1577696,
+  "size": 66,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続プロバイダーの、ユーザーIDとパスワードを",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573280
+  ],
+  "copies": {
+   "1641": 3441104,
+   "13196": 3440720
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181328",
+  "offset": 1577768,
+  "size": 24,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ユーザーIDの入力",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573276
+  ],
+  "copies": {
+   "1641": 3441176,
+   "13196": 3440792
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181340",
+  "offset": 1577792,
+  "size": 39,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "%sボタンを押してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573268,
+   1573548
+  ],
+  "copies": {
+   "1641": 3441200,
+   "13196": 3440816
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181368",
+  "offset": 1577832,
+  "size": 49,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続機器の詳細設定を終了します。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573264
+  ],
+  "copies": {
+   "1641": 3441240,
+   "13196": 3440856
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1813a0",
+  "offset": 1577888,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "MACアドレス",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573256
+  ],
+  "copies": {
+   "1641": 3441296,
+   "13196": 3440912
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1813b0",
+  "offset": 1577904,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "100BaseTX Full-Duplex",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573232
+  ],
+  "copies": {
+   "1641": 3441312,
+   "13196": 3440928
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1813c8",
+  "offset": 1577928,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "100BaseTX Half-Duplex",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573228
+  ],
+  "copies": {
+   "1641": 3441336,
+   "13196": 3440952
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1813e0",
+  "offset": 1577952,
+  "size": 20,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "10BaseT Full-Duplex",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573224
+  ],
+  "copies": {
+   "1641": 3441360,
+   "13196": 3440976
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1813f8",
+  "offset": 1577976,
+  "size": 20,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "10BaseT Half-Duplex",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573220
+  ],
+  "copies": {
+   "1641": 3441384,
+   "13196": 3441000
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181410",
+  "offset": 1578000,
+  "size": 13,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "自動認識",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573216
+  ],
+  "copies": {
+   "1641": 3441408,
+   "13196": 3441024
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181420",
+  "offset": 1578016,
+  "size": 67,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ください。通常は自動認識を選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573212
+  ],
+  "copies": {
+   "1641": 3441424,
+   "13196": 3441040
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181468",
+  "offset": 1578088,
+  "size": 64,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "イーサネット接続機器の動作モードを選択して",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573208
+  ],
+  "copies": {
+   "1641": 3441496,
+   "13196": 3441112
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1814a8",
+  "offset": 1578152,
+  "size": 170,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "回線に接続できなかった時、自動的に切断するまでの時間です。0～90を設定してください。0に設定すると自動切断しません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573200
+  ],
+  "copies": {
+   "1641": 3441560,
+   "13196": 3441176
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181558",
+  "offset": 1578328,
+  "size": 145,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "オフィスなどで、外線に電話するために特別な番号を押すことが必要な場合は、ここで指定してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573196
+  ],
+  "copies": {
+   "1641": 3441736,
+   "13196": 3441352
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1815f0",
+  "offset": 1578480,
+  "size": 103,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "この設定に関して詳しい知識をお持ちでない方は何も入力しないで下さい。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573192
+  ],
+  "copies": {
+   "1641": 3441888,
+   "13196": 3441504
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181658",
+  "offset": 1578584,
+  "size": 25,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "回線切断(単位:分)",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573188
+  ],
+  "copies": {
+   "1641": 3441992,
+   "13196": 3441608
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181678",
+  "offset": 1578616,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "外線発信番号",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573184
+  ],
+  "copies": {
+   "1641": 3442024,
+   "13196": 3441640
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181690",
+  "offset": 1578640,
+  "size": 21,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "追加ATコマンド",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573180
+  ],
+  "copies": {
+   "1641": 3442048,
+   "13196": 3441664
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1816a8",
+  "offset": 1578664,
+  "size": 70,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ください。通常は、詳細設定の必要はありません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573176
+  ],
+  "copies": {
+   "1641": 3442072,
+   "13196": 3441688
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1816f0",
+  "offset": 1578736,
+  "size": 67,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定の必要の無い場合は、方向キーの右を押して",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573172
+  ],
+  "copies": {
+   "1641": 3442144,
+   "13196": 3441760
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181738",
+  "offset": 1578808,
+  "size": 87,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ダイアル時に\"カチカチカチ\"と音がする場合はパルス回線です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573164
+  ],
+  "copies": {
+   "1641": 3442216,
+   "13196": 3441832
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181790",
+  "offset": 1578896,
+  "size": 78,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ダイアル時に\"ピポパ\"と音がする場合はトーン回線です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573160
+  ],
+  "copies": {
+   "1641": 3442304,
+   "13196": 3441920
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1817e0",
+  "offset": 1578976,
+  "size": 10,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "パルス",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573156
+  ],
+  "copies": {
+   "1641": 3442384,
+   "13196": 3442000
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1817f0",
+  "offset": 1578992,
+  "size": 10,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "トーン",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573152
+  ],
+  "copies": {
+   "1641": 3442400,
+   "13196": 3442016
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181800",
+  "offset": 1579008,
+  "size": 64,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続機器の動作モード（ダイアル方法）を設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573144
+  ],
+  "copies": {
+   "1641": 3442416,
+   "13196": 3442032
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181840",
+  "offset": 1579072,
+  "size": 28,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続機器の詳細設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573140,
+   1573168,
+   1573204,
+   1573260
+  ],
+  "copies": {
+   "1641": 3442480,
+   "13196": 3442096
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181860",
+  "offset": 1579104,
+  "size": 79,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "この機器は対応していないか、現在接続されていません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573136
+  ],
+  "copies": {
+   "1641": 3442512,
+   "13196": 3442128
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1818b0",
+  "offset": 1579184,
+  "size": 43,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続機器を選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573128
+  ],
+  "copies": {
+   "1641": 3442592,
+   "13196": 3442208
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1818e0",
+  "offset": 1579232,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続機器の設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573124
+  ],
+  "copies": {
+   "1641": 3442640,
+   "13196": 3442256
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1818f8",
+  "offset": 1579256,
+  "size": 49,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "の右で次の画面に進んでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573108
+  ],
+  "copies": {
+   "1641": 3442664,
+   "13196": 3442280
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181930",
+  "offset": 1579312,
+  "size": 67,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "画面の指示に従って選択や入力を行い、方向キー",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573104
+  ],
+  "copies": {
+   "1641": 3442720,
+   "13196": 3442336
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181978",
+  "offset": 1579384,
+  "size": 55,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ここから設定ガイドモードに入ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573100
+  ],
+  "copies": {
+   "1641": 3442792,
+   "13196": 3442408
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1819b0",
+  "offset": 1579440,
+  "size": 34,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定ガイドモード入り口",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573096
+  ],
+  "copies": {
+   "1641": 3442848,
+   "13196": 3442464
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1819d8",
+  "offset": 1579480,
+  "size": 96,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続テストが完了するまでメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573092
+  ],
+  "copies": {
+   "1641": 3442888,
+   "13196": 3442504
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181a38",
+  "offset": 1579576,
+  "size": 87,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除が完了するまでメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573088
+  ],
+  "copies": {
+   "1641": 3442984,
+   "13196": 3442600
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181a90",
+  "offset": 1579664,
+  "size": 87,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定が完了するまでメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573072,
+   1573076,
+   1573084
+  ],
+  "copies": {
+   "1641": 3443072,
+   "13196": 3442688
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181ae8",
+  "offset": 1579752,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "\"PlayStation BB Unit\"",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573068
+  ],
+  "copies": {
+   "1641": 3443160,
+   "13196": 3442776
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181b00",
+  "offset": 1579776,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "MEMORY CARD差込口2",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573064,
+   1573720
+  ],
+  "copies": {
+   "1641": 3443184,
+   "13196": 3442800
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181b18",
+  "offset": 1579800,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "MEMORY CARD差込口1",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573060,
+   1573716
+  ],
+  "copies": {
+   "1641": 3443208,
+   "13196": 3442824
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181b30",
+  "offset": 1579824,
+  "size": 67,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "テストする接続プロバイダー設定の読込先を選択",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573052
+  ],
+  "copies": {
+   "1641": 3443232,
+   "13196": 3442848
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181b78",
+  "offset": 1579896,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573048,
+   1573612,
+   1573628
+  ],
+  "copies": {
+   "1641": 3443304,
+   "13196": 3442920
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181b88",
+  "offset": 1579912,
+  "size": 70,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除する接続プロバイダー設定の読込先を選択して",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573044
+  ],
+  "copies": {
+   "1641": 3443320,
+   "13196": 3442936
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181bd0",
+  "offset": 1579984,
+  "size": 28,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573040
+  ],
+  "copies": {
+   "1641": 3443392,
+   "13196": 3443008
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181bf0",
+  "offset": 1580016,
+  "size": 67,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認・変更する接続プロバイダー設定の読込先を",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573036
+  ],
+  "copies": {
+   "1641": 3443424,
+   "13196": 3443040
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181c38",
+  "offset": 1580088,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573032,
+   1573056,
+   1573148
+  ],
+  "copies": {
+   "1641": 3443496,
+   "13196": 3443112
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181c50",
+  "offset": 1580112,
+  "size": 67,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "はじめに、接続プロバイダー設定の保存先を選択",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573028
+  ],
+  "copies": {
+   "1641": 3443520,
+   "13196": 3443136
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181c98",
+  "offset": 1580184,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "読込先選択",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573024
+  ],
+  "copies": {
+   "1641": 3443592,
+   "13196": 3443208
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181ca8",
+  "offset": 1580200,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "保存先選択",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573020
+  ],
+  "copies": {
+   "1641": 3443608,
+   "13196": 3443224
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181cb8",
+  "offset": 1580216,
+  "size": 129,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "メモリーカード(PS2)に保存されている接続プロバイダー設定を使って、接続テストを行います。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573016
+  ],
+  "copies": {
+   "1641": 3443624,
+   "13196": 3443240
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181d40",
+  "offset": 1580352,
+  "size": 108,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "メモリーカード(PS2)に保存されている接続プロバイダー設定の削除を行います。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573012
+  ],
+  "copies": {
+   "1641": 3443760,
+   "13196": 3443376
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181db0",
+  "offset": 1580464,
+  "size": 129,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "メモリーカード(PS2)に保存されている接続プロバイダー設定の、内容の確認や変更を行います。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573008
+  ],
+  "copies": {
+   "1641": 3443872,
+   "13196": 3443488
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181e38",
+  "offset": 1580600,
+  "size": 159,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "メモリーカード(PS2)または\"PlayStation BB Unit\"に保存されている接続プロバイダー設定を使って、接続テストを行います。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573000
+  ],
+  "copies": {
+   "1641": 3444008,
+   "13196": 3443624
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181ed8",
+  "offset": 1580760,
+  "size": 138,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "メモリーカード(PS2)または\"PlayStation BB Unit\"に保存されている接続プロバイダー設定の削除を行います。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572996
+  ],
+  "copies": {
+   "1641": 3444168,
+   "13196": 3443784
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_181f68",
+  "offset": 1580904,
+  "size": 159,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "メモリーカード(PS2)または\"PlayStation BB Unit\"に保存されている接続プロバイダー設定の、内容の確認や変更を行います。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572992
+  ],
+  "copies": {
+   "1641": 3444312,
+   "13196": 3443928
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182008",
+  "offset": 1581064,
+  "size": 157,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "新しい接続プロバイダー設定を作成します。一度も設定を行ったことが無い場合は、まずここを選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572988,
+   1573004
+  ],
+  "copies": {
+   "1641": 3444472,
+   "13196": 3444088
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1820a8",
+  "offset": 1581224,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続テスト",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572984
+  ],
+  "copies": {
+   "1641": 3444632,
+   "13196": 3444248
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1820b8",
+  "offset": 1581240,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定の削除",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572980
+  ],
+  "copies": {
+   "1641": 3444648,
+   "13196": 3444264
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1820c8",
+  "offset": 1581256,
+  "size": 25,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定の確認・変更",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572976
+  ],
+  "copies": {
+   "1641": 3444664,
+   "13196": 3444280
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1820e8",
+  "offset": 1581288,
+  "size": 22,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "新規作成・追加",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572972
+  ],
+  "copies": {
+   "1641": 3444696,
+   "13196": 3444312
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182100",
+  "offset": 1581312,
+  "size": 37,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "ネットワーク設定メニュー",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572968
+  ],
+  "copies": {
+   "1641": 3444720,
+   "13196": 3444336
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182128",
+  "offset": 1581352,
+  "size": 102,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nコピーに失敗しました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572964
+  ],
+  "copies": {
+   "1641": 3444760,
+   "13196": 3444376
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182190",
+  "offset": 1581456,
+  "size": 99,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\nコピーが完了しました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572960
+  ],
+  "copies": {
+   "1641": 3444864,
+   "13196": 3444480
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1821f8",
+  "offset": 1581560,
+  "size": 155,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口2にメモリーカード(PS2)が\n接続されていません。\nメモリーカード(PS2)を接続してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572956
+  ],
+  "copies": {
+   "1641": 3444968,
+   "13196": 3444584
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182298",
+  "offset": 1581720,
+  "size": 155,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口1にメモリーカード(PS2)が\n接続されていません。\nメモリーカード(PS2)を接続してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572952
+  ],
+  "copies": {
+   "1641": 3445128,
+   "13196": 3444744
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182338",
+  "offset": 1581880,
+  "size": 251,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)には\n\"あなたのネットワーク設定ファイル\"が存在します。\nこれを削除しないとコピーできませんが、削除しても\nよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572948
+  ],
+  "copies": {
+   "1641": 3445288,
+   "13196": 3444904
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182438",
+  "offset": 1582136,
+  "size": 251,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)には\n\"あなたのネットワーク設定ファイル\"が存在します。\nこれを削除しないとコピーできませんが、削除しても\nよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572944
+  ],
+  "copies": {
+   "1641": 3445544,
+   "13196": 3445160
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182538",
+  "offset": 1582392,
+  "size": 142,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)には\n\"あなたのネットワーク設定ファイル\"がありません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572940
+  ],
+  "copies": {
+   "1641": 3445800,
+   "13196": 3445416
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1825c8",
+  "offset": 1582536,
+  "size": 142,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口1のメモリーカード(PS2)には\n\"あなたのネットワーク設定ファイル\"がありません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572936
+  ],
+  "copies": {
+   "1641": 3445944,
+   "13196": 3445560
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182658",
+  "offset": 1582680,
+  "size": 278,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "コピー中\nMEMORY CARD差込口2のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"を\nMEMORY CARD差込口1のメモリーカード(PS2)に\nコピー中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572932
+  ],
+  "copies": {
+   "1641": 3446088,
+   "13196": 3445704
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182770",
+  "offset": 1582960,
+  "size": 278,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "コピー中\nMEMORY CARD差込口1のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"を\nMEMORY CARD差込口2のメモリーカード(PS2)に\nコピー中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572928
+  ],
+  "copies": {
+   "1641": 3446368,
+   "13196": 3445984
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182888",
+  "offset": 1583240,
+  "size": 253,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"を\nMEMORY CARD差込口1のメモリーカード(PS2)に\nコピーします。よろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572924
+  ],
+  "copies": {
+   "1641": 3446648,
+   "13196": 3446264
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182988",
+  "offset": 1583496,
+  "size": 253,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"を\nMEMORY CARD差込口2のメモリーカード(PS2)に\nコピーします。よろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572920
+  ],
+  "copies": {
+   "1641": 3446904,
+   "13196": 3446520
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182a88",
+  "offset": 1583752,
+  "size": 172,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\nメモリーカード(PS2)に保存されている\"あなたのネットワ\nーク設定ファイル\"を別のメモリーカード(PS2)にコピーし\nます。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572916
+  ],
+  "copies": {
+   "1641": 3447160,
+   "13196": 3446776
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182b38",
+  "offset": 1583928,
+  "size": 58,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nこのユーザーIDは使用禁止です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572912
+  ],
+  "copies": {
+   "1641": 3447336,
+   "13196": 3446952
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182b78",
+  "offset": 1583992,
+  "size": 132,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nこの設定はAOLの設定なので、AOL対応の設定アプリケー\nション以外では削除できません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572908
+  ],
+  "copies": {
+   "1641": 3447400,
+   "13196": 3447016
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182c00",
+  "offset": 1584128,
+  "size": 132,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nこの設定はAOLの設定なので、AOL対応の設定アプリケー\nション以外では変更できません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572904
+  ],
+  "copies": {
+   "1641": 3447536,
+   "13196": 3447152
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182c88",
+  "offset": 1584264,
+  "size": 105,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n自動設定に失敗しました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572900
+  ],
+  "copies": {
+   "1641": 3447672,
+   "13196": 3447288
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182cf8",
+  "offset": 1584376,
+  "size": 50,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n自動設定に失敗しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572896
+  ],
+  "copies": {
+   "1641": 3447784,
+   "13196": 3447400
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182d30",
+  "offset": 1584432,
+  "size": 86,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n機器設定がいっぱいのため、自動設定は行えません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572892
+  ],
+  "copies": {
+   "1641": 3447840,
+   "13196": 3447456
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182d88",
+  "offset": 1584520,
+  "size": 150,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n\"PlayStation BB Unit\"に保存されている\n\"PlayStation BB Navigator\"のネットワーク設定の\n読込みに失敗しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572888
+  ],
+  "copies": {
+   "1641": 3447928,
+   "13196": 3447544
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182e20",
+  "offset": 1584672,
+  "size": 208,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n\"PlayStation BB Unit\"に保存されている\n\"PlayStation BB Navigator\"のネットワーク設定は\n他の\"PlayStation 2\"本体で作成されたものであるため\n使用できません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572884
+  ],
+  "copies": {
+   "1641": 3448080,
+   "13196": 3447696
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182ef0",
+  "offset": 1584880,
+  "size": 106,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\n設定を行う\n終了する\n更にネットワーク設定の追加や変更を行いますか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572880
+  ],
+  "copies": {
+   "1641": 3448288,
+   "13196": 3447904
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182f60",
+  "offset": 1584992,
+  "size": 146,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n自動設定が完了しました。\n\"あなたのネットワーク設定ファイル\"に\n\"%s\"\nという名前で保存しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572876
+  ],
+  "copies": {
+   "1641": 3448400,
+   "13196": 3448016
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_182ff8",
+  "offset": 1585144,
+  "size": 230,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"の中に\n\"%s\"\nという名前の設定が存在しますが、これを変更してよろし\nいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572872
+  ],
+  "copies": {
+   "1641": 3448552,
+   "13196": 3448168
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1830e0",
+  "offset": 1585376,
+  "size": 190,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n\"PlayStation BB Navigator\"のネットワーク設定は\n\"%s\"\nという名前で\"PlayStation BB Unit\"の\"あなたのネット\nワーク設定ファイル\"に保存されます。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572868
+  ],
+  "copies": {
+   "1641": 3448784,
+   "13196": 3448400
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1831a0",
+  "offset": 1585568,
+  "size": 207,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n\"PlayStation BB Unit\"に\"PlayStation BB Navigator\"\nのネットワーク設定が存在するので、これを基に自動設定\nが可能です。\n自動設定を行いますか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572864
+  ],
+  "copies": {
+   "1641": 3448976,
+   "13196": 3448592
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183270",
+  "offset": 1585776,
+  "size": 125,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n設定ガイドモードを完了しました。\n引き続き、接続テストを行いますか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572860
+  ],
+  "copies": {
+   "1641": 3449184,
+   "13196": 3448800
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1832f0",
+  "offset": 1585904,
+  "size": 253,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n接続プロバイダー設定の変更を行うため、設定ガイドモ\nードに移ります。よろしいですか？\n設定ガイドモードの最後で保存を行わなければ、変更は\n有効になりません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572856
+  ],
+  "copies": {
+   "1641": 3449312,
+   "13196": 3448928
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1833f0",
+  "offset": 1586160,
+  "size": 384,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n接続先電話番号1は必ず設定してください。\n複数の電話番号を設定した場合、接続先電話番号１から順\nにダイアルします。その電話番号でネットワーク接続を試\nみて、回線が混雑していた場合、次の電話番号にダイアル\nし同じユーザーID、パスワードを用いて接続を試みます。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572852
+  ],
+  "copies": {
+   "1641": 3449568,
+   "13196": 3449184
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183570",
+  "offset": 1586544,
+  "size": 166,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n接続プロバイダーの設定を行います。\nあなたの契約されている接続プロバイダーの資料を手元に\n置いてください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572848
+  ],
+  "copies": {
+   "1641": 3449952,
+   "13196": 3449568
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183618",
+  "offset": 1586712,
+  "size": 235,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n『パルス回線（ダイアル中に\"カチカチカチ\"と音がする）\n』の場合は、詳細設定で変更してください。\n接続機器を選んで△ボタンを押すと詳細設定画面に移り\nます。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572844
+  ],
+  "copies": {
+   "1641": 3450120,
+   "13196": 3449736
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183708",
+  "offset": 1586952,
+  "size": 182,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n現在は『トーン回線』に設定されています。よろしい\nですか？\nダイアル中に\"ピポパ\"と音がすればトーン回線です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572840
+  ],
+  "copies": {
+   "1641": 3450360,
+   "13196": 3449976
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1837c0",
+  "offset": 1587136,
+  "size": 107,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n追加ATコマンドが長すぎます。\n不要なコマンドを削除してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572836
+  ],
+  "copies": {
+   "1641": 3450544,
+   "13196": 3450160
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183830",
+  "offset": 1587248,
+  "size": 131,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n入力に誤りがあります。\n0.0.0.0よりも大きく255.255.255.255までの値を\n入力してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572832
+  ],
+  "copies": {
+   "1641": 3450656,
+   "13196": 3450272
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1838b8",
+  "offset": 1587384,
+  "size": 102,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nタイムアウトしました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572828
+  ],
+  "copies": {
+   "1641": 3450792,
+   "13196": 3450408
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183920",
+  "offset": 1587488,
+  "size": 99,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n認証に失敗しました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572824
+  ],
+  "copies": {
+   "1641": 3450896,
+   "13196": 3450512
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183988",
+  "offset": 1587592,
+  "size": 163,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n回線が混雑しています。\nしばらく待ってから再度接続してください。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572820
+  ],
+  "copies": {
+   "1641": 3451000,
+   "13196": 3450616
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183a30",
+  "offset": 1587760,
+  "size": 99,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n接続に失敗しました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572816
+  ],
+  "copies": {
+   "1641": 3451168,
+   "13196": 3450784
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183a98",
+  "offset": 1587864,
+  "size": 50,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n接続テストを中断しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572812
+  ],
+  "copies": {
+   "1641": 3451272,
+   "13196": 3450888
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183ad0",
+  "offset": 1587920,
+  "size": 96,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n接続に成功しました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572808
+  ],
+  "copies": {
+   "1641": 3451328,
+   "13196": 3450944
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183b30",
+  "offset": 1588016,
+  "size": 87,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続中\n回線が混雑しています。\n次の接続先にダイアルします。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572804
+  ],
+  "copies": {
+   "1641": 3451424,
+   "13196": 3451040
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183b88",
+  "offset": 1588104,
+  "size": 125,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続中\n中断\n接続テストを行っています。\nしばらくお待ちください。\n\nダイアルアップ中：%s",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572800
+  ],
+  "copies": {
+   "1641": 3451512,
+   "13196": 3451128
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183c08",
+  "offset": 1588232,
+  "size": 94,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "接続中\n中断\n接続テストを行っています。\nしばらくお待ちください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572796
+  ],
+  "copies": {
+   "1641": 3451640,
+   "13196": 3451256
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183c68",
+  "offset": 1588328,
+  "size": 138,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n接続機器がありません。接続を確認してください。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572792
+  ],
+  "copies": {
+   "1641": 3451736,
+   "13196": 3451352
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183cf8",
+  "offset": 1588472,
+  "size": 65,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572788
+  ],
+  "copies": {
+   "1641": 3451880,
+   "13196": 3451496
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183d40",
+  "offset": 1588544,
+  "size": 128,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nこの\"PlayStation BB Unit\"には有効な\"あなたのネット\nワーク設定ファイル\"がありません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572784
+  ],
+  "copies": {
+   "1641": 3451952,
+   "13196": 3451568
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183dc0",
+  "offset": 1588672,
+  "size": 133,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nこのメモリーカード(PS2)には有効な\"あなたのネット\nワーク設定ファイル\"がありません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572780
+  ],
+  "copies": {
+   "1641": 3452080,
+   "13196": 3451696
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183e48",
+  "offset": 1588808,
+  "size": 219,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nこの\"PlayStation BB Unit\"には有効な\"あなたのネット\nワーク設定ファイル\"がありません。\n別の読込先を選択するか、\"新規作成・追加\"で作成して\nください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572776
+  ],
+  "copies": {
+   "1641": 3452216,
+   "13196": 3451832
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183f28",
+  "offset": 1589032,
+  "size": 187,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nこのメモリーカード(PS2)には有効な\"あなたのネット\nワーク設定ファイル\"がありません。\n\"新規作成・追加\"で作成してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572772
+  ],
+  "copies": {
+   "1641": 3452440,
+   "13196": 3452056
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_183fe8",
+  "offset": 1589224,
+  "size": 224,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nこのメモリーカード(PS2)には有効な\"あなたのネット\nワーク設定ファイル\"がありません。\n別の読込先を選択するか、\"新規作成・追加\"で作成して\nください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572768
+  ],
+  "copies": {
+   "1641": 3452632,
+   "13196": 3452248
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1840c8",
+  "offset": 1589448,
+  "size": 185,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n組み合わせが10個あるため、この接続プロバイダー設定の\n変更はできません。\n\"設定の削除\"で既存の設定を削除してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572764
+  ],
+  "copies": {
+   "1641": 3452856,
+   "13196": 3452472
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184188",
+  "offset": 1589640,
+  "size": 184,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n組み合わせが6個あるため、この接続プロバイダー設定の\n変更はできません。\n\"設定の削除\"で既存の設定を削除してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572760
+  ],
+  "copies": {
+   "1641": 3453048,
+   "13196": 3452664
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184240",
+  "offset": 1589824,
+  "size": 151,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n組み合わせが10個ある場合、追加作成はできません。\n\"設定の削除\"で既存の設定を削除してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572756
+  ],
+  "copies": {
+   "1641": 3453232,
+   "13196": 3452848
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1842d8",
+  "offset": 1589976,
+  "size": 150,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n組み合わせが6個ある場合、追加作成はできません。\n\"設定の削除\"で既存の設定を削除してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572752
+  ],
+  "copies": {
+   "1641": 3453384,
+   "13196": 3453000
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184370",
+  "offset": 1590128,
+  "size": 167,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n接続プロバイダー設定が30個ある場合、追加作成は\nできません。\n\"設定の削除\"で既存の設定を削除してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572748
+  ],
+  "copies": {
+   "1641": 3453536,
+   "13196": 3453152
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184418",
+  "offset": 1590296,
+  "size": 166,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n接続プロバイダー設定が4個ある場合、追加作成は\nできません。\n\"設定の削除\"で既存の設定を削除してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572744
+  ],
+  "copies": {
+   "1641": 3453704,
+   "13196": 3453320
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1844c0",
+  "offset": 1590464,
+  "size": 186,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n接続プロバイダー設定が規定の数を超えているので、\n追加作成はできません。\n\"設定の削除\"で既存の設定を削除してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572740
+  ],
+  "copies": {
+   "1641": 3453872,
+   "13196": 3453488
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184580",
+  "offset": 1590656,
+  "size": 165,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n\"PlayStation BB Unit\"には\n削除に必要な空き容量が不足しています。\n削除を行うには244KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572736
+  ],
+  "copies": {
+   "1641": 3454064,
+   "13196": 3453680
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184628",
+  "offset": 1590824,
+  "size": 193,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)には\n削除に必要な空き容量が不足しています。\n削除を行うには94KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572732
+  ],
+  "copies": {
+   "1641": 3454232,
+   "13196": 3453848
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1846f0",
+  "offset": 1591024,
+  "size": 193,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口1のメモリーカード(PS2)には\n削除に必要な空き容量が不足しています。\n削除を行うには94KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572728
+  ],
+  "copies": {
+   "1641": 3454432,
+   "13196": 3454048
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1847b8",
+  "offset": 1591224,
+  "size": 165,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n\"PlayStation BB Unit\"には\n変更に必要な空き容量が不足しています。\n変更を行うには244KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572724
+  ],
+  "copies": {
+   "1641": 3454632,
+   "13196": 3454248
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184860",
+  "offset": 1591392,
+  "size": 193,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)には\n変更に必要な空き容量が不足しています。\n変更を行うには94KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572720
+  ],
+  "copies": {
+   "1641": 3454800,
+   "13196": 3454416
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184928",
+  "offset": 1591592,
+  "size": 193,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口1のメモリーカード(PS2)には\n変更に必要な空き容量が不足しています。\n変更を行うには94KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572716
+  ],
+  "copies": {
+   "1641": 3455000,
+   "13196": 3454616
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1849f0",
+  "offset": 1591792,
+  "size": 165,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n\"PlayStation BB Unit\"には\n保存に必要な空き容量が不足しています。\n保存を行うには244KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572712
+  ],
+  "copies": {
+   "1641": 3455200,
+   "13196": 3454816
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184a98",
+  "offset": 1591960,
+  "size": 193,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)には\n保存に必要な空き容量が不足しています。\n保存を行うには94KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572708
+  ],
+  "copies": {
+   "1641": 3455368,
+   "13196": 3454984
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184b60",
+  "offset": 1592160,
+  "size": 195,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nMEMORY CARD差込口１のメモリーカード(PS2)には\n保存に必要な空き容量が不足しています。\n保存を行うには94KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572704
+  ],
+  "copies": {
+   "1641": 3455568,
+   "13196": 3455184
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184c28",
+  "offset": 1592360,
+  "size": 153,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n保存に必要な空き容量が不足しています。\nこのデータを保存するには244KB以上の空き容量\nが必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572700
+  ],
+  "copies": {
+   "1641": 3455768,
+   "13196": 3455384
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184cc8",
+  "offset": 1592520,
+  "size": 210,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n\"あなたのネットワーク設定ファイル\"を保存するために\n必要なメモリーカード(PS2)の空き容量が不足しています。\n94KB以上の空き容量が必要です。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572696
+  ],
+  "copies": {
+   "1641": 3455928,
+   "13196": 3455544
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184da0",
+  "offset": 1592736,
+  "size": 76,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n処理中のメモリーカード(PS2)が抜かれました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572692
+  ],
+  "copies": {
+   "1641": 3456144,
+   "13196": 3455760
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184df0",
+  "offset": 1592816,
+  "size": 131,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n処理中のメモリーカード(PS2)が抜かれました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572688
+  ],
+  "copies": {
+   "1641": 3456224,
+   "13196": 3455840
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184e78",
+  "offset": 1592952,
+  "size": 130,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nメモリーカード(PS2)が接続されていません。\nメモリーカード(PS2)を接続してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572684
+  ],
+  "copies": {
+   "1641": 3456360,
+   "13196": 3455976
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184f00",
+  "offset": 1593088,
+  "size": 103,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\nMEMORY CARD差込口１に、別のメモリーカード(PS2)\nを接続してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572680
+  ],
+  "copies": {
+   "1641": 3456496,
+   "13196": 3456112
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184f68",
+  "offset": 1593192,
+  "size": 56,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n別の読込先を選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572676
+  ],
+  "copies": {
+   "1641": 3456600,
+   "13196": 3456216
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184fa0",
+  "offset": 1593248,
+  "size": 56,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n別の保存先を選択してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572672
+  ],
+  "copies": {
+   "1641": 3456656,
+   "13196": 3456272
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_184fd8",
+  "offset": 1593304,
+  "size": 56,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nフォーマットに失敗しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572668
+  ],
+  "copies": {
+   "1641": 3456712,
+   "13196": 3456328
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185010",
+  "offset": 1593360,
+  "size": 82,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\nメモリーカード(PS2)のフォーマットが完了しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572664
+  ],
+  "copies": {
+   "1641": 3456768,
+   "13196": 3456384
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185068",
+  "offset": 1593448,
+  "size": 138,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "フォーマット中\nフォーマット中です。\nMEMORY CARD差込口2のメモリーカード(PS2)を抜か\nないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572660
+  ],
+  "copies": {
+   "1641": 3456856,
+   "13196": 3456472
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1850f8",
+  "offset": 1593592,
+  "size": 138,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "フォーマット中\nフォーマット中です。\nMEMORY CARD差込口1のメモリーカード(PS2)を抜か\nないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572656
+  ],
+  "copies": {
+   "1641": 3457000,
+   "13196": 3456616
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185188",
+  "offset": 1593736,
+  "size": 170,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nする\nしない\nMEMORY CARD差込口2のメモリーカード(PS2)は\nフォーマットされていません。\nフォーマットしてよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572652
+  ],
+  "copies": {
+   "1641": 3457144,
+   "13196": 3456760
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185238",
+  "offset": 1593912,
+  "size": 170,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nする\nしない\nMEMORY CARD差込口1のメモリーカード(PS2)は\nフォーマットされていません。\nフォーマットしてよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572648
+  ],
+  "copies": {
+   "1641": 3457320,
+   "13196": 3456936
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1852e8",
+  "offset": 1594088,
+  "size": 50,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nその設定は存在しません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572644
+  ],
+  "copies": {
+   "1641": 3457496,
+   "13196": 3457112
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185320",
+  "offset": 1594144,
+  "size": 147,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\nすでに同じ名前の接続プロバイダー設定が存在します。\n設定名を異なるものに変更してください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572640
+  ],
+  "copies": {
+   "1641": 3457552,
+   "13196": 3457168
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1853b8",
+  "offset": 1594296,
+  "size": 108,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n接続機器設定がいっぱいのため、\nこの接続機器の設定は行えません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572636
+  ],
+  "copies": {
+   "1641": 3457704,
+   "13196": 3457320
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185428",
+  "offset": 1594408,
+  "size": 44,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n保存に失敗しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572632
+  ],
+  "copies": {
+   "1641": 3457816,
+   "13196": 3457432
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185458",
+  "offset": 1594456,
+  "size": 41,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n保存が完了しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572628
+  ],
+  "copies": {
+   "1641": 3457864,
+   "13196": 3457480
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185488",
+  "offset": 1594504,
+  "size": 117,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "保存中\n\"PlayStation BB Unit\"に保存中です。\n\"PlayStation 2\"本体の電源を切らないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572624
+  ],
+  "copies": {
+   "1641": 3457912,
+   "13196": 3457528
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185500",
+  "offset": 1594624,
+  "size": 143,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "保存中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\n中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572620
+  ],
+  "copies": {
+   "1641": 3458032,
+   "13196": 3457648
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185590",
+  "offset": 1594768,
+  "size": 143,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "保存中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\n中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572616
+  ],
+  "copies": {
+   "1641": 3458176,
+   "13196": 3457792
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185620",
+  "offset": 1594912,
+  "size": 93,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n削除に失敗しました。\nこの接続機器の設定は行えません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572612
+  ],
+  "copies": {
+   "1641": 3458320,
+   "13196": 3457936
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185680",
+  "offset": 1595008,
+  "size": 157,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n削除に失敗しました。\n接続プロバイダー設定に異常があります。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572608
+  ],
+  "copies": {
+   "1641": 3458416,
+   "13196": 3458032
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185720",
+  "offset": 1595168,
+  "size": 44,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nOK\n削除に失敗しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572604
+  ],
+  "copies": {
+   "1641": 3458576,
+   "13196": 3458192
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185750",
+  "offset": 1595216,
+  "size": 102,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n削除が完了しました。\n新しい接続機器の設定が可能になりました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572600
+  ],
+  "copies": {
+   "1641": 3458624,
+   "13196": 3458240
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1857b8",
+  "offset": 1595320,
+  "size": 96,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n削除が完了しました。\nネットワーク設定メニューに戻ります。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572596
+  ],
+  "copies": {
+   "1641": 3458728,
+   "13196": 3458344
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185818",
+  "offset": 1595416,
+  "size": 41,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n削除が完了しました。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572592
+  ],
+  "copies": {
+   "1641": 3458824,
+   "13196": 3458440
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185848",
+  "offset": 1595464,
+  "size": 229,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"の使用できない組み合わせを削除中\nです。\n\"PlayStation 2\"本体の電源を切らないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572588
+  ],
+  "copies": {
+   "1641": 3458872,
+   "13196": 3458488
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185930",
+  "offset": 1595696,
+  "size": 254,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"の使用で\nきない組み合わせを削除中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572584
+  ],
+  "copies": {
+   "1641": 3459104,
+   "13196": 3458720
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185a30",
+  "offset": 1595952,
+  "size": 254,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"の使用で\nきない組み合わせを削除中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572580
+  ],
+  "copies": {
+   "1641": 3459360,
+   "13196": 3458976
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185b30",
+  "offset": 1596208,
+  "size": 160,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\n\"PlayStation BB Unit\"に保存されている接続機器設定\nを削除中です。\n\"PlayStation 2\"本体の電源を切らないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572576
+  ],
+  "copies": {
+   "1641": 3459616,
+   "13196": 3459232
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185bd0",
+  "offset": 1596368,
+  "size": 185,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている接続機器設定を削除中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572572
+  ],
+  "copies": {
+   "1641": 3459776,
+   "13196": 3459392
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185c90",
+  "offset": 1596560,
+  "size": 185,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている接続機器設定を削除中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572568
+  ],
+  "copies": {
+   "1641": 3459968,
+   "13196": 3459584
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185d50",
+  "offset": 1596752,
+  "size": 172,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\n\"PlayStation BB Unit\"に保存されている接続プロバイ\nダー設定を削除中です。\n\"PlayStation 2\"本体の電源を切らないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572564
+  ],
+  "copies": {
+   "1641": 3460160,
+   "13196": 3459776
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185e00",
+  "offset": 1596928,
+  "size": 197,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている接続プロバイダー設定を削除中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572560
+  ],
+  "copies": {
+   "1641": 3460336,
+   "13196": 3459952
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185ec8",
+  "offset": 1597128,
+  "size": 197,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている接続プロバイダー設定を削除中です。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572556
+  ],
+  "copies": {
+   "1641": 3460536,
+   "13196": 3460152
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_185f90",
+  "offset": 1597328,
+  "size": 192,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"を削除中です。\n\"PlayStation 2\"本体の電源を切らないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572552
+  ],
+  "copies": {
+   "1641": 3460736,
+   "13196": 3460352
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186050",
+  "offset": 1597520,
+  "size": 218,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"を削除中\nです。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572548
+  ],
+  "copies": {
+   "1641": 3460928,
+   "13196": 3460544
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186130",
+  "offset": 1597744,
+  "size": 218,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除中\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"を削除中\nです。\nメモリーカード(PS2)を抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572544
+  ],
+  "copies": {
+   "1641": 3461152,
+   "13196": 3460768
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186210",
+  "offset": 1597968,
+  "size": 188,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n接続機器設定がいっぱいです。\n\"%s\"\nこの機器は対応していないか、現在接続されていません。\n削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572540
+  ],
+  "copies": {
+   "1641": 3461376,
+   "13196": 3460992
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1862d0",
+  "offset": 1598160,
+  "size": 173,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n接続機器設定がいっぱいです。\n\"%s\"\nこの接続機器設定は現在使用されていません。\n削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572536
+  ],
+  "copies": {
+   "1641": 3461568,
+   "13196": 3461184
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186380",
+  "offset": 1598336,
+  "size": 94,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\nこの接続プロバイダー設定の削除を実行しますか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572532
+  ],
+  "copies": {
+   "1641": 3461744,
+   "13196": 3461360
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1863e0",
+  "offset": 1598432,
+  "size": 200,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"は完全に削除されます。\n本当に削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572528
+  ],
+  "copies": {
+   "1641": 3461840,
+   "13196": 3461456
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1864a8",
+  "offset": 1598632,
+  "size": 230,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は完全に\n削除されます。\n本当に削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572524
+  ],
+  "copies": {
+   "1641": 3462040,
+   "13196": 3461656
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186590",
+  "offset": 1598864,
+  "size": 230,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は完全に\n削除されます。\n本当に削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572520
+  ],
+  "copies": {
+   "1641": 3462272,
+   "13196": 3461888
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186678",
+  "offset": 1599096,
+  "size": 134,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"は使用できません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572516
+  ],
+  "copies": {
+   "1641": 3462504,
+   "13196": 3462120
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186700",
+  "offset": 1599232,
+  "size": 164,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は使用で\nきません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572512
+  ],
+  "copies": {
+   "1641": 3462640,
+   "13196": 3462256
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_1867a8",
+  "offset": 1599400,
+  "size": 164,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nOK\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は使用で\nきません。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572508
+  ],
+  "copies": {
+   "1641": 3462808,
+   "13196": 3462424
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186850",
+  "offset": 1599568,
+  "size": 240,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"に使用できない組み合わせがあり\nます。\nこの組み合わせを削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572504
+  ],
+  "copies": {
+   "1641": 3462976,
+   "13196": 3462592
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186940",
+  "offset": 1599808,
+  "size": 269,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"に使用で\nきない組み合わせがあります。\nこの組み合わせを削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572500
+  ],
+  "copies": {
+   "1641": 3463216,
+   "13196": 3462832
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186a50",
+  "offset": 1600080,
+  "size": 269,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"に使用で\nきない組み合わせがあります。\nこの組み合わせを削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572496
+  ],
+  "copies": {
+   "1641": 3463488,
+   "13196": 3463104
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186b60",
+  "offset": 1600352,
+  "size": 209,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネット\nワーク設定ファイル\"は壊れているため使用できません。\n削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572492
+  ],
+  "copies": {
+   "1641": 3463760,
+   "13196": 3463376
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186c38",
+  "offset": 1600568,
+  "size": 239,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は壊れて\nいるため使用できません。\n削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572488
+  ],
+  "copies": {
+   "1641": 3463976,
+   "13196": 3463592
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186d28",
+  "offset": 1600808,
+  "size": 239,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に保存\nされている\"あなたのネットワーク設定ファイル\"は壊れて\nいるため使用できません。\n削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572484
+  ],
+  "copies": {
+   "1641": 3464216,
+   "13196": 3463832
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186e18",
+  "offset": 1601048,
+  "size": 255,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\n\"PlayStation BB Unit\"に保存されている\"あなたのネッ\nトワーク設定ファイル\"は他の\"PlayStation 2\"本体で作成\nされたものであるため使用できません。\n削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572480
+  ],
+  "copies": {
+   "1641": 3464456,
+   "13196": 3464072
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_186f18",
+  "offset": 1601304,
+  "size": 285,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口2のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"は\n他の\"PlayStation 2\"本体で作成されたものであるため\n使用できません。\n削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572476
+  ],
+  "copies": {
+   "1641": 3464712,
+   "13196": 3464328
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_187038",
+  "offset": 1601592,
+  "size": 285,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "エラー\nはい\nいいえ\nMEMORY CARD差込口1のメモリーカード(PS2)に\n保存されている\"あなたのネットワーク設定ファイル\"は\n他の\"PlayStation 2\"本体で作成されたものであるため\n使用できません。\n削除してよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572472
+  ],
+  "copies": {
+   "1641": 3465000,
+   "13196": 3464616
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_187158",
+  "offset": 1601880,
+  "size": 202,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\n終了する\n終了しない\n終了してよろしいですか？\nメモリーカード(PS2)を接続している場合、終了中に\nメモリーカード(PS2)は抜かないでください。",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572468
+  ],
+  "copies": {
+   "1641": 3465288,
+   "13196": 3464904
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_187228",
+  "offset": 1602088,
+  "size": 91,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n中断して元の画面に戻ります。よろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572464
+  ],
+  "copies": {
+   "1641": 3465496,
+   "13196": 3465112
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_187288",
+  "offset": 1602184,
+  "size": 116,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "確認\nはい\nいいえ\n中断してネットワーク設定メニューに戻ります。\nよろしいですか？",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572460
+  ],
+  "copies": {
+   "1641": 3465592,
+   "13196": 3465208
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_187300",
+  "offset": 1602304,
+  "size": 16,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "オプション",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572448
+  ],
+  "copies": {
+   "1641": 3465712,
+   "13196": 3465328
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_187310",
+  "offset": 1602320,
+  "size": 19,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "設定内容一覧",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572428,
+   1573640
+  ],
+  "copies": {
+   "1641": 3465728,
+   "13196": 3465344
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_187328",
+  "offset": 1602344,
+  "size": 13,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "詳細設定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572424
+  ],
+  "copies": {
+   "1641": 3465752,
+   "13196": 3465368
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d0d8",
+  "offset": 1691864,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "必要",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1573444
+  ],
+  "copies": {
+   "1641": 3529832,
+   "13196": 3529456
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d0e0",
+  "offset": 1691872,
+  "size": 3,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "×",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572456
+  ],
+  "copies": {
+   "1641": 3529840,
+   "13196": 3529464
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d0e8",
+  "offset": 1691880,
+  "size": 4,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "○",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572452
+  ],
+  "copies": {
+   "1641": 3529848,
+   "13196": 3529472
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d0f0",
+  "offset": 1691888,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "表示",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572444
+  ],
+  "copies": {
+   "1641": 3529856,
+   "13196": 3529480
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d0f8",
+  "offset": 1691896,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "空白",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572440
+  ],
+  "copies": {
+   "1641": 3529864,
+   "13196": 3529488
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d100",
+  "offset": 1691904,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "変換",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572436
+  ],
+  "copies": {
+   "1641": 3529872,
+   "13196": 3529496
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d108",
+  "offset": 1691912,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "次へ",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572432
+  ],
+  "copies": {
+   "1641": 3529880,
+   "13196": 3529504
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d110",
+  "offset": 1691920,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "削除",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572420
+  ],
+  "copies": {
+   "1641": 3529888,
+   "13196": 3529512
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d118",
+  "offset": 1691928,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "入力",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572416
+  ],
+  "copies": {
+   "1641": 3529896,
+   "13196": 3529520
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d120",
+  "offset": 1691936,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "決定",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572412
+  ],
+  "copies": {
+   "1641": 3529904,
+   "13196": 3529528
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d128",
+  "offset": 1691944,
+  "size": 7,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "戻る",
+  "max": null,
+  "box": "setup",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   1572408
+  ],
+  "copies": {
+   "1641": 3529912,
+   "13196": 3529536
+  },
+  "en": ""
+ },
+ {
+  "id": "setup_19d130",
+  "offset": 1691952,
+  "size": 1,
+  "encoding": "utf8",
+  "prefix": "",
+  "jp": "",
+  "max": null,
+  "box": "setup",
+  "status": "data",
+  "notes": "Empty label",
+  "slots": [
+   1573080,
+   1573112,
+   1573116,
+   1573120,
+   1573132,
+   1573236,
+   1573240,
+   1573244,
+   1573248,
+   1573252,
+   1573272,
+   1573376,
+   1573388,
+   1573392,
+   1573420,
+   1573452,
+   1573500,
+   1573512,
+   1573516,
+   1573528,
+   1573536,
+   1573552,
+   1573564,
+   1573580,
+   1573584,
+   1573588,
+   1573620,
+   1573672,
+   1573712
+  ],
+  "copies": {
+   "1641": 3529920,
+   "13196": 3529544
+  },
+  "en": ""
+ }
+]

@@ -3,7 +3,7 @@
 All text-engine details below are **verified** from `SLPS_255.34` disassembly (`0x001054D0..0x00106888`), font atlas decoding, and emulator runs (`work/qa/recon_story/`).
 
 ## 1. Main Game Text Format (`type_26` Packs)
-All dialogue, story narration, victory quotes, character endings, staff credits, memory card prompts, mode descriptions, and network dialogs use one unified binary text format embedded inside compressed asset containers.
+Dialogue, story narration, victory quotes, character endings, staff credits, memory card prompts and some network dialogs use one binary text format embedded inside compressed asset containers.
 
 ### Container Layout
 Each container starts with a 4-byte-aligned offset table (`offs[0] // 4` slots). A text pack has two adjacent slots:
@@ -11,7 +11,7 @@ Each container starts with a 4-byte-aligned offset table (`offs[0] // 4` slots).
   ```c
   struct TextTable {
       uint16_t num_strings;         // +0x00 (n1)
-      uint16_t num_glyphs;          // +0x02 (n2, full-width glyph count in the companion font atlas)
+      uint16_t num_glyphs;          // +0x02 (n2, both widths in the companion font atlas)
       uint32_t offsets[num_strings];// +0x04 (byte offsets from start of TextTable; offsets[0] == 4 + n1*4)
       // Followed by uint16_t code streams, each terminated by 0x4000
   };
@@ -20,11 +20,11 @@ Each container starts with a 4-byte-aligned offset table (`offs[0] // 4` slots).
 
 ### Reserved Strings `0..3` (**verified**: `0x00106150..0x00106198`)
 Every `TextTable` reserves its first 4 strings for runtime tables (loaded into the `0x24`-byte font context at `0x002EC150`):
-- `str[0]` (`+0x10`): Half-width digit/sign table (`0123456789+-`, used by number formatter `0x00105A00..0x00105C1C`).
-- `str[1]` (`+0x14`): Full-width digit/sign table (`０１２３４５６７８９＋－`).
+- `str[0]` (`+0x10`): Half-width number table (`0123456789-.`, used by number formatter `0x00105A00..0x00105C1C`).
+- `str[1]` (`+0x14`): Full-width number table (`０１２３４５６７８９－．`).
 - `str[2]` (`+0x18`): Line-end kinsoku table (checked by `0x00105508` during auto-wrap `0x001055A8`).
 - `str[3]` (`+0x1C`): Line-start kinsoku table (checked by `0x00105558`).
-- Real game strings start at index **`4`** (`4 .. num_strings - 1`).
+- Content starts at index **`4`**. This includes layout spacers and the name-entry alphabet.
 
 ### 16-Bit Character & Control Code Encoding (**verified**: `0x001055A8..0x00106858`)
 Every element in a string is a single little-endian `uint16_t`. **No control code takes extra arguments.**
@@ -45,12 +45,12 @@ Every element in a string is a single little-endian `uint16_t`. **No control cod
 `0x4005`: `(0,0,0,128)` black; `0x4006`: `(128,128,128,128)` white/neutral; `0x4007`: `(65,22,0,128)` brown; `0x4008`: `(0,51,102,128)` blue; `0x4009`: `(0,0,80,128)` dark blue; `0x400A`: `(205,73,117,128)` pink; `0x400B`: `(43,0,43,128)` purple; `0x400C`: `(124,0,0,128)` red; `0x400D`: `(20,61,24,128)` green; `0x400E`: `(47,47,47,128)` gray.
 
 #### Per-Pack Glyph Encoding Strategy
-Because each pack's `0x8000 | idx` indices refer to that pack's own sorted subsetted font atlas (`n2` glyphs), each pack has its own local glyph table. However, **verified** across all 34 live packs: all 6,604 full-width glyph instances share only **980 unique byte-for-byte identical `20×18` bitmaps** (each pack is sorted in Shift-JIS order). Decoding those 980 unique bitmaps once (with cross-checking against known strings and script context in Phase 4) yields exact Unicode text for all 34 packs!
+Each pack has its own local glyph table. The header's second count includes both widths. The initial survey counted 980 distinct 20×18 cells, some holding pairs of narrow glyphs. Extracting by actual code width gives **919 full-width and 64 half-width bitmaps** across the 34 live packs. The orphan uses a different font with 49 full-width and 27 half-width bitmaps. See [extraction.md](extraction.md) for the transcription and coverage tests.
 
 For English insertion (Phase 5+), every pack's font atlas can hold a single uniform English half-width (or VWF) ASCII font in indices `0x0000..0x005F` (only 96 glyphs, ~1.5 rows of the `64×24` half-width grid!).
 
 ### Complete Inventory of All 34 Live (+ 1 Unreferenced) `type_26` Text Packs (**verified**)
-Total: **34 live packs, 1,125 strings** (including the 4 reserved table strings per pack -> **989 real text strings**).
+Total: **34 live packs, 1,125 strings**. Beyond the first four entries per pack there are 989 rows, including 9 alphabet rows and 21 spacers. This leaves 959 rows for translation.
 
 | LBA | Owner Ref | Text Slot | Font Slot | `n1` (Strings) | `n2` (Glyphs) | Content |
 |---:|---|---:|---:|---:|---:|---|
@@ -86,18 +86,18 @@ Total: **34 live packs, 1,125 strings** (including the 4 reserved table strings 
 | `1743881` | `ovl_4+0x3C20` | 1 | 2 | 22 | 162 | Character Mode Ending 14 |
 | `1743961` | `ovl_4+0x3C30` | 1 | 2 | 18 | 159 | Character Mode Ending 15 |
 | `1744029` | `SLPS+0x19CFB0` | 0 | 1 | 43 | 231 | Memory Card System Dialogs |
-| `1750144` | `ovl_2+0x1C9E0` | 0 | 1 | 13 | 312 | Mode Select Descriptions + Name Entry Charset |
+| `1750144` | `ovl_2+0x1C9E0` | 0 | 1 | 13 | 312 | Name entry character tables only |
 | `1795244` | `ovl_2+0x1E110` | 0 | 1 | 46 | 184 | Network / Lobby System Dialogs |
 | `1747957` | *(unreferenced)* | 0 | 1 | 8 | 76 | Unused/orphaned pack in 13-sector gap `1747957..1747969` |
 
 ## 2. Plaintext Strings in Executables & Overlays (**verified**)
 1. **`SLPS_255.34`:**
    - `0x149C60` (CP932 Shift-JIS): `'ティンクルスタースプライツ　ゲームデータ'` — PS2 Memory Card save icon title (`icon.sys`).
-   - `0x17E598..0x17FCC0` (CP932 Shift-JIS, 36 strings): Debug `printf` log strings for CRS/MSC network & MPEG errors (not shown on screen; leave untouched or inspect before touching).
-   - `0x180375..0x19D131` (UTF-8, 224 strings): Sony `netcnfif` / network configuration UI strings (drawn using `JAPANESE.PF` / `UCS2JIS.BIN` when configuring PS2 network settings).
+   - Three CP932 diagnostic pools starting at `0x17E598`, `0x17F710`, `0x17FCC0`. 53 entries including ASCII, all data.
+   - `0x180368..0x187337` and `0x19D0D8..0x19D130` (UTF-8). 277 Sony setup labels and messages plus the shared empty string. The initial survey started inside the first message.
 2. **`ovl_2.bin` (`LBA 1795273`):**
-   - `+0x2E9E0..+0x30060` (CP932 Shift-JIS, 121 strings): MMBB / KDDI network error, connection, and lobby messages (drawn using the Sony system font `LBA 1793842` `JAPANESE.PF` + `LBA 1795180` `JIS2UCS.BIN`).
-   - `+0x301D0`, `+0x302B0` (CP932 Shift-JIS): On-screen keyboard katakana/hiragana layout tables for network handle entry.
+   - The pools from `+0x2E9E0` through `+0x30397` hold 143 CP932 strings, including 131 prompts, labels and fragments. The gaps contain binary structures. Use the exact ranges in `tools/extract.py`.
+   - `+0x300F0`, `+0x301D0`, `+0x302B0` are the keyboard layouts. The kana conversion table at `+0x1D6E0` holds 64 byte-swapped CP932 pairs.
 3. **External Utility Executables (out of main game loop, defunct online):**
    - `NF/MESSAGE.INI` (`31,646` B, CP932) + `NF25_CD.ELF`: ACCESS NetFront 2.5 browser.
    - `NTGUI2.ELF` + `NTCNFBIN/*`: Sony Network Configuration Utility.

@@ -1,0 +1,2340 @@
+[
+ {
+  "id": "lobby_02e9e0",
+  "offset": 190944,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "詳しくはＭＭＢＢブラウザにて保守情報及び障害",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119808
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ea10",
+  "offset": 190992,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ただいまメンテナンスにより規制中です。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119804
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ea38",
+  "offset": 191032,
+  "size": 51,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ＭＭＢＢブラウザでお申し込み状態を確認してください",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119768
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ea70",
+  "offset": 191088,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ティンクルスタースプライツにアクセスできません",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119764
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eaa0",
+  "offset": 191136,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "正確に処理が行われない場合があります。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119728
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eac8",
+  "offset": 191176,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "処理時にはボタンを複数回押さないでください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119724
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eaf8",
+  "offset": 191224,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ロビーサーバ情報が有効ではありません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119684
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eb20",
+  "offset": 191264,
+  "size": 31,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "アクセスする権限がありません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119644
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eb40",
+  "offset": 191296,
+  "size": 35,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "た。もう一度認証を行ってください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119608
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eb68",
+  "offset": 191336,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ボタンを複数回押下されたため、処理に失敗しまし",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119604
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eb98",
+  "offset": 191384,
+  "size": 29,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "もう一度アクセスして下さい。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119568
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ebb8",
+  "offset": 191416,
+  "size": 29,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ログインが無効になりました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119564
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ebd8",
+  "offset": 191448,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "MMBBサーバからの応答がありませんでした。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119524
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ec08",
+  "offset": 191496,
+  "size": 11,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "おります。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119488
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ec18",
+  "offset": 191512,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "お客様都合によりアクセスを規制させていただいて",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119484
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ec48",
+  "offset": 191560,
+  "size": 31,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "だきますようお願いいたします。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119460
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ec68",
+  "offset": 191592,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "お手数ですが、可能な時間に再度アクセスしていた",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119456
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ec98",
+  "offset": 191640,
+  "size": 19,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ご利用できません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119452
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ecb0",
+  "offset": 191664,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "現在、システムメンテナンス中のため、サービスは",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119448
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ece0",
+  "offset": 191712,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "アクセスしていただき、ありがとうございます。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119444
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ed10",
+  "offset": 191760,
+  "size": 9,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "します。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119416
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ed20",
+  "offset": 191776,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "もう一度アクセスしていただきますようお願いいた",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119412
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ed50",
+  "offset": 191824,
+  "size": 35,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "お手数ですが、しばらくたってから、",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119408
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ed78",
+  "offset": 191864,
+  "size": 33,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ただいま大変混み合っております。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119404
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eda0",
+  "offset": 191904,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "入力されたID、またはパスワードが誤っています。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119364
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02edd0",
+  "offset": 191952,
+  "size": 35,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "MMBBサーバへの接続に失敗しました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119284,
+   119324
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02edf8",
+  "offset": 191992,
+  "size": 29,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "メインメニューに戻ります。）",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119272,
+   119300,
+   119352,
+   119376,
+   119428,
+   119472,
+   119500,
+   119536,
+   119580,
+   119620,
+   119656,
+   119696,
+   119740,
+   119780,
+   119824
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ee18",
+  "offset": 192024,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "（「いいえ」を選択するとネットワークを切断して",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119268,
+   119296,
+   119348,
+   119372,
+   119424,
+   119468,
+   119496,
+   119532,
+   119576,
+   119616,
+   119652,
+   119692,
+   119736,
+   119776,
+   119820
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ee48",
+  "offset": 192072,
+  "size": 17,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "再試行しますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119264,
+   119292,
+   119344,
+   119368,
+   119420,
+   119464,
+   119492,
+   119528,
+   119572,
+   119612,
+   119648,
+   119688,
+   119732,
+   119772,
+   119816
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ee60",
+  "offset": 192096,
+  "size": 25,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "情報等をご確認ください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119260,
+   119340,
+   119812
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ee80",
+  "offset": 192128,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "う場合は、ＭＭＢＢブラウザにて保守情報及び障害",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119256,
+   119336
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eeb0",
+  "offset": 192176,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "なお、１０分以上たってもこのエラーとなってしま",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119252,
+   119332
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02eee0",
+  "offset": 192224,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "約１０分後にもう一度アクセスして下さい。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119248,
+   119288,
+   119328
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ef10",
+  "offset": 192272,
+  "size": 23,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "エラーが発生しました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119244
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ef28",
+  "offset": 192296,
+  "size": 33,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "対戦相手との接続が途絶えました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119840,
+   119848
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ef98",
+  "offset": 192408,
+  "size": 25,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "MMBBエラー識別番号 %s %d",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lobby_02efb8",
+  "offset": 192440,
+  "size": 10,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "0001-9900",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Network identifier",
+  "en": ""
+ },
+ {
+  "id": "lobby_02efc8",
+  "offset": 192456,
+  "size": 9,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "001-1000",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Network identifier",
+  "en": ""
+ },
+ {
+  "id": "lobby_02efe0",
+  "offset": 192480,
+  "size": 28,
+  "encoding": "cp932",
+  "prefix": "0b3237",
+  "jp": "タイトル画面に戻ります。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119868
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f000",
+  "offset": 192512,
+  "size": 97,
+  "encoding": "cp932",
+  "prefix": "0b3237",
+  "jp": "ＫＤＤＩ「マルチマッチングＢＢ」サービスの新規登録、\n変更、解約などを行うページに移行します。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119864
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f068",
+  "offset": 192616,
+  "size": 71,
+  "encoding": "cp932",
+  "prefix": "0b3237",
+  "jp": "ネットワーク接続の設定を新しく作成したり、変更する\nことができます。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119860
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f0b0",
+  "offset": 192688,
+  "size": 139,
+  "encoding": "cp932",
+  "prefix": "0b3237",
+  "jp": "ネットワークプレイを開始します。\n接続するには「あなたのネットワーク設定ファイル」が\nメモリーカード(PS2)に保存されている必要があります。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119856
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f160",
+  "offset": 192864,
+  "size": 23,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "このまま続行しますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119900,
+   119972
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f178",
+  "offset": 192888,
+  "size": 3,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "　",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Layout spacer",
+  "slots": [
+   119896
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f180",
+  "offset": 192896,
+  "size": 23,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "保存を行ってください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119892
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f198",
+  "offset": 192920,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "もしくはＭＭＢＢのユーザーＩＤ、パスワードの",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119888
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f1c8",
+  "offset": 192968,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ＭＭＢＢブラウザにて、ＭＭＢＢ新規申し込み、",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119884
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f1f8",
+  "offset": 193016,
+  "size": 38,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "「ＳＮＫ ＮｅｔＦｉｌｅ」が必要です。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119880
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f220",
+  "offset": 193056,
+  "size": 31,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワークマッチを行うには、",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119876
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f240",
+  "offset": 193088,
+  "size": 42,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "「ＳＮＫ ＮｅｔＦｉｌｅ」をロードします。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119872
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f270",
+  "offset": 193136,
+  "size": 21,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "に挿入してください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119924
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f288",
+  "offset": 193160,
+  "size": 43,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "メモリーカード（PS2）をMEMORY CARD差込口１",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119920
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f2b8",
+  "offset": 193208,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": " 「ＳＮＫ ＮｅｔＦｉｌｅ」がセーブされた",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119916
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f2e8",
+  "offset": 193256,
+  "size": 25,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ロードできませんでした。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119912,
+   120016,
+   120048
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f308",
+  "offset": 193288,
+  "size": 21,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "行わないでください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119968
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f320",
+  "offset": 193312,
+  "size": 34,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "のメモリーカード(PS2)の抜き差しを",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119964
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f348",
+  "offset": 193352,
+  "size": 42,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワークモード中はMEMORY CARD差込口１",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119960
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f378",
+  "offset": 193400,
+  "size": 43,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ワーク設定の新規作成・変更で作成できます。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119956
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f3a8",
+  "offset": 193448,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "「あなたのネットワーク設定ファイル」はネット",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119952
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f3d8",
+  "offset": 193496,
+  "size": 33,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ワーク設定ファイル」が必要です。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119948
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f400",
+  "offset": 193536,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワークに接続するには、「あなたのネット",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119944
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f430",
+  "offset": 193584,
+  "size": 9,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "します。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119940
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f440",
+  "offset": 193600,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "「あなたのネットワーク設定ファイル」をロード",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119936,
+   119984
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f470",
+  "offset": 193648,
+  "size": 11,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120004
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f480",
+  "offset": 193664,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "本体のMEMORY CARD差込口1から抜かないで",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120000
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f4a8",
+  "offset": 193704,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "メモリーカード（PS2）を“PlayStation 2”",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119996
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f4d8",
+  "offset": 193752,
+  "size": 1,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Layout spacer",
+  "slots": [
+   119992,
+   120100
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f4e0",
+  "offset": 193760,
+  "size": 9,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "中です。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   119988
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f4f0",
+  "offset": 193776,
+  "size": 15,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "中断しますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120040,
+   120068,
+   120104
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f500",
+  "offset": 193792,
+  "size": 7,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "さい。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120036
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f508",
+  "offset": 193800,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワーク設定の新規作成・変更で作成してくだ",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120032
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f538",
+  "offset": 193848,
+  "size": 15,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "がありません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120028
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f548",
+  "offset": 193864,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "には有効な「あなたのネットワーク設定ファイル」",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120024
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f578",
+  "offset": 193912,
+  "size": 40,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "MEMORY CARD差込口1のメモリーカード(PS2)",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120020
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f5a0",
+  "offset": 193952,
+  "size": 2,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": " ",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Layout spacer",
+  "slots": [
+   120064
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f5a8",
+  "offset": 193960,
+  "size": 40,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "MEMORY CARD差込口１に差されていません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120060
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f5d0",
+  "offset": 194000,
+  "size": 24,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "たメモリーカード(PS2)が",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120056
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f5e8",
+  "offset": 194024,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "「あなたのネットワーク設定ファイル」が保存され",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120052
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f618",
+  "offset": 194072,
+  "size": 27,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "はないため使用できません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120096
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f638",
+  "offset": 194104,
+  "size": 46,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "この“PlayStation 2”本体でセーブされたもので",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120092
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f668",
+  "offset": 194152,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "「あなたのネットワーク設定ファイル」は",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120088
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f690",
+  "offset": 194192,
+  "size": 38,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "メモリーカード（PS2）に保存されている",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120084
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f6b8",
+  "offset": 194232,
+  "size": 22,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "MEMORY CARD差込口１の",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120080
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f720",
+  "offset": 194336,
+  "size": 21,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "抜かないでください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120132
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f738",
+  "offset": 194360,
+  "size": 30,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "本体のMEMORY CARD差込口１から",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120128
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f758",
+  "offset": 194392,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "メモリーカード（PS2）を“PlayStation 2”",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120124
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f788",
+  "offset": 194440,
+  "size": 1,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Layout spacer",
+  "slots": [
+   120120
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f790",
+  "offset": 194448,
+  "size": 25,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "しばらくおまちください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120116
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f7b0",
+  "offset": 194480,
+  "size": 25,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "接続機器の初期化中です。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120112
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f7d0",
+  "offset": 194512,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ケーブルが接続されているか確認してください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120148
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f800",
+  "offset": 194560,
+  "size": 45,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "対応している接続機器の初期化に失敗しました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120144
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f830",
+  "offset": 194608,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "その他の接続機器には対応しておりません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120180
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f860",
+  "offset": 194656,
+  "size": 7,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ます。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120176
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f868",
+  "offset": 194664,
+  "size": 42,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "PC CARD タイプ)での接続のみに対応しており",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120172
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f898",
+  "offset": 194712,
+  "size": 33,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "(Ethernet)(EXPANSION BAY タイプ/",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120168
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f8c0",
+  "offset": 194752,
+  "size": 44,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "”PlayStation 2”専用ネットワークアダプター",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120164
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f8f0",
+  "offset": 194800,
+  "size": 29,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ティンクルスタースプライツは",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120160
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f910",
+  "offset": 194832,
+  "size": 33,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワーク接続を中止しました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120192
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f938",
+  "offset": 194872,
+  "size": 40,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "MEMORY CARD差込口１に差されていません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120212
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f960",
+  "offset": 194912,
+  "size": 24,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "たメモリーカード(PS2)が",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120208
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f978",
+  "offset": 194936,
+  "size": 47,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "「あなたのネットワーク設定ファイル」が保存され",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120204
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02f9a8",
+  "offset": 194984,
+  "size": 25,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ロードできませんでした。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120200
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fa10",
+  "offset": 195088,
+  "size": 34,
+  "encoding": "cp932",
+  "prefix": "0b3237",
+  "jp": "ネットワーク接続を切断します。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120748
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fa38",
+  "offset": 195128,
+  "size": 54,
+  "encoding": "cp932",
+  "prefix": "0b3237",
+  "jp": "プレイヤーのネットワーク戦績データをクリアします。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120744
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fa70",
+  "offset": 195184,
+  "size": 32,
+  "encoding": "cp932",
+  "prefix": "0b3237",
+  "jp": "ハンドルネームを入力します。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120740
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fa90",
+  "offset": 195216,
+  "size": 77,
+  "encoding": "cp932",
+  "prefix": "0b3237",
+  "jp": "ＮＥＯＧＥＯ ＬＡＮＤ に進みます。\n入室するにはハンドルネームが必要です。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120736
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fae0",
+  "offset": 195296,
+  "size": 11,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "          ",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Layout spacer",
+  "en": ""
+ },
+ {
+  "id": "lobby_02faf0",
+  "offset": 195312,
+  "size": 7,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "未登録",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lobby_02faf8",
+  "offset": 195320,
+  "size": 9,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "HID_0000",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Network identifier",
+  "en": ""
+ },
+ {
+  "id": "lobby_02fb08",
+  "offset": 195336,
+  "size": 37,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ハンドルネームが入力されていません。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120752
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fb30",
+  "offset": 195376,
+  "size": 27,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "消去してもよろしいですか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120772
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fb50",
+  "offset": 195408,
+  "size": 25,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "あなたの対戦データを全て",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120768
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fb70",
+  "offset": 195440,
+  "size": 1,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Layout spacer",
+  "slots": [
+   120760,
+   120764
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fb78",
+  "offset": 195448,
+  "size": 35,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワークの接続を終了しますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120784
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fba0",
+  "offset": 195488,
+  "size": 37,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "切断してメインメニューに戻ります。）",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120808
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fbc8",
+  "offset": 195528,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "（「いいえ」を選択するとネットワークを",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120804
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fbf0",
+  "offset": 195568,
+  "size": 17,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "再試行しますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120800
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fc08",
+  "offset": 195592,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "しばらく待ってからやりなおしてください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120796
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fc38",
+  "offset": 195640,
+  "size": 33,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "サーバーへの接続に失敗しました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120792
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fc60",
+  "offset": 195680,
+  "size": 35,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "他のハンドル名で登録してください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120820
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fc88",
+  "offset": 195720,
+  "size": 43,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "すでに希望のハンドル名は使用されています。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120816
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fd30",
+  "offset": 195888,
+  "size": 35,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワークの接続を終了しますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120832
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fd58",
+  "offset": 195928,
+  "size": 37,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "切断してメインメニューに戻ります。）",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120856
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fd80",
+  "offset": 195968,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "（「いいえ」を選択するとネットワークを",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120852
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fda8",
+  "offset": 196008,
+  "size": 17,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "再試行しますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120848
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fdc0",
+  "offset": 196032,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "しばらく待ってからやりなおしてください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120844
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fdf0",
+  "offset": 196080,
+  "size": 37,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワークのエラーが発生しました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120840
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fe50",
+  "offset": 196176,
+  "size": 37,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "切断してメインメニューに戻ります。）",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120880
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fe78",
+  "offset": 196216,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "（「いいえ」を選択するとネットワークを",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120876
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fea0",
+  "offset": 196256,
+  "size": 17,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "再試行しますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120872
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02feb8",
+  "offset": 196280,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "しばらく待ってからやりなおしてください。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120868
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fee8",
+  "offset": 196328,
+  "size": 37,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "ネットワークのエラーが発生しました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120864
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ff48",
+  "offset": 196424,
+  "size": 19,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "返答待ち状態です。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120892
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ff60",
+  "offset": 196448,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "このプレイヤーに対戦を申し込みました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120888
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ff88",
+  "offset": 196488,
+  "size": 31,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "申し込みをキャンセルしました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120904,
+   120936
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02ffa8",
+  "offset": 196520,
+  "size": 39,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "相手に申し込みをキャンセルされました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120912
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_02fff0",
+  "offset": 196592,
+  "size": 19,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "対戦を受けますか？",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120924
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_030008",
+  "offset": 196616,
+  "size": 41,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "このプレイヤーに対戦を申し込まれました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120920
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_030038",
+  "offset": 196664,
+  "size": 37,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "相手が申し込みをキャンセルしました。",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "slots": [
+   120944
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_0300f0",
+  "offset": 196848,
+  "size": 217,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "0   ＡＢＣＤＥａｂｃｄｅ1   ＦＧＨＩＪｆｇｈｉｊ2   ＫＬＭＮＯｋｌｍｎｏ    ＰＱＲＳＴｐｑｒｓｔ3   ＵＶＷＸＹｕｖｗｘｙ4 5 ＺΩ．！？ｚω，：；    ＝＋－＊／＼＜＞（）6   ０１２３４＃＄＆％＠7   ５６７８９‘’“”＿",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Network handle keyboard",
+  "slots": [
+   120960
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_0301d0",
+  "offset": 197072,
+  "size": 217,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "0   アイウエオァィゥェォ1   カキクケコガギグゲゴ2   サシスセソザジズゼゾ    タチツテトダヂヅデド3   ナニヌネノバビブベボ4 5 ハヒフヘホパピプペポ    マミムメモャュョッヮ6   ヤユヨヴゝワヲンヰヱ7   ラリルレロ～Д∀☆●",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Network handle keyboard",
+  "slots": [
+   120956
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_0302b0",
+  "offset": 197296,
+  "size": 217,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "0   あいうえおぁぃぅぇぉ1   かきくけこがぎぐげご2   さしすせそざじずぜぞ    たちつてとだぢづでど3   なにぬねのばびぶべぼ4 5 はひふへほぱぴぷぺぽ    まみむめもゃゅょっゎ6   やゆよー・わをんゐゑ7   らりるれろ°゛′、。",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Network handle keyboard",
+  "slots": [
+   120952
+  ],
+  "en": ""
+ },
+ {
+  "id": "lobby_030390",
+  "offset": 197520,
+  "size": 7,
+  "encoding": "cp932",
+  "prefix": "",
+  "jp": "未登録",
+  "max": null,
+  "box": "lobby",
+  "status": "todo",
+  "notes": "",
+  "en": ""
+ },
+ {
+  "id": "lobby_01d6e0",
+  "offset": 120544,
+  "size": 128,
+  "encoding": "cp932-swapped",
+  "jp": "￣。「」、・ヲァィゥェォャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン゛゜",
+  "max": null,
+  "box": "lobby",
+  "status": "data",
+  "notes": "Kana conversion",
+  "en": ""
+ }
+]
