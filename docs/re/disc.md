@@ -66,6 +66,14 @@ struct FileEntry {
 - **Audio table:** `SLPS_255.34` file `0x13ECF0..0x142310` (`vaddr 0x0023DCF0`), 866 entries (`LBA 1500002..1696694`, ending at `1696713`), `comp_param = 0`, `flags = 0`, `uncomp = disk_size`.
 - **Non-audio files:** 166 unique LBAs across `SLPS_255.34` + `ovl_0..4` covering `LBA 1696713..1795640` with only one 13-sector gap (`LBA 1747957..1747969`, an unreferenced compressed `type_26` pack).
 
+### Identity rebuild (phase 3)
+
+`tools/disc.py` lists the exact table offsets. `Disc(iso)` takes an open binary file, reads the ELF and five overlays, and checks that the indexed assets and orphan cover sectors 1,500,002 through 1,795,639 without overlaps or gaps. To read an asset by LBA, use `entry = disc.entries[lba]` followed by `entry.unpack(entry.read(iso))`. The 1,055 table records reference 1,032 unique LBAs. Rewrite every copy before recompressing the containing overlay.
+
+**Verified** with `python -X utf8 tools/build.py --identity`. The build regenerates all 143 LZSS streams and 162 FILECTRL headers, rewrites the tables, then streams the DVD with those files and the rebuilt ELF at their original LBAs. Headerless streams, ISO9660/UDF metadata, padding (including nonzero sector tails) and the two sectors before the first indexed stream pass through verbatim. The command compares the output file to the original in 4 MiB chunks. It rejects size or content changes. Relocation for future edits remains untested.
+
+**Inferred** for the orphan at LBA 1,747,957, which lacks a loader record. Its header checksum matches a 26,160-byte payload. The final section starts at `0x28280`, and decoding to the aligned end at `0x282C0` (164,544 bytes) gives an exact recompression. Reading all zero padding bits as tokens adds six spurious bytes. The unreferenced pack has no verified runtime length.
+
 ## Free Space (**verified**)
 - **DVD disc free space (plenty for growing any compressed text/graphics/overlay pack):**
   - `LBA 121,966` – `1,499,999`: **2.69 GB** of zeroed sectors (note: keep `SLPS_255.34` and ISO9660 files untouched unless growing ELF).

@@ -36,7 +36,7 @@ def filectrl_checksum(payload: bytes) -> int:
   - `0x050D` (`dist_bits=13`, window 1..8192; `len_bits=5`, length 2..33) — code overlays (`ovl_0..4`)
 
 ### 64-Bit Qword Bit-Reader (`0x00114070` / `0x0011B020`)
-The payload is read as a sequence of **little-endian 64-bit qwords** (`ld $t8, ($a2); a2 += 8`), so `disk_size` is always a multiple of 8 bytes (and 16-byte aligned for `FILECTRL` DMA/checksum).
+The payload is read as a sequence of **little-endian 64-bit qwords** (`ld $t8, ($a2); a2 += 8`). Compressed `disk_size` is a multiple of 8 bytes. It can end with a single qword after the last complete 16-byte block. FILECTRL skips that final qword in the checksum.
 
 **IMPORTANT straddle quirk (verified from `0x00114094..0x001140BC`):**
 - Within a qword (`t9 >= n`), bits are extracted from the **LSB** (`v = t8 & ((1 << n) - 1); t8 >>= n; t9 -= n`).
@@ -49,3 +49,9 @@ Loop until `uncomp_size` bytes are written:
    - `flag == 1`: read `8` bits -> emit 1 literal byte.
    - `flag == 0`: read `dist_bits` -> `dist = val + 1`; read `len_bits` -> `length = val + 2`; copy `length` bytes byte-by-byte from `out_pos - dist` (overlapping RLE copies allowed).
 2. Decompressor checks `out_pos - dist >= out_start` (error `-1`), no output overrun (error `-2`), and all input qwords consumed (`qi == disk_size // 8`, error `-3` at `0x00114034` / `0x0011AFEC`). Note: `disk_size` must match the exact qword count consumed by the stream!
+
+## Recompression
+
+`tools/lzss.py` uses a binary search tree per leading byte. Insert each position, including those inside matches. Keep the first longest match, replace a fully matching node with the newest occurrence, and use the in-order predecessor to remove a node with two children. A distance equal to the full window is legal.
+
+**Verified** by comparing every rebuilt stream in `python -X utf8 tools/build.py --identity`. With zero lookahead padding alone, 122 of 142 indexed streams matched exactly. The remaining 20 differed only near EOF. The original encoder's lookahead past EOF is unknown. The decoder records candidate distances only where fewer than 17 or 33 bytes remain, depending on the parameter. The compressor computes the match length itself and accepts a recorded distance only if it yields exactly those bytes. No encoded data is copied. New data can be compressed without any hints.

@@ -27,9 +27,9 @@ In progress: nothing is playable yet. `docs/status.md` has the current phase.
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched ROM
+## Rebuild the disc
 
-Needs Python 3.12+ and your own dump of the Japanese game (SLPS-25534).
+Needs Python 3.12+ and your own dump of the Japanese game (SLPS-25534). The current build reproduces the Japanese disc. English insertion is still pending.
 
 ```sh
 git clone https://github.com/mtlgames/twinkle-star-sprites-la-petite-princesse-en
@@ -37,7 +37,7 @@ cd twinkle-star-sprites-la-petite-princesse-en
 # copy your dump to: rom/Twinkle Star Sprites - La Petite Princesse (Japan).iso
 #   (3,698,458,624 bytes, SHA-1 cc888fa4f70e5ddd3125443cd703759a48e460ea, MD5 ae9ec06c51bc7e423ff5d3ebbbff45bd;
 #    the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/twinkle_star_sprites_en.iso
+python -X utf8 tools/build.py --identity               # rebuild and compare build/twinkle_star_sprites_en.iso
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
