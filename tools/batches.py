@@ -524,7 +524,7 @@ def story_read():
     if not (story / "manifest.tsv").exists():
         return set()
     from skill import SKILL  # tools/skill.py
-    sys.path.insert(0, f"{SKILL}/scripts")
+    sys.path.append(f"{SKILL}/scripts")  # last, so its copies don't shadow the modules of tools/
     import qa_gate
     m, missing, *_ = qa_gate.problems(str(story / "manifest.tsv"), str(story / "verdicts"))
     read = set()

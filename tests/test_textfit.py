@@ -24,6 +24,14 @@ def test_speech_box_limits():
     assert batches.problems(jp, "a", [])  # colour code dropped
 
 
+def test_win_quote_bubble_holds_three_rows():
+    jp = row("{scale12}あ{br}あ", box="win")
+    full = "a" * 32
+    assert not batches.problems(jp, "{scale12}" + "{br}".join([full] * 3), [])
+    assert batches.problems(jp, "{scale12}" + "{br}".join([full] * 4), [])
+    assert batches.problems(jp, "{scale12}" + full + "a", [])
+
+
 def test_setup_prompt_keeps_its_fields():
     jp = row("確認\\nはい\\nいいえ\\n保存しますか？", id="setup_1", box="prompt", size=200)
     del jp["ptr"]

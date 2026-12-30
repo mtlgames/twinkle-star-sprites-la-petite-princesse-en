@@ -20,6 +20,9 @@ Labels held short by their box in phase 6, and lines the translators were unsure
 - [x] Save title "Twinkle Star Sprites Data": tested in the BIOS browser, 16 letters a line at most (D14)
 - [x] NetFront labels held to 12 letters: browser_0581, 1913, 1ab5, 105f, 3e43, 7a19, 0167, 01f3 (full wording back, the windows widen: docs/re/markers.md)
 - [ ] The five long NetFront titles, once in the built disc: tools/debug/nfdialog.lua shows them from the original's memory only
+- [ ] browser_3e43, browser_7a19 "Outside line access number": HTML table cells, so the title probe says nothing about them; look at the table on screen
+- [ ] 1739256_114 (Liz's victory quote): the third row with the typewriter running, in a real fight's victory screen
+- [ ] Keyboard labels of the network menu (gfx/text.tsv lines 253-270): all three states legible at 640x448
 - [ ] Setup captions held by width: "Format", "Line error (", "Authenticating "DNAS"..."
 - [ ] setup_180df8: the shared ending "here." reads right after every line that uses it
 - [ ] setup_19d0e0, setup_19d0e8: "Cross" and "Circle" beside the button pictures

@@ -13,7 +13,7 @@ SCALES = (1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, .9, .85, .8, .7
 ADVANCE = (10, 11, 12, 12, 13, 15, 16, 17, 17, 18, 20, 8, 8, 8, 7, 6, 6, 6, 5, 5)
 
 # box: (line limit, rows). Pixels for type_26 boxes, characters for the rest (docs/boxes.tsv).
-PIXELS = {"speech": (490, 3), "epilogue": (460, 6), "ending": (360, 4), "win": (256, 2), "prologue": (480, 1),
+PIXELS = {"speech": (490, 3), "epilogue": (460, 6), "ending": (360, 4), "win": (256, 3), "prologue": (480, 1),
           "credit": (290, 1), "job": (288, 1), "thanks": (360, 8), "publisher": (460, 1), "card": (440, 6),
           "tall": (440, 8), "status": (240, 1), "legal": (396, 1), "cancel": (340, 1), "cancelled": (300, 1),
           "offline": (400, 2), "number": (120, 1), "dnas": (540, 2)}

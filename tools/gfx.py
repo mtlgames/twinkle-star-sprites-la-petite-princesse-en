@@ -28,7 +28,7 @@ TABLE = ROOT / "gfx/text.tsv"
 KEPT = ROOT / "gfx/kept.tsv"  # lba, slots, sprites that no row draws, and what they show: each seen by eye
 WHOLE = {1750563}  # kept as a whole by a ruling (the gallery's sketches, D11)
 ZOOM = 4
-HARD = 11  # letters up to this size (px) that have no outline are drawn without soft edges
+HARD = 11  # letters up to this size (px) are drawn without soft edges (an outline keeps its own)
 TITAN, ROUND, THIN = "TitanOne-Regular.ttf", "MPLUSRounded1c-ExtraBold.ttf", "MPLUSRounded1c-Medium.ttf"
 WHITE = (255, 255, 255)
 MARKS = {"b": (160, 160, 255), "r": (255, 112, 112)}
@@ -294,6 +294,8 @@ def draw(text, style, area, box, colours):
         a = mask.reshape(h, ZOOM, w, ZOOM).mean((1, 3))[..., None]
         if size <= HARD and not style["rings"]:  # soft edges would leave no solid pixel in strokes this thin
             a = (a >= 0.4).astype(float)
+        elif style["size"] <= HARD and mask is layers[0]:  # an outlined letter: solid strokes, its outline stays soft
+            a = (a >= 0.5).astype(float)
         out[..., :3] = np.array(colour or (0, 0, 0)) * a + out[..., :3] * (1 - a)
         out[..., 3:] = (255 * a if colour else 0) + out[..., 3:] * (1 - a)
     return out  # colour premultiplied by alpha

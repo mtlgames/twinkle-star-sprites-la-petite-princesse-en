@@ -2,7 +2,7 @@ group	wrap	line_max	shot	note
 speech	stored	49	work/qa/markers/speech/final.png	Story and true ending. x74..564 at 10 px. Three rows. Apply scale per glyph.
 epilogue	stored	46	work/qa/markers/epilogue/final.png	Last two true ending cards. x74..534 at 10 px. Six rows including blank lines.
 ending	stored	36	work/qa/markers/ending/final.png	Character ending. x140..500 at 10 px beside the speaker. Four rows.
-win	stored	32	work/qa/markers/win/final.png	x303..559 beside the portrait. Two rows at scale12, 8 px.
+win	stored	32	work/qa/markers/win/final.png	x303..559 beside the portrait. Three rows at scale12, 8 px; the Japanese uses two (third row seen in work/qa/viewtext).
 prologue	stored	60	work/qa/markers/prologue/final.png	Single scrolling row. x80..560 at scale12, 8 px.
 job	none	36	work/qa/markers/credits/f000800.png	Job heading x320..608 at scale12, 8 px.
 credit	none	29	work/qa/markers/credits/f000800.png	Name x320..610 at 10 px.

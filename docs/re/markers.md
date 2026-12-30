@@ -25,6 +25,10 @@ The scenes prove layouts, not every branch of every message. The offline status 
 
 The title of the save (`icon.sys`, 68 bytes, line break offset at +6) was tried on edited cards in the Japanese BIOS, shots in `work/qa/icon_title/`. The browser draws two lines and at most 16 characters on each, wherever the break offset points: offset 24 gives "Twinkle Star" and "Sprites Game Dat", offset 40 "Twinkle Star Spr" and "ites Game Data". Half-width spaces count the same. Split between words, "Twinkle Star Sprites Game Data" needs 12+17 or 20+9 characters, so it can't be shown whole. The title stays "Twinkle Star Sprites Data" (12+12; D14).
 
+## Rows in the victory bubble
+
+The bubble of the victory quotes draws three rows of 32 letters at scale12, 29 px apart, all inside its outline; the Japanese never uses the third. Seen with `python -X utf8 tools/debug/viewtext.py win "TEXT"`, which puts any text into a type_26 box on the marker disc (emulator memory only, shot in `work/qa/viewtext/`). The typewriter was switched off for the shot.
+
 ## NetFront dialogs and labels
 
 `tools/debug/nfdialog.lua` puts any title and text into the browser utility's own dialog (001374B0: title, text, buttons), offline and in emulator memory only. The window takes the width of its widest line and centres the title above the text, in red. "SSL Certificate", "Connection Error", "Internal Error" and "Outside line access number" all show whole, shots in `work/qa/nf_labels/`.
