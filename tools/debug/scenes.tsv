@@ -1,0 +1,77 @@
+# Debug-tool scene list for Twinkle Star Sprites: La Petite Princesse (PS2, SLPS-25534).
+# Format: scene<TAB>ram_addr=byte_val<TAB>frames
+# Regenerate savestates and proof shots with:
+#   python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Twinkle Star Sprites - La Petite Princesse (Japan).iso" --warp tools/debug/warp.lua --out work/states --jobs 4 --sav-cases "work/saves/edit_*.ps2" --sav-route "300 -;6 circle;120 -;6 circle;120 -;6 circle;60 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;90 -;6 start;60 -" --sav-flag 0029F097=01
+#
+# Proof flags:
+#   0032B285=02 : Memory Card dialog UI active (SLPS_255.34)
+#   0029CD94=02 : Director running ovl_0 (Boot logos)
+#   0029CD94=05 : Director running ovl_1 (Title screen / menu)
+#   0029CD94=08 : Director running ovl_2 (Menus, Option, Ranking, Gallery, Network)
+#   0029CD94=0F : Director running ovl_3 (Battle, How-to-Play, Prologue, Win Quotes)
+#   0029F095=XX : Story opponent loaded by ovl_3 cutscene launcher (Ch 1..12)
+#   0043CD2E=01 : Battle pause flag set by ovl_3
+#   0029CD94=12 : Director running ovl_4 (True Ending, Staff Credits, Character Endings 1..15)
+
+# Boot & Title (G01, G02, G03, MC text pack 1744029)
+mc_dialog	0032B285=02	420
+boot_logos	0029CD94=02	630
+title	0029CD94=05	420
+title_menu	0029CD94=05	500
+
+# Main Menus (ovl_2: G04-G10, G15, text packs 1750144, 1795244)
+mode_select	0029CD94=08	520
+char_select	0029CD94=08	500
+vs_char_select	0029CD94=08	500
+stage_select	0029CD94=08	640
+continue_screen	0029CD94=08	500
+option	0029CD94=08	500
+key_assign	0029CD94=08	560
+option_reset	0029CD94=08	520
+option_rank_clear	0029CD94=08	520
+ranking	0029CD94=08	500
+challenger	0029CD94=08	500
+gallery	0029CD94=08	500
+gallery_art	0029CD94=08	600
+network	0029CD94=08	560
+
+# Battle, Pause, Tutorial & Win Quotes (ovl_3: G11, G13, text packs 1740614, 1739256)
+how_to_play	0029CD94=0F	700
+story_prologue	0029CD94=0F	700
+battle	0029CD94=0F	700
+battle_pause	0043CD2E=01	900
+battle_abort	0043CD2E=01	980
+win_quote	0029CD94=0F	1050
+
+# Story Mode Chapters 1-12 (ovl_3: G14, text packs 1730928..1738640)
+story_ch01	0029F095=09	700
+story_ch02	0029F095=06	700
+story_ch03	0029F095=0C	700
+story_ch04	0029F095=04	700
+story_ch05	0029F095=0A	700
+story_ch06	0029F095=0B	700
+story_ch07	0029F095=08	700
+story_ch08	0029F095=07	700
+story_ch09	0029F095=0D	700
+story_ch10	0029F095=01	700
+story_ch11	0029F095=05	700
+story_ch12	0029F095=03	700
+
+# Endings & Staff Credits (ovl_4: text packs 1740726, 1742835, 1742949..1743961)
+true_ending	0029CD94=12	650
+credits	0029CD94=12	700
+char_end_01	0029CD94=12	650
+char_end_02	0029CD94=12	650
+char_end_03	0029CD94=12	650
+char_end_04	0029CD94=12	650
+char_end_05	0029CD94=12	650
+char_end_06	0029CD94=12	650
+char_end_07	0029CD94=12	650
+char_end_08	0029CD94=12	650
+char_end_09	0029CD94=12	650
+char_end_10	0029CD94=12	650
+char_end_11	0029CD94=12	650
+char_end_12	0029CD94=12	650
+char_end_13	0029CD94=12	650
+char_end_14	0029CD94=12	650
+char_end_15	0029CD94=12	650
