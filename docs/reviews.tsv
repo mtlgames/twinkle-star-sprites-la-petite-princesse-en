@@ -67,6 +67,7 @@ b020-021	1743456_013	important	fixed	250609a5e9	yessiree is back
 b020-021	1743456_016	important	fixed	80f1982ecc	reworded as the finding asks
 b020-021	1743527_009	important	fixed	3db012d78a	reworded as the finding asks
 b020-021	1743677_013	important	fixed	b86da3f997	phase 7: callback to 1743677_009, still no romantic tone
+p7fix2	setup_180a60	important	fixed	422a83518a	space before the quote restored
 polish7	lobby_02ea38	important	fixed	6d943fe6f9	says sign-up, the thing to check
 r1	1739256_114	important	fixed	76336a3dfc	both slips, Schmidt-sama and the refusal in full, on the three rows the bubble holds; approved in r11 without a finding
 r1	browser_50f6	important	fixed	8414cd4fac	reworded as the finding asks

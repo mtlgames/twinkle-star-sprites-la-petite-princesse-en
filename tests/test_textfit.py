@@ -42,6 +42,26 @@ def test_setup_prompt_keeps_its_fields():
             ] == [2, 3, 1, 0]
 
 
+def test_setup_roles_follow_the_code_not_the_japanese():
+    def box(i, jp):
+        return textfit.box_of("setup", i, {"id": "setup_x", "jp": jp})
+    assert box(39, "IPアドレスを自動設定しますか？（DHCPを使用）") == "setup"  # long, but a static body line
+    assert box(36, 'DHCP用ホスト名は現在"\n%s\n"と設定されています。') == "ticker"  # breaks, but scrolls
+    assert box(136, "保存中\nx") == "prompt"
+    ticker = row('a\n%s\nb', id="setup_x", box="ticker", size=200)
+    del ticker["ptr"]
+    assert not textfit.problems("setup", "ticker", ticker, "a\n%s\nb")
+    assert textfit.problems("setup", "ticker", ticker, "a\n%s\nb\nc")
+
+
+def test_limits_match_the_measured_boxes():
+    table = Path(__file__).resolve().parents[1] / "docs/boxes.tsv"
+    measured = {line.split("\t")[0]: int(line.split("\t")[2]) for line in table.read_text(encoding="utf-8").splitlines()[1:]}
+    for box, (limit, _) in textfit.CHARS.items():
+        if box not in ("ticker", "icon"):  # a scrolling line, and a title of two 13-letter halves
+            assert limit == measured[box], box
+
+
 def test_padded_key_counts_as_its_drawn_name():
     assert textfit.line_widths("<HOST_NAME" + " " * 100 + ">?", "browser") == [25]
 

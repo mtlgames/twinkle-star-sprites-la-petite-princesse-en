@@ -5,7 +5,7 @@
     python -X utf8 tools/review_run.py gfx work/gfx/out/*.png                     redrawn lettering -> work/gfx/review/
 
 Each report goes beside its input as NAME.report.md. The reviewer can't open files, so the prompt carries the brief,
-glossary, style sheet, synopsis and the text. --agent picks another reviewer (default: docs/decisions.md D8), --jobs how
+glossary, style sheet, synopsis and the text. --agent picks another reviewer (default: docs/decisions.md D16), --jobs how
 many run at once. Exit 1 if any report is missing."""
 import argparse
 import subprocess
@@ -65,7 +65,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("kind", choices=BRIEF)
     ap.add_argument("files", nargs="+", type=Path)
-    ap.add_argument("--agent", default="codex")
+    ap.add_argument("--agent", default="antigravity:gemini-4-neon-high")
     ap.add_argument("--tag", default="", help="gfx: GROUP_TAG_1.report.md, so a later round keeps the earlier reports")
     ap.add_argument("--jobs", type=int, default=4)
     args = ap.parse_args()

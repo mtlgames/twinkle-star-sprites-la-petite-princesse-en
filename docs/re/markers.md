@@ -21,6 +21,10 @@ The measured rows are conservative working limits for each layout, not byte capa
 
 The scenes prove layouts, not every branch of every message. The offline status viewer loads the network pack and calls the game's draw routines with a sample error number without connecting to a server. Setup and the browser are reached from the Network menu. The firmware viewer substitutes the system browser for the external setup launch in emulator RAM only. No viewer or warp goes on disc. Long test lines reveal immediately for selected shots. The epilogue route advances the typewriter counter to reach the final text cards. The tests do not cover a working MMBB service, real hardware, graphics redraws, translation quality or final English line wrapping.
 
+## Setup row roles
+
+`NTGUI2.ELF` (LBA 1641, load address = file offset + 0xFF000) reads its strings with `get_string(index)` at 0x132DD8, where index = pointer slot + 2. The scrolling line is drawn by 0x124A88; its call sites, and the buffers they read, give the rows in `textfit.SETUP_TICKER` (plus rows 124-130). Static body lines go to 0x1262A8. Japanese length and line breaks don't tell them apart: row 39 (0x10A) is 25 characters and static, row 36 (0x110) is formatted with `snprintf` into the ticker's buffer and keeps its two line breaks.
+
 ## Save title in the BIOS browser
 
 The title of the save (`icon.sys`, 68 bytes, line break offset at +6) was tried on edited cards in the Japanese BIOS, shots in `work/qa/icon_title/`. The browser draws two lines and at most 16 characters on each, wherever the break offset points: offset 24 gives "Twinkle Star" and "Sprites Game Dat", offset 40 "Twinkle Star Spr" and "ites Game Data". Half-width spaces count the same. Split between words, "Twinkle Star Sprites Game Data" needs 12+17 or 20+9 characters, so it can't be shown whole. The title stays "Twinkle Star Sprites Data" (12+12; D14).

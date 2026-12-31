@@ -15,7 +15,7 @@ ADVANCE = (10, 11, 12, 12, 13, 15, 16, 17, 17, 18, 20, 8, 8, 8, 7, 6, 6, 6, 5, 5
 # box: (line limit, rows). Pixels for type_26 boxes, characters for the rest (docs/boxes.tsv).
 PIXELS = {"speech": (490, 3), "epilogue": (460, 6), "ending": (360, 4), "win": (256, 3), "prologue": (480, 1),
           "credit": (290, 1), "job": (288, 1), "thanks": (360, 8), "publisher": (460, 1), "card": (440, 6),
-          "tall": (440, 8), "status": (240, 1), "legal": (396, 1), "cancel": (340, 1), "cancelled": (300, 1),
+          "tall": (440, 7), "status": (240, 1), "legal": (396, 1), "cancel": (340, 1), "cancelled": (300, 1),
           "offline": (400, 2), "number": (120, 1), "dnas": (540, 2)}
 CHARS = {"lobby": (36, 1), "help": (44, 3), "setup": (32, 1), "menu": (27, 1), "button": (7, 1), "ticker": (400, 1),
          "prompt": (32, 6), "browser": (38, 9), "choice": (12, 1), "icon": (13, 2)}
@@ -23,6 +23,12 @@ CHARS = {"lobby": (36, 1), "help": (44, 3), "setup": (32, 1), "menu": (27, 1), "
 # names in the settings table (3e43, 7a19). They share the window measured for "browser", which widens with its text
 # (docs/re/markers.md); 12 letters is the room of two buttons side by side.
 NETFRONT_LABELS = {f"browser_{k}" for k in ("0167", "01f3", "0581", "1913", "1ab5", "105f", "3e43", "7a19")}
+# Roles of the setup utility's rows (zero-based), from the NTGUI2.ELF code that draws them; the string table there is
+# read with get_string(index) at 0x132DD8, where index = pointer slot + 2. SETUP_PROMPTS are the modal dialogs.
+# SETUP_TICKER is every row that reaches the scrolling line (draw call 0x124A88), either directly or through the
+# buffers it reads; 124-130 get there through markers.groups(). Every other row is a static line of its box.
+SETUP_PROMPTS = frozenset({0, *range(136, 263)})
+SETUP_TICKER = frozenset({1, 4, 5, 6, 36, 37, 38, 41, 57, 58, 64, 71, 72, 88, 89, 90, 96, 97, 102, 109, 110, 111})
 BREAK = re.compile(r"\{br\}|<BR>|\n")
 KEY = re.compile(r"<[A-Z_]+ +>")
 CODE = re.compile(r"\{([a-z]+)(\d*)\}")
@@ -34,12 +40,26 @@ def box_of(name, i, row):
         return "tall"
     if row["id"] in NETFRONT_LABELS:
         return "browser"
-    if box == "setup":
-        if "\n" in row["jp"]:
+    if name == "setup":
+        if i in SETUP_PROMPTS:
             return "prompt"
-        if len(row["jp"]) > 24:  # wider than the 390 px body: only the scrolling line shows these
+        if i in SETUP_TICKER:
             return "ticker"
     return box
+
+
+def split(name, i, jp, en, box):
+    """(box, JP lines, English lines) for each part of a row: captions and answers have a budget of their own."""
+    if name == "setup" and i in SETUP_PROMPTS:
+        head = fields("\n".join(jp))
+        yield "caption", jp[:1], en[:1]
+        for j in range(1, head):
+            yield "answer", jp[j:j+1], en[j:j+1]
+        yield "prompt", jp[head:], en[head:]
+    elif name == "save_title":
+        yield "icon", [jp[0][:13], jp[0][13:]], [en[0][:13], en[0][13:]]
+    else:
+        yield box, jp, en
 
 
 def fields(jp):
@@ -87,6 +107,8 @@ def problems(name, box, row, text):
     limit, rows = (PIXELS.get(box) or CHARS[box])
     unit = "px" if box in PIXELS else "characters"
     widths = line_widths(text, box)
+    if box == "ticker":  # one scrolling line; a break the Japanese already has stays
+        rows = len(BREAK.split(row["jp"]))
     out = []
     if box == "prompt":
         head = fields(row["jp"])

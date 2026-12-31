@@ -9,6 +9,7 @@ import sys
 
 from PIL import Image
 
+import textfit
 from build import ROOT, build
 from markers import LIMITS, FORMAT, expand, groups, scripts
 from marker_tour import OUT, evidence, tour
@@ -28,23 +29,8 @@ def lines(t):
 
 def fields(name, i, row, text):
     """Split composite dialogs so choice labels get their own budget."""
-    jp, en = lines(row["jp"]), lines(text)
-    if name == "setup" and (i == 0 or 136 <= i <= 262):
-        yield "caption", jp[:1], en[:1]
-        choices = 0
-        if jp[1] in ("OK", "中断"):
-            choices = 1
-        elif jp[0] in ("確認", "エラー"):
-            choices = 2
-        for j in range(1, choices+1):
-            yield "answer", jp[j:j+1], en[j:j+1]
-        yield "prompt", jp[1+choices:], en[1+choices:]
-    elif name == "save_title":
-        yield "icon", [jp[0][:13], jp[0][13:]], [text[:13], text[13:]]
-    elif name == "mc_dialog" and i == 39:
-        yield "tall", jp, en
-    else:
-        yield groups(name, i, row), jp, en
+    box = "tall" if name == "mc_dialog" and i == 39 else groups(name, i, row)
+    yield from textfit.split(name, i, lines(row["jp"]), lines(text), box)
 
 
 def export(target):

@@ -1,7 +1,7 @@
 """check.py: the repo's one-command check. The pre-commit hook runs it.
 
-    python -X utf8 tools/check.py            # every test file and the text lint, side by side (ROM tests skip when
-                                             # rom/ is absent)
+    python -X utf8 tools/check.py            # every test file, the text lint and the box gate,
+                                             # side by side (ROM tests skip when rom/ is absent)
     python -X utf8 tools/check.py --slow     # also tests marked slow (full ISO rebuilds, emulator runs), one at a time
 
 Exit code: 0 when every part passed, else 1; the output of each failed part is printed."""
@@ -29,7 +29,8 @@ def main():
     files = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "tests").glob("test_*.py"))
     parts = [["-m", "pytest", "-q", "-m", "not slow", f] for f in files]
     if (ROOT / "tools/batches.py").exists():
-        parts.append(["tools/batches.py", "check"])
+        parts.append(["tools/batches.py", "lint"])
+    parts.append(["tools/boxes_en.py"])
     with ThreadPoolExecutor(JOBS) as pool:
         passed = list(pool.map(run, parts))
     if "--slow" in sys.argv and all(passed):

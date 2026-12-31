@@ -28,4 +28,5 @@ One line each: the reference file it belongs in, then the fact.
 - `qa_gate.py`: run `init` on redrawn sheets before the review, not after: a report older than the manifest's "changed" time doesn't count, even for the same pixels.
 - `pipeline.md` §Insert: NetFront's `MESSAGE.INI` escapes a quote inside a message as `\"`; reject only bare quotes. The marker build's short probes never exercised that, nor payloads longer than the Japanese (181 rows).
 - `translation.md` §Review: run `batches.py chapters` and `qa_gate.py init` before the story review; a report written before `init` re-hashed the chapter doesn't count.
+- `translation.md` §Review: an edit tool can strip a trailing space from the replacement text (`"set to "` became `"set to"` before a quote); lint doesn't see it, so read the changed line back before reviewing.
 - `batches.py`: glossary rows are enforced on every string that contains the JP cell. Short generic words (接続機器, 残機, 星界) flag correct lines: put them in another row's notes.

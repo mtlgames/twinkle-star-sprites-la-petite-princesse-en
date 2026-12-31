@@ -732,7 +732,7 @@
   "prefix": "",
   "jp": "DHCP用ホスト名は現在\"\n%s\n\"と設定されています。変更する場合は詳細設定を行ってください。",
   "max": null,
-  "box": "prompt",
+  "box": "ticker",
   "status": "done",
   "notes": "",
   "slots": [
@@ -742,7 +742,7 @@
    "1641": 3438928,
    "13196": 3438544
   },
-  "en": "The DHCP host name is now set to\n\"%s\".\nTo change it, go to\nAdvanced Setup."
+  "en": "The DHCP host name is currently set to \"\n%s\n\". To change it, go to Advanced Setup."
  },
  {
   "id": "setup_180ae0",
@@ -792,7 +792,7 @@
   "prefix": "",
   "jp": "IPアドレスを自動設定しますか？（DHCPを使用）",
   "max": null,
-  "box": "ticker",
+  "box": "setup",
   "status": "done",
   "notes": "",
   "slots": [
@@ -802,7 +802,7 @@
    "1641": 3439232,
    "13196": 3438848
   },
-  "en": "Set the IP address automatically using DHCP?"
+  "en": "Auto-set IP address via DHCP?"
  },
  {
   "id": "setup_180bd0",

@@ -34,7 +34,7 @@ Labels held short by their box in phase 6, and lines the translators were unsure
 - [x] (left as is: D15) Opening movie: Japanese name captions are part of the video (D12). Try an overlay drawn by the game, else leave
 - [x] line 170 (card) - "SLOT 1" differs from the glossary's "slot 1" capitalization - use "slot 1" for consistency. (rejected: a label by itself on a button, not running text)
 - [x] line 203 (lesson) - "escape the danger" sounds slightly stiff - use "In a pinch, use a|[b]\"bomb\"[/] to get|out of trouble." (applied)
-- [x] line 206 (lesson) - "it is your chance!" is less idiomatic than the usual encouragement - use "now is your [r]chance[/]!" (applied)
+- [x] line 206 (lesson) - "it is your chance!" is less idiomatic than the usual encouragement - use "now is your [r]chance[/]!" (rejected: "that is your [r]chance[/]!" is kept, it reads better after "When an orb appears,")
 - [x] (rejected: 4 px of the rim under the first letter, not visible at 640x448) line 28 (mode) - A short horizontal patch interrupts the pale blue inner rim above the C in Character Mode - Restore the curved rim around the lettering.
 - [x] (applied: style longplate, wider spaces) line 51 (plate) - "Demon World Detective" has very tight word spacing - widen the gaps slightly for readability.
 - [x] (applied: style longplate, wider spaces) line 53 (plate) - "Black Hermit Cat Trainee" is noticeably condensed - increase word spacing slightly so the four words remain distinct.
