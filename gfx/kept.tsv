@@ -344,7 +344,8 @@ lba	slots	sprites	what
 1750167	2	0-13,22-24,26-55,57-65,67-112,114-123,125-142,144-146,148-153,155-163	ranking art, English lettering
 1750390	1	2,25-29,31,39-71,73-75,78,82	option art, English lettering
 1750390	2	0-1,3-5,8-11,15,17,23,32,34,38,72,76-77,80,83-84	option art, English lettering
-1750563	all	all	gallery sketches, kept (D11)
+1750563	1-37,39	0-17,20-38,40,54-80	gallery sketches (D11) and locked card
+1750563	38	18-19,39,41-53,81-83	gallery UI digits, arrows and English buttons
 1793442	1	2,10-13,16-19,21-24,27-30,109-121,124-128,132-134,147,149-150,154-182	network screen frames, digits, English lettering
 1793442	2	0,82,95-97,139	network screen frames, digits, English lettering
 1793442	3	148	network screen frames, digits, English lettering

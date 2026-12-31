@@ -52,6 +52,7 @@ Standing non-bugs, `ok`:
 - tiles `plates_*`: the name plates of the battle display. The original's plates are in Latin letters too, spelled
   differently (LOADRUN, VIERU, RYEZ); the English build must show the glossary's name in capitals;
 - tiles `stress_*`: a save filled with the largest, the smallest or a single record, so the numbers look odd;
+- tiles `gallery_movie` `01/38`..`37/38`: scanned artist concept sheets keep their handwritten Japanese notes (D11); `38/38` and `gallery_sound` captions must be English;
 - names in the credits are kept as the staff names of the original, in Latin letters.
 
 ## Verdicts

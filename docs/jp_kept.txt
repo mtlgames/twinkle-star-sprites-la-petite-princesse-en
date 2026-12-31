@@ -1,0 +1,64 @@
+# Known unchanged Japanese runs reported by jp_left.py on the built English disc.
+# Format: <file>:<hex offset> <reason> (one entry per verified run, never a blanket region).
+
+# SLPS_255.34: diagnostic printf logs in script/debug.json (console-only, never drawn on screen)
+slps:0x17E5A2 debug_17e598 diagnostic printf log
+slps:0x17E661 debug_17e658 diagnostic printf log
+slps:0x17E698 debug_17e690 spaced hit inside diagnostic printf logs
+slps:0x17E699 debug_17e690 diagnostic printf log
+slps:0x17E69C debug_17e690 spaced hit inside diagnostic printf logs
+slps:0x17E69E debug_17e690 spaced hit inside diagnostic printf logs
+slps:0x17E6B8 debug_17e6b0 spaced hit inside diagnostic printf logs
+slps:0x17E6B9 debug_17e6b0 diagnostic printf log
+slps:0x17E6D6 debug_17e6b0 spaced hit inside diagnostic printf logs
+slps:0x17E6E1 debug_17e6d8 diagnostic printf log
+slps:0x17E701 debug_17e6f8 diagnostic printf log
+slps:0x17E71F debug_17e710 diagnostic printf log
+slps:0x17E728 debug_17e710 spaced hit inside diagnostic printf logs
+slps:0x17E739 debug_17e730 diagnostic printf log
+slps:0x17E769 debug_17e760 diagnostic printf log
+slps:0x17E789 debug_17e780 diagnostic printf log
+slps:0x17E7D0 debug_17e7c8 spaced hit inside diagnostic printf logs
+slps:0x17E7D1 debug_17e7c8 diagnostic printf log
+slps:0x17E7DA debug_17e7c8 spaced hit inside diagnostic printf logs
+slps:0x17E7E9 debug_17e7e0 diagnostic printf log
+slps:0x17E830 debug_17e828 diagnostic printf log
+slps:0x17E848 debug_17e840 spaced hit inside diagnostic printf logs
+slps:0x17E849 debug_17e840 diagnostic printf log
+slps:0x17E8A1 debug_17e898 diagnostic printf log
+slps:0x17E8C4 debug_17e8b8 diagnostic printf log
+slps:0x17E8E4 debug_17e8d8 diagnostic printf log
+slps:0x17E8F8 debug_17e8f0 spaced hit inside diagnostic printf logs
+slps:0x17E8F9 debug_17e8f0 diagnostic printf log
+slps:0x17E941 debug_17e938 diagnostic printf log
+slps:0x17E980 debug_17e978 diagnostic printf log
+slps:0x17E9A8 debug_17e9a0 diagnostic printf log
+slps:0x17E9C2 debug_17e9a0 diagnostic printf log
+slps:0x17E9D8 debug_17e9d0 diagnostic printf log
+slps:0x17E9F6 debug_17e9d0 diagnostic printf log
+slps:0x17EA70 debug_17ea68 diagnostic printf log
+slps:0x17EA7E debug_17ea68 diagnostic printf log
+slps:0x17EA9D debug_17ea90 diagnostic printf log
+slps:0x17EAB5 debug_17eaa8 diagnostic printf log
+slps:0x17EAC8 debug_17eac0 diagnostic printf log
+slps:0x17EB8B debug_17eb80 diagnostic printf log
+slps:0x17EBD4 debug_17ebc8 diagnostic printf log
+slps:0x17EC08 debug_17ec00 diagnostic printf log
+slps:0x17EC1E debug_17ec00 diagnostic printf log
+slps:0x17EC89 debug_17ec80 diagnostic printf log
+slps:0x17F715 debug_17f710 diagnostic printf log
+slps:0x17FCDA debug_17fcc0 diagnostic printf log
+slps:0x1AF072 non-text MIPS/binary bytes in PH[1] boot overlay (8B false positive)
+
+# ovl_2 (LBA 1795273): network handle Japanese input keyboard (data) & kana conversion table (data)
+ovl_1795273:0x01D6E2 lobby_01d6e0 half-width kana conversion table (LE CP932 words, data)
+ovl_1795273:0x01D6E4 lobby_01d6e0 half-width kana conversion table (LE CP932 words, data)
+ovl_1795273:0x01D6E6 lobby_01d6e0 half-width kana conversion table (LE CP932 words, data)
+ovl_1795273:0x01D6EE lobby_01d6e0 half-width kana conversion table (LE CP932 words, data)
+ovl_1795273:0x030234 lobby_0301d0 network handle katakana keyboard layout (data)
+ovl_1795273:0x03024C lobby_0301d0 network handle katakana keyboard layout (data)
+ovl_1795273:0x03027C lobby_0301d0 network handle katakana keyboard layout (data)
+ovl_1795273:0x030286 lobby_0301d0 network handle katakana keyboard layout (data)
+ovl_1795273:0x030314 lobby_0302b0 network handle hiragana keyboard layout (data)
+ovl_1795273:0x03032C lobby_0302b0 network handle hiragana keyboard layout (data)
+ovl_1795273:0x030366 lobby_0302b0 network handle hiragana keyboard layout (data)

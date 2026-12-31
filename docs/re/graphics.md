@@ -57,13 +57,14 @@ survey had missed G16 to G20, G22 to G25 and parts of G07, G09, G12, G13 and G15
 | `G17` | Handle entry keys | 1793442 | 2 | ひらがな, カタカナ, 英数, クリア, キャンセル, 決定, 3 states each | `gfx:network` |
 | `G18` | Speed/Shot cards | 1748091 | 2-17 | shot type line, 1P and 2P card of 16 characters | `gfx:select` |
 | `G19` | Challenger screen | 1749852 (`ovl_2`) | 2, 3 | name plate of Freesia, the character the file is delivered with | `gfx:plate` |
-| `G20` | Gallery sketches | 1750563 (`ovl_2`) | 66 slots | handwritten notes on the artists' sheets | kept (D11) |
+| `G20` | Gallery sketches | 1750563 (`ovl_2`) | 1-37 | handwritten notes on the artists' sheets | kept (D11) |
 | `G21` | Opening movie | 1696795 (`.PSS`) | video | name captions of the cast | kept (D12) |
 | `G22` | SHOCK! sticker in story scenes | 1730928, 1731596, 1733731, 1738640 (`ovl_3`) | 11, 13, 6, 7 | ガーン！ | `gfx:scene` |
 | `G23` | Voice at the holy land, chapter 5 | 1733731 | 32, 20 | この先は、聖なる地「プルマージュ」・・ and 4 more lines; slot 20 holds the same lines once more | `gfx:scene` |
 | `G24` | Last card of the true ending | 1740726 (`ovl_3`) | 32 | おしまい (sprite 12) | `gfx:scene` |
 | `G25` | Mode descriptions | 1747970 (`ovl_2`) | 2 | 3 descriptions, the two-controller note | `gfx:modetext` |
 | `G26` | Name plates of the battle display | 1729510 (`ovl_3`) | 2 | Latin already; ten names spelled differently from the glossary ([drawing.md](drawing.md)) | `gfx:hud_names` (D17) |
+| `G27` | Gallery sound credits & Saturn opening movie caption | 1750563 (`ovl_2`) | 40-66 | セガサターン版オリジナルオープニングアニメ, アレンジ / 作曲 credits | `gfx:gallery` |
 
 ### Checked & Confirmed English / No Japanese Text
 - `lba_1715800.bin` (`System2D`): `NOW LOADING` and star transitions — English/art only.

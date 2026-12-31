@@ -165,6 +165,10 @@ def cases():
     out["join_2"] = case("char_select", 480, "menus", shots="470", GAME="92=ff 93=00")
     out["gallery"] = case("gallery", 520, "menus", shots="510")
     out["gallery_art"] = case("gallery_art", 620, "menus", shots="610")
+    out["gallery_movie"] = case("gallery", 1640, "menus", shots="1620",
+                                INPUTS="460:circle " + " ".join(f"{540 + 28 * k}:right" for k in range(37)))
+    out["gallery_sound"] = case("gallery", 1360, "menus", shots="570,980,1340",
+                                INPUTS="460:right 510:circle " + " ".join(f"{580 + 28 * k}:right" for k in range(25)))
     out["network"] = case("network", 800, "network", shots="580,640,690,740",
                           INPUTS="600:down 650:down 700:down")
     out["net_file"] = case("network", 500, "network", shots="490", NETSTATE=7)

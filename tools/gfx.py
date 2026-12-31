@@ -26,7 +26,7 @@ import gstex
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT / "gfx/text.tsv"
 KEPT = ROOT / "gfx/kept.tsv"  # lba, slots, sprites that no row draws, and what they show: each seen by eye
-WHOLE = {1750563}  # kept as a whole by a ruling (the gallery's sketches, D11)
+WHOLE = set()  # no container kept wholesale; gallery sketches (1750563 slots 1-37, D11) are listed per slot in gfx/kept.tsv
 ZOOM = 4
 HARD = 11  # letters up to this size (px) are drawn without soft edges (an outline keeps its own)
 TITAN, ROUND, THIN = "TitanOne-Regular.ttf", "MPLUSRounded1c-ExtraBold.ttf", "MPLUSRounded1c-Medium.ttf"
@@ -92,6 +92,7 @@ STYLES = {
     "modenote": dict(size=15, font=THIN, align="l", pitch=1.2, squeeze=0.66, colours=("#2a2c2d",)),
     "netfile": dict(size=17, rings=(2,), paper="near", align="l", colours=("#ffffff", "#9b1f24")),
     "legal": dict(font=THIN, size=16, colours=("#000000",), paper="rows", align="l", pitch=1.15, squeeze=0.8),
+    "gallery": dict(font=THIN, size=16, colours=("#ffffff",), slant=0.18, squeeze=0.7),
 }
 
 
