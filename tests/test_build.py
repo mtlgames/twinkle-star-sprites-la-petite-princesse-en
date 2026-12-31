@@ -106,3 +106,17 @@ def test_image_comparison_detects_differences(tmp_path):
         b.write_bytes(changed)
         with pytest.raises(ValueError, match="differs"):
             build.compare(a, b)
+
+
+@pytest.mark.parametrize("param", lzss.PARAMS)
+def test_compress_aligned_preserves_unchanged_suffix(param):
+    rng = random.Random(7)
+    suffix = rng.randbytes(40000)
+    orig = b"HEADER" * 400 + suffix
+    modified = b"EDITED!" * 380 + suffix
+    orig_packed = lzss.compress(orig, param)
+    aligned = lzss.compress_aligned(modified, param, orig, orig_packed)
+    assert len(aligned) % 8 == 0
+    assert lzss.decompress(aligned, param, len(modified)) == modified
+    # Trailing qwords of the unchanged suffix must match verbatim so binary patches carry no original art.
+    assert aligned[-8000:] == orig_packed[-8000:]

@@ -16,7 +16,7 @@ Commands marked (planned) name the file a later phase creates.
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/twinkle_star_sprites_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Twinkle Star Sprites - La Petite Princesse (Japan).iso" --warp tools/debug/warp.lua --out work/states --jobs 2 --resume --sav-cases "work/saves/edit_*.ps2" --sav-route "300 -;6 circle;120 -;6 circle;120 -;6 circle;60 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;50 -;6 start;90 -;6 start;60 -" --sav-flag 0029F097=01` (swap `--rom` to `build/twinkle_star_sprites_en.iso` once built; `warp.lua` also accepts `VIEW_STR=N` / `VIEW_START..VIEW_END` / `TEXTCOV=1` / `GOD=1` / `FAST=1`; save editor: `tools/debug/save.py`)
 - Setup:    `python -X utf8 tools/doctor_check.py` (repo wiring, guard, and a smoke boot of the original dump)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (planned, phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y [--force]` (full gate, `tools/jp_left_check.py`, xdelta3 patch + re-apply + `patchaudit.py` + zip; never publish without the user)
 - Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 

@@ -110,8 +110,8 @@ def patch_pack(raw, rows, texts):
     return out
 
 
-def changed(entry, data):
-    result, stored = entry.pack(data)
+def changed(entry, data, align=None):
+    result, stored = entry.pack(data, align=align)
     if result.unpack(stored) != data:
         raise ValueError(f"recompression failed at {entry.lba}")
     return result, stored
@@ -119,12 +119,13 @@ def changed(entry, data):
 
 def asset(entry, stored, rows, texts, draw):
     """One file of the raw area: redrawn textures first (they keep every offset), then the text."""
-    raw = entry.unpack(stored)
+    orig = entry.unpack(stored)
+    raw = orig
     if draw:
         raw = gfx.patched(entry.lba, raw)
     if rows:
         raw = patch_pack(raw, rows, texts)
-    return changed(entry, raw)
+    return changed(entry, raw, align=(orig, stored))
 
 
 def load(name):
@@ -283,7 +284,7 @@ def text_patches(iso, disc, pool, banks, draw):
     for job in jobs:
         place(job)
     # Overlays last: their tables now hold the new descriptors.
-    for job in [pool.submit(changed, disc.entries[lba], buf)
+    for job in [pool.submit(changed, disc.entries[lba], buf, (original[lba], disc.entries[lba].read(iso)))
                 for lba, buf in disc.overlays.items() if bytes(buf) != original[lba]]:
         place(job)
     print(f"{len(jobs)} packs and texture files, {next_free-TAIL} moved sectors", flush=True)

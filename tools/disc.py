@@ -69,9 +69,16 @@ class Entry:
             return lzss.decompress(payload, self.param, self.size, tail_distances=tail_distances)
         return payload
 
-    def pack(self, raw, *, tail_distances=None):
-        payload = (lzss.compress(raw, self.param, tail_distances=tail_distances)
-                   if self.flags & 1 else bytes(raw))
+    def pack(self, raw, *, tail_distances=None, align=None):
+        if self.flags & 1:
+            if align is not None:
+                orig_raw, orig_stored = align
+                orig_payload = orig_stored[16:] if (self.flags & 8) else orig_stored
+                payload = lzss.compress_aligned(raw, self.param, orig_raw, orig_payload)
+            else:
+                payload = lzss.compress(raw, self.param, tail_distances=tail_distances)
+        else:
+            payload = bytes(raw)
         entry = replace(self, size=len(raw), disk_size=len(payload))
         prefix = header(payload, self.param) if self.flags & 8 else b""
         return entry, prefix + payload
