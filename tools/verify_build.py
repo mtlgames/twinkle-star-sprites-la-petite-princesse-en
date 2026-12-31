@@ -4,7 +4,7 @@
 
 - no sector outside the files the build may change differs from the original (the romdiff of this disc);
 - inside the executable, the overlays and the NTGUI2 copies only string slots of the script, file descriptors and the
-  two engine patches differ;
+  engine patches differ;
 - every pack string read back from the disc is the script's English, control codes included; every C string and
   MESSAGE.INI payload too, and MESSAGE.INI is unchanged between its quotes;
 - every texture container is what gfx.py draws; a pack differs from that in its text, font and slot offsets only."""
@@ -15,7 +15,7 @@ from struct import unpack_from
 import gfx
 from build import BUILD, CHUNK, ROM
 from disc import (Disc, ELF_LBA, ELF_SIZE, ELF_TABLES, ORPHAN, OVERLAY_TABLES, SECTOR, WORDS, Entry)
-from extract import PACKS
+from extract import CONFIG_LBA, CONFIG_SIZE, ICON_LBAS, ICON_SIZE, ICON_TITLE, NF_LBA, NF_SIZE, PACKS, nf_swap
 from font import ASCII_BASE
 from insert import (CODES, COPY_LBAS, END, ENGINE, INI_LBA, INI_SIZE, OVL_LOBBY, TAIL, patch_pack, save_title,
                     scripts, slot_size)
@@ -114,6 +114,32 @@ def check_asset(lba, entry, stored, original, rows, texts, draw):
     return lba
 
 
+def check_utility(a, b, rows, texts):
+    """The network browser's executable, CONFIG.INI and icons. Returns the sectors they may change."""
+    english = dict(zip((r["id"] for r in rows), zip(rows, texts, strict=True)))
+    row, name = english.pop("utility_config")
+    old, new = (read(f, CONFIG_LBA, CONFIG_SIZE) for f in (a, b))
+    at, end = row["offset"], row["offset"] + row["size"]
+    need(new == (old[:at] + name.encode("ascii") + old[end:]).ljust(CONFIG_SIZE, b"\n"), "CONFIG.INI")
+    _, title = english.pop("utility_icon")
+    for lba in ICON_LBAS:
+        old, new = (read(f, lba, ICON_SIZE) for f in (a, b))
+        only(old, new, [(6, 2), (ICON_TITLE, 68)], f"icon at {lba}")
+        need(new[6] == 26 and new[ICON_TITLE:ICON_TITLE+68] == save_title(title), f"icon at {lba}: title")
+    old, new = (read(f, NF_LBA, NF_SIZE) for f in (a, b))
+    only(old, new, [(row["string"], row["room"]) for row, _ in english.values()], "NF25_CD.ELF")
+    for start in {row["string"] for row, _ in english.values()}:
+        was, now = (nf_swap(buf[start:buf.index(b"\0", start)]) for buf in (old, new))
+        for row, text in english.values():  # rows are in the order of the file, so the same words come in turn
+            if row["string"] == start:
+                want = text.encode("ascii")
+                need(want in now, f"{row['id']}: not on disc")
+                was, now = was.replace(row["jp"].encode("cp932"), b"#", 1), now.replace(want, b"#", 1)
+        need(was == now, f"NF25_CD.ELF: page at {start:#x} changed outside its text")
+    return {s for lba, size in ((CONFIG_LBA, CONFIG_SIZE), (NF_LBA, NF_SIZE), *((k, ICON_SIZE) for k in ICON_LBAS))
+            for s in sectors(lba, size)}
+
+
 def verify():
     banks = {name: (rows, texts) for name, rows, texts in scripts()}
     by_lba = {lba: banks[name] for lba, (name, _) in PACKS.items() if name in banks}
@@ -202,6 +228,8 @@ def verify():
             last = row["offset"] + row["size"]
         tail = old_ini[last:]
         need(ini[last+shift:] == tail + b"\n"*-shift, "end of MESSAGE.INI")
+
+        allowed.update(check_utility(a, b, *banks["utility"]))
 
         # Assets: unchanged ones byte for byte (by the sector comparison below), changed ones decoded.
         jobs = []

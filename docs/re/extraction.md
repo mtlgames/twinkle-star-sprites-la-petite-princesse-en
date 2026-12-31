@@ -15,7 +15,8 @@ Each row has a stable ID, source text in `jp`, a translation column, a provision
 | save_title | 1 | 1 | SLPS file offset 0x149C60 |
 | debug | 53 | 0 | SLPS diagnostic pools |
 | browser | 580 | 522 | NF/MESSAGE.INI at LBA 118517 |
-| **Total** | **2,189** | **1,888** | **113,630 bytes across the primary records** |
+| utility | 23 | 23 | NF25_CD.ELF at LBA 119617, NF/CONFIG.INI, two ICON.SYS (added in phase 8) |
+| **Total** | **2,212** | **1,911** | **114,361 bytes across the primary records** |
 
 Phase 5 identified 15 more data rows. Both 未登録 values are six-byte comparison keys at 0x3F079C, 0x3F08D8 and 0x3F48DC. NetFront message 513 is a URL and messages 3000–3011 are URL keyboard inserts. Preserve these and the 128-byte padded NetFront substitution tokens. See [marker measurements](markers.md).
 
@@ -34,6 +35,17 @@ Phase 5 identified 15 more data rows. Both 未登録 values are six-byte compari
 - Each Sony setup pool has 332 pointers in the 0x530 bytes preceding it. Add 0xFF000 to a file offset for a runtime address. The verifier matches every label and pointer in all three copies, including 29 references to an empty label. `copies` maps ISO LBA to the corresponding string offset. For pointer locations, shift the SLPS slots by the difference between the pool bases (SLPS 0x180368, LBA 1641 0x347258, LBA 13196 0x3470D8). Preserve literal line breaks within these UTF-8 records.
 - Browser offsets and sizes describe the quoted CP932 payload only. Preserve the numeric key, quotes, trailing comments, blank lines and original line endings. These messages belong to the external NetFront utility for the defunct service. Extraction does not establish offline reachability.
 
+## The network browser's own text (bank `utility`)
+
+`NF25_CD.ELF` (LBA 119617, 4,809,136 bytes) writes its error pages, the page that asks for a provider setting and a few download messages itself, outside `NF/MESSAGE.INI`. Phases 1 to 7 missed them because a dump of plain Japanese strings shows only half: **from the marker `:-p &^0#x;` to the end of a string the two halves of every byte are exchanged** (0x5B is stored as 0xB5), and the links `[ネットワークを切断し..]` lie behind it. `extract.nf_swap` turns such a string over; `extract.py` fails if the executable holds a marked string with Japanese that is in no row.
+
+- A row is one piece of text of a page: `string` = file offset of the C string it lies in, `used` = its length, `room` = its slot with the padding zeros. The English of all pieces of a string has to fit in `room` - 1 (`insert.browser_string` checks).
+- `utility_config` is a name in `NF/CONFIG.INI` (LBA 118480) that the browser puts into message 5516 for `<NETWORK_CONNECTION_CONFIGURATION>`. The file keeps its size.
+- `utility_icon` is the title in `NETICON/ICON.SYS` (LBA 5004) and `CNF/ICON.SYS` (LBA 15581), the icon of the network settings file on a memory card: 68 bytes at +192, halfword at +6 = byte where the second line starts.
+- Japanese that stays, because no screen shows it: console logs, the test page `SAMPLE1.HTM`, the input method's dictionary from 0x3F9C00 on and the keyboard's alphabet.
+
+The marker build leaves this bank alone.
+
 ## Limits
 
-The independent scan looks for the three observed digit-table signatures at any alignment, known names and varied kana runs. It identifies GS IMAGE payloads using the GIFtag transfer length. It cannot find every code-built label, isolated short string or unknown encoding. Drawn text and movies are separate work in [graphics.md](graphics.md). The count excludes the browser executable's internal dictionary and diagnostics, Sony input conversion data, the bonus arcade ROM and drivers. No marker build or in-game fit check is implied by extraction.
+The independent scan looks for the three observed digit-table signatures at any alignment, known names and varied kana runs. It identifies GS IMAGE payloads using the GIFtag transfer length. It cannot find every code-built label, isolated short string or unknown encoding. Drawn text and movies are separate work in [graphics.md](graphics.md). It does not scan the ISO9660 files (NetFront, NTGUI2). The count excludes the browser executable's internal dictionary and diagnostics, Sony input conversion data, the bonus arcade ROM and drivers. No marker build or in-game fit check is implied by extraction.

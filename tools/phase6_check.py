@@ -58,7 +58,7 @@ def art():
 
 
 def survey():
-    groups = {r["group"] for r in gfx.rows()} | {"logo"}
+    groups = {r["group"] for r in gfx.rows()} | {"logo", "hud_names"}  # these two are drawn by code of their own
     bad, count = [], 0
     for line in (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").splitlines():
         if m := re.match(r"\| `(G\d+)` \|.*\| ([^|]*) \|$", line):

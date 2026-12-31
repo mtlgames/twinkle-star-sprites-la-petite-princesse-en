@@ -29,6 +29,8 @@ NETFRONT_LABELS = {f"browser_{k}" for k in ("0167", "01f3", "0581", "1913", "1ab
 # buffers it reads; 124-130 get there through markers.groups(). Every other row is a static line of its box.
 SETUP_PROMPTS = frozenset({0, *range(136, 263)})
 SETUP_TICKER = frozenset({1, 4, 5, 6, 36, 37, 38, 41, 57, 58, 64, 71, 72, 88, 89, 90, 96, 97, 102, 109, 110, 111})
+# Rows whose leading blank in the Japanese is a slip, not a layout: it would indent one line of a left-aligned block.
+STRAY_PADS = frozenset({"lobby_02f2b8"})
 BREAK = re.compile(r"\{br\}|<BR>|\n")
 KEY = re.compile(r"<[A-Z_]+ +>")
 CODE = re.compile(r"\{([a-z]+)(\d*)\}")
@@ -56,7 +58,7 @@ def split(name, i, jp, en, box):
         for j in range(1, head):
             yield "answer", jp[j:j+1], en[j:j+1]
         yield "prompt", jp[head:], en[head:]
-    elif name == "save_title":
+    elif box == "icon":
         yield "icon", [jp[0][:13], jp[0][13:]], [en[0][:13], en[0][13:]]
     else:
         yield box, jp, en
@@ -98,8 +100,10 @@ def line_widths(text, box):
 
 def capacity(name, row):
     """Bytes the row's storage takes, or None where the build repacks (type_26 packs, MESSAGE.INI)."""
-    if "ptr" in row or name in ("browser", "save_title"):
+    if "ptr" in row or name in ("browser", "save_title") or row["id"] in ("utility_config", "utility_icon"):
         return None
+    if name == "utility":  # part of a page: insert.py also adds up the parts
+        return row["size"] + row["room"] - 1 - row["used"]
     return (row["size"] + 7) // 8 * 8 - 1 - len(bytes.fromhex(row["prefix"]))
 
 

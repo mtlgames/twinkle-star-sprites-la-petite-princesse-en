@@ -30,6 +30,7 @@ WHOLE = {1750563}  # kept as a whole by a ruling (the gallery's sketches, D11)
 ZOOM = 4
 HARD = 11  # letters up to this size (px) are drawn without soft edges (an outline keeps its own)
 TITAN, ROUND, THIN = "TitanOne-Regular.ttf", "MPLUSRounded1c-ExtraBold.ttf", "MPLUSRounded1c-Medium.ttf"
+SERIF = "CrimsonText-SemiBold.ttf"
 WHITE = (255, 255, 255)
 MARKS = {"b": (160, 160, 255), "r": (255, 112, 112)}
 
@@ -42,7 +43,7 @@ MARKS = {"b": (160, 160, 255), "r": (255, 112, 112)}
 # wings: width of the ornaments at both ends, which move to the ends of the new text. head: the first line is drawn in
 # this other style, on so many lines of pixels.
 DEFAULT = dict(font=ROUND, size=16, rings=(), colours="auto", paper="clear", squeeze=0.72, wide=1.0, slant=0.0,
-               pitch=1.15, align="c", wings=0, head=None, framed=False, frame=None, spaces=1)
+               pitch=1.15, align="c", wings=0, head=None, framed=False, frame=None, spaces=1, snap=False)
 STYLES = {
     "badge": dict(font=TITAN, size=25, rings=(2.5,), paper="near", colours=("#fff9bd", "#35a59f")),
     "stage": dict(size=17, rings=(2,), slant=0.18, squeeze=0.66, wings=25),
@@ -51,7 +52,9 @@ STYLES = {
     "slot": dict(font=TITAN, size=16, rings=(2.4,), wide=1.15),
     "join": dict(size=15, rings=(2,), pitch=1.15),
     "tiny": dict(font=THIN, size=11, pitch=0.98, squeeze=0.6),
-    "ranktag": dict(font=THIN, size=11, pitch=0.98, squeeze=0.6, paper="blue"),
+    "ranktag": dict(font=THIN, size=11, pitch=0.98, squeeze=0.6, paper="blue", snap=True),
+    "ranksmall": dict(font=None, face="DOTS", pitch=8, paper="blue"),
+    "rankslim": dict(font=None, face="SLIM", pitch=8, paper="blue"),
     "tinypaper": dict(font=THIN, size=11, pitch=0.98, paper="rows"),
     "type": dict(size=12, paper="rows", align="l", squeeze=0.6),
     "epithet": dict(size=13, rings=(1.4, 1), squeeze=0.6),
@@ -63,9 +66,10 @@ STYLES = {
                       colours=("#ffffff", "#eb63ac", "#ffffff")),
     "tip":dict(size=13, align="l"),
     "option": dict(size=18, rings=(2.2,)),
-    "key": dict(size=15, rings=(2,), squeeze=0.62),
+    "key": dict(size=15, rings=(2,), squeeze=0.62, align="l"),
     "pause": dict(font=ROUND, size=24, rings=(3,), squeeze=0.7),
-    "pausetiny": dict(size=12, rings=(1.6,), align="l"),
+    "pausebig": dict(font=ROUND, size=32, rings=(3,), squeeze=0.7),
+    "pausetiny": dict(size=12, rings=(1.6,)),
     "error": dict(size=16, rings=(2.6,), align="l", pitch=1.6),
     "lesson": dict(size=19, colours=("#ffffff",), align="l", pitch=1.4, squeeze=0.66),
     "tag": dict(size=17, rings=(1.6,), paper="flat", squeeze=0.6),
@@ -82,7 +86,7 @@ STYLES = {
     "verdict": dict(size=27, rings=(2.6,), squeeze=0.7),
     "verdictline": dict(size=17, rings=(2.2,), squeeze=0.62),
     "shock": dict(font=TITAN, size=30, rings=(4,), wide=1.25, colours=("#ffff00", "#4bbeff")),
-    "oracle": dict(size=20, font=THIN, align="l", squeeze=0.7, colours=("#ffffff",)),
+    "oracle": dict(size=27, font=SERIF, squeeze=0.7, colours=("#ffffff",)),
     "theend": dict(size=36, colours=("#ffffff",)),
     "modetext": dict(size=17, font=THIN, align="l", pitch=1.1, colours=("#2a2c2d",)),
     "modenote": dict(size=15, font=THIN, align="l", pitch=1.2, squeeze=0.66, colours=("#2a2c2d",)),
@@ -245,9 +249,67 @@ def cap(style, size):
     return -box[1] / ZOOM
 
 
+# Letters of the styles "ranksmall" and "rankslim", set by hand: no outline font stays clear where a word of seven has
+# 33 pixels and two lines have 17 rows. Rows from the top of a capital down, the seventh stands on the baseline.
+DOTS = {
+    "E": "### #.. #.. ##. #.. #.. ###",
+    "G": ".### #... #... #.## #..# #..# .###",
+    "K": "#..# #..# #.#. ##.. #.#. #..# #..#",
+    "M": "#...# ##.## #.#.# #.#.# #...# #...# #...#",
+    "R": "###. #..# #..# ###. #.#. #..# #..#",
+    "S": ".### #... #... .##. ...# ...# ###.",
+    "a": ".... .... .##. ...# .### #..# .###",
+    "d": "...# ...# .### #..# #..# #..# .###",
+    "e": ".... .... .##. #..# #### #... .###",
+    "g": ".... .... .### #..# #..# #..# .### ...# .##.",
+    "i": "# . # # # # #",
+    "l": "# # # # # # #",
+    "m": "..... ..... ####. #.#.# #.#.# #.#.# #.#.#",
+    "n": ".... .... ###. #..# #..# #..# #..#",
+    "o": ".... .... .##. #..# #..# #..# .##.",
+    "p": ".... .... ###. #..# #..# #..# ###. #... #...",
+    "r": "... ... #.# ##. #.. #.. #..",
+    "s": "... ... .## #.. .#. ..# ##.",
+    "t": ".#. .#. ### .#. .#. .#. .##",
+}
+SLIM = DOTS | {
+    "S": ".## #.. #.. .#. ..# ..# ##.",
+    "a": "... ... ##. ..# .## #.# .##",
+    "e": "... ... .#. #.# ### #.. .##",
+    "n": "... ... ##. #.# #.# #.# #.#",
+    "p": "... ... ##. #.# #.# #.# ##. #.. #..",
+    "u": "... ... #.# #.# #.# #.# .##",
+    "v": "... ... #.# #.# #.# #.# .#.",
+}
+
+
+def dots(text, style, area, box, colour):
+    """draw() for hand-set letters: no scaling, a column between letters."""
+    w, h = area
+    out = np.zeros((h, w, 4))
+    lines = text.split("|")
+    block = 7 + style["pitch"] * (len(lines) - 1)
+    y = round((box[1] + box[3] - block) / 2) + (len(lines) > 1)  # two lines: a row clear of the "0%" above
+    for n, line in enumerate(lines):
+        glyphs = [(SLIM if style["face"] == "SLIM" else DOTS)[c].split() for c in line]
+        wide = sum(len(g[0]) + 1 for g in glyphs) - 1
+        if wide > w or y + block > h:
+            raise ValueError(f"needs {wide} px, room {w}x{h}")
+        x = max(min(round((box[0] + box[2] - wide) / 2), w - wide - 2), 0)  # the icon starts where the area ends
+        for g in glyphs:
+            for dy, bits in enumerate(g):
+                for dx, bit in enumerate(bits):
+                    if bit == "#":
+                        out[y + n * style["pitch"] + dy, x + dx] = (*colour, 255)
+            x += len(g[0]) + 1
+    return out
+
+
 def draw(text, style, area, box, colours):
     """RGBA of the text alone. box: middle or left edge of the old text, (x0, y0, x1, y1). Raises ValueError if the
     text can't fit."""
+    if style["font"] is None:
+        return dots(text, style, area, box, colours[0])
     w, h = area
     rim = sum(style["rings"])
     lines = text.split("|")
@@ -286,6 +348,8 @@ def draw(text, style, area, box, colours):
             half = (cols[-1] - cols[0]) / 2
             middle = min(max(middle, half + (rim + 0.5) * ZOOM), w * ZOOM - half - (rim + 0.5) * ZOOM)
             x = round(middle - (cols[0] + cols[-1]) / 2)
+            if style["snap"]:  # the first stem starts on a pixel, so equal letters get equal weight on every tag
+                x = round((x + cols[0]) / ZOOM) * ZOOM - cols[0]
         base = round((y + high + pitch * n) * ZOOM)
         for part, mark in parts:
             for target in (layers[0], *([marks[mark]] if mark else [])):
@@ -507,13 +571,13 @@ def containers():
     """LBAs of every extracted file that is a 2D container with a sprite table."""
     out = []
     for path in sorted(gstex.FILES.glob("lba_*.bin")):
-        with path.open("rb") as f:
-            head = f.read(4096)
+        head = path.read_bytes()
         first = int.from_bytes(head[:4], "little")
-        if first % 4 or not 4 <= first <= 1024 or first > len(head):
+        tail = gstex.tail_table(head)
+        if not tail and (first % 4 or not 4 <= first <= 1024 or first > len(head)):
             continue
-        offsets = [int.from_bytes(head[k:k + 4], "little") for k in range(0, first, 4)]
-        if max(offsets) < path.stat().st_size:
+        offsets = [0] if tail else [int.from_bytes(head[k:k + 4], "little") for k in range(0, first, 4)]
+        if max(offsets) < len(head):
             box = gstex.Container(int(path.stem[4:]))
             if any(box.layout(i) for i in box.spans):
                 out.append(box.lba)
@@ -625,7 +689,61 @@ def title_logo(sheet):
     return [(before, view(slot, sprite, sprite)[:h, :w])]
 
 
-ART = {1715655: title_logo}  # containers with hand-made pictures: {lba: function(sheet) -> shots}
+# Name plates of the battle display whose lettering ("VIERU", "RYEZ") disagrees with the glossary. Each is put together
+# from columns of the original plates: (plate, first column, end). "C" is a G without its bar, " " a gap between words.
+HUD = 1729510
+HUD_PLATES = {"LOADRUN": 162, "TILL": 166, "TIME": 167, "YAN-YAN": 169, "GAO-GAO": 158, "VIERU": 168, "DO-EDDI": 156,
+              "RYETAM": 163, "MIKOTO": 161, "DARKRUN": 155, "MARUU": 159, "MEMORY": 160, "FREESIA": 157, "RYEZ": 164,
+              "SIERU": 165}  # sprite numbers in the order of the characters
+_I, _GAP, _END_L, _END_AN = ("VIERU", 13, 18), ("LOADRUN", 12, 13), ("TILL", 26, 38), ("YAN-YAN", 47, 70)
+HUD_NAMES = {
+    "LOADRUN": ("LOAD RAN", [("LOADRUN", 0, 43), " ", ("LOADRUN", 42, 52), ("YAN-YAN", 46, 70)]),
+    "YAN-YAN": ("YANYAN", [("YAN-YAN", 0, 33), ("YAN-YAN", 36, 70)]),
+    "GAO-GAO": ("GAOGAO", [("GAO-GAO", 0, 33), ("GAO-GAO", 37, 71)]),
+    "VIERU": ("VIEL", [("VIERU", 0, 27), _END_L]),
+    "DO-EDDI": ("DO EDGE", [("DO-EDDI", 0, 24), " ", ("DO-EDDI", 27, 47), ("GAO-GAO", 3, 13), ("TIME", 29, 41)]),
+    "RYETAM": ("RITAM", [("RYETAM", 0, 13), _I, _GAP, ("RYETAM", 32, 67)]),
+    "DARKRUN": ("DARK RAN", [("DARKRUN", 0, 42), " ", ("DARKRUN", 41, 52), _END_AN]),
+    "MARUU": ("MARU", [("MARUU", 0, 33), ("VIERU", 36, 51)]),
+    "RYEZ": ("LIZ", [("LOADRUN", 0, 13), _I, _GAP, ("RYEZ", 32, 44)]),
+    "SIERU": ("CIEL", ["C", ("VIERU", 13, 27), _END_L]),
+}
+
+
+def hud_names(sheet):
+    slot, first, shots = sheet.slot(2), sheet.first[2], []
+    old = {}
+    for name, number in HUD_PLATES.items():
+        s = sheet.table[number]
+        old[name] = view(first, s, s)[:s.h, :s.w]
+    letter_c = old["GAO-GAO"][:, :13].copy()
+    letter_c[[6, 7, 8, 9]] = letter_c[[5, 5, 4, 3]]
+    space = old["DO-EDDI"][:, 24:27].copy()
+    space[5:10], space[10] = space[4], space[2]
+    for name, (_, parts) in HUD_NAMES.items():
+        s = sheet.table[HUD_PLATES[name]]
+        new = np.concatenate([space if p == " " else letter_c if p == "C" else old[p[0]][:, p[1]:p[2]] for p in parts], 1)
+        plate = np.zeros((s.h, s.w, 4))
+        plate[:, :new.shape[1]] = new
+        plate[..., :3] *= plate[..., 3:] / 255
+        slot.put(s.tbp, s.tbw, s.psm, s.x, s.y, nearest(plate, slot.palette(s.cbp, s.psm)))
+        sheet.edits.setdefault(2, []).append((s.key[:3], s.x, s.y, s.w, s.h))
+        shots.append((old[name], view(slot, s, s)[:s.h, :s.w]))
+    return shots
+
+
+def hud_shifts(old):
+    """The pixels each character's plate moves right on player 2's side (a byte each at 0x00440AE8, ovl_3), so that all
+    end at one place: the original bytes, plus what each name lost in width."""
+    sheet = edited(HUD)[0]
+
+    def end(slot, s):
+        return int(np.flatnonzero((view(slot, s, s)[:s.h, :s.w, 3] > 0).any(0))[-1])
+    return bytes(shift + end(sheet.first[2], s) - end(sheet.slots[2], s)
+                 for shift, s in zip(old, (sheet.table[n] for n in HUD_PLATES.values()), strict=True))
+
+
+ART = {1715655: title_logo, HUD: hud_names}  # containers with hand-made pictures: {lba: function(sheet) -> shots}
 
 
 def patched(lba, data=None):
@@ -642,7 +760,7 @@ def sheets(lba, groups, out):
     sprites = {}  # an area at a time was drawn: keep the first picture before and the last after
     for row, pairs in shots:
         for n, (before, after) in enumerate(pairs):
-            key = row["group"], (row.get("slots") or [1])[n], row.get("sprite")
+            key = row["group"], (row.get("slots") or range(1, len(pairs) + 1))[n], row.get("sprite")
             lines, first, _ = sprites.get(key, ([], before, None))
             sprites[key] = [*lines, str(row["line"])], first, after
     by_group, seen = {}, set()

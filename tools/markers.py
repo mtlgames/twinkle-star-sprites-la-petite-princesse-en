@@ -46,6 +46,8 @@ def groups(name, i, row):
         return "button" if i >= 267 else "setup"
     if name == "browser":
         return "choice" if row["size"] <= 12 and "%" not in row["jp"] else "browser"
+    if name == "utility":  # pages of the network browser, in its dialog's font
+        return "icon" if row["id"] == "utility_icon" else "browser"
     return {"save_title": "icon", "mc_dialog": "card", "prologue": "prologue",
             "win_quote": "win"}[name]
 
@@ -117,6 +119,8 @@ def probe(name, i, row):
 
 def scripts():
     for file in sorted((ROOT / "script").glob("*.json")):
+        if file.stem == "utility":  # found in phase 8; no scene of the marker disc shows it
+            continue
         rows = json.loads(file.read_text(encoding="utf8"))
         texts = [None if r["status"] == "data" else probe(file.stem, i, r)
                  for i, r in enumerate(rows)]

@@ -248,6 +248,13 @@ def edit_save(args: argparse.Namespace) -> None:
             payload[off + 9] = 5
             payload[off + 10] = i
 
+    if args.rank_all:
+        # The same score, name, stage and character in every slot: "0,,1,14"
+        score, name, stage, char = args.rank_all.split(",")
+        for i in range(7):
+            struct.pack_into("<I3s4B", payload, i * 12, int(score), encode_rank_name(name), 0, int(stage), 0,
+                             max(0, int(char) - i))
+
     crc = mc.write_save_payload(payload, valid=1)
     mc.save(Path(args.dst))
     print(f"Wrote {args.dst} (CRC=0x{crc:08X})")
@@ -270,6 +277,9 @@ def main(argv=None) -> int:
     p_edit.add_argument("--rounds", type=int, help="set option round-count byte (+0x402)")
     p_edit.add_argument("--autosave", type=int, help="set option autosave byte (+0x407: 0/1)")
     p_edit.add_argument("--stress-ranks", action="store_true", help="fill all 7 ranking slots with max scores and 'WWW'")
+
+    p_edit.add_argument("--rank-all", metavar="SCORE,NAME,STAGE,CHAR",
+                        help="fill all 7 ranking slots; the character counts down from CHAR")
 
     a = ap.parse_args(argv)
     if a.cmd == "info":

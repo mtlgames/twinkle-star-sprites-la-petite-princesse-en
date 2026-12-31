@@ -73,3 +73,31 @@ Phase 7's re-review of the changed chapters and lines:
 - [x] (rejected: his dry tone is kept by the line before) 1743115_007 - "A complete and utter waste"
 - [x] (rejected: "big spender" says what the Japanese says) 1743961_016 - repeat "wild"
 - [x] (rejected: "Check your sign-up status in the MMBB browser" needs 46 letters, the box holds 36) lobby_02ea38
+
+Phase 8 (wording changed while the screens were looked at; story chapters 4, 14 and 15 read again):
+
+- [x] (applied) 1743603_017 - "first name" is wrong for "Ran" of "Dark Ran", "my name" loses the setup of 1743603_018 - `Could you call me by just...{br}just my given name?`
+- [x] (applied) 1743242_017 - Time's remark had become an invitation - `Oh, Gaogao's here-ere-ere~{br}About to take a bath-ath?`
+- [x] (applied) 1743115_014 - the player has dreamed the "dream", nobody saw it - `But the "dream" you just dreamed`
+- [x] (applied) 1743115_012 - answers "It's all white..." - "it's still white."
+- [x] (applied) 1742949_016 - "Ran" twice in one line where the Japanese has none - `As long as I have Mama,{br}I don't need aaanything else!`
+- [x] (applied) 1743456_011 - Merry's tic ends her sentences; a later review wanted it first again, settled here - `Wh-What is it, Ritam, yessiree?`
+- [x] (applied) 1732944_016 - no "Like," at the start - `Feels like there's not one thing{br}right in there~`
+- [x] (applied) 1740726_070 - "still" beside "From now on" - `...From now on, too...{br}I can call you Mama, right?`
+- [x] (rejected: taste, the line reads well in its place) 1732944_015, 1732944_021, 1732944_032, 1740726_027, 1740726_074, 1743042_012, 1743115_007, 1743749_013, 1743961_010
+- [x] (rejected: she says "Ran" while she jokes and "I" from the moment she is serious, as in the Japanese) 1742949_006, 1742949_007
+- [x] (rejected: "shameful" fits his grand farewell; the echo stays in the scene) 1743242_012
+- [x] (applied) gfx/text.tsv lines 165, 166 - Yes and No of the large pause set were small - style `pausebig`
+- [x] (applied) gfx/text.tsv line 295 - two phrases of the oracle's sheet were one - two rows now
+- [x] (rejected: at 24 px and less a heavier stroke closes the letters; both read in the game) "Rank" and "Rate" of the network plates, the outline under "p" in "Rapid Fire" and "Switch Display"
+- [x] (applied) the oracle's lettering was a small sans serif beside the original's Mincho - Crimson Text SemiBold, 27 px
+- [x] (rejected: the original's outline touches the same edges) SHOCK!, "Return to Character Select" of the large pause set
+- [x] (applied) gfx/text.tsv lines 143, 147 - two tips of the continue screen were wider than the pitch of the ticker and ran into their copies - "Send Attack Foes back with chains!", "Pop Bubble Foes, then chain them!"
+- [x] (applied) rank tags of two lines touched the "0%" above them - the five longest names are set by hand (`DOTS` and `SLIM` in tools/gfx.py), two rows clear below the "0%"
+- [x] (applied) browser_*, setup_*: "Access Phone Number N" and "Kuten" with capitals everywhere, as in the glossary
+- [x] (applied) 1732944_033, browser_5211 - a last word alone although the line had room
+- [x] (rejected: five fixed slots of the program, the last one holds the last word) lobby_02f860 "type)."
+- [x] (rejected: the original's lettering is as thin or slanted, but letters of 13 px lose their shape) slant of the tips
+- [x] (applied) "Emperor" was a blur in 34 pixels - letters set by hand (`DOTS` in tools/gfx.py)
+- [x] (applied) "Supernova" is one word on one line; (applied) uneven weight of Dan 6, Dan 8, Master - tags start on whole pixels; (rejected: purple with soft edges in the original too) halo of Kyu 1 and 2
+- [x] (rejected: taste) browser_04de, browser_0530; 1732944_030 to _032 opening quotes, 1732944_042 "gonna"

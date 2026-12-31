@@ -1,0 +1,25 @@
+id	reason
+save_title_149c60	the save's name in the console's own memory card browser (BIOS); the game never draws it, verify_build.py reads it back
+utility_21f8a9	network browser page after a failed server lookup; needs a real connection to the closed service, verify_build.py reads it back
+utility_21f8ce	same page as utility_21f8a9
+utility_21f8fa	same page as utility_21f8a9
+utility_21f945	same page as utility_21f8a9
+utility_3eaf2c	network browser page after a dropped connection to the closed service, verify_build.py reads it back
+utility_3eb02b	provider choice of the network browser, shown only once a connection exists, verify_build.py reads it back
+utility_3eb13e	same page as utility_3eb02b
+utility_3eb291	same page as utility_3eb02b
+utility_3eb2cd	same page as utility_3eb02b
+utility_3eb5d9	network browser page after the closed DNAS server refuses, verify_build.py reads it back
+utility_3eb62b	same page as utility_3eb5d9
+utility_3ebf30	password dialog of a web page on the closed service, verify_build.py reads it back
+utility_3ec2cc	web page of a type the network browser can't show, needs the closed service, verify_build.py reads it back
+utility_3ed624	button of a dialog of the network browser, needs a page of the closed service, verify_build.py reads it back
+utility_3ef928	download dialog of the network browser, needs the closed service, verify_build.py reads it back
+utility_3ef950	same dialog as utility_3ef928
+utility_3ef970	same dialog as utility_3ef928
+utility_3ef998	same dialog as utility_3ef928
+utility_3f62c0	upload dialog of the network browser, needs the closed service, verify_build.py reads it back
+utility_3f62d0	same dialog as utility_3f62c0
+utility_3f62f8	same dialog as utility_3f62c0
+utility_config	title of the network settings save in the console's own memory card browser (BIOS), verify_build.py reads it back
+utility_icon	title of the network configuration file in the console's own memory card browser (BIOS), verify_build.py reads it back

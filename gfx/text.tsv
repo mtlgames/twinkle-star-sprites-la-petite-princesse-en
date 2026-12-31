@@ -79,11 +79,11 @@ rank	1748091:28:149@0,0,39,24	ranktag:#041c76	Dan 7	7段星
 rank	1748091:28:150@0,0,39,24	ranktag:#041c76	Dan 8	8段星
 rank	1748091:28:151@0,0,39,24	ranktag:#041c76	Dan 9	9段星
 rank	1748091:28:152@0,0,39,24	ranktag:#041c76	Master	名人星
-rank	1748091:28:153@0,0,39,24	ranktag:#041c76	Grand|Master	達人星
-rank	1748091:28:154@0,0,34,24	ranktag:#041c76	Star|Emperor	星帝
-rank	1748091:28:155@0,0,39,24	ranktag:#041c76	Star|God	星神
-rank	1748091:28:156@0,0,39,24	ranktag:#041c76	Realm|King	星界王
-rank	1748091:28:157@0,0,39,24	ranktag:#041c76	Super-|nova	超新星
+rank	1748091:28:153@0,0,39,24	ranksmall:#041c76	Grand|Master	達人星
+rank	1748091:28:154@0,0,34,24	ranksmall:#041c76	Star|Emperor	星帝
+rank	1748091:28:155@0,0,39,24	ranksmall:#041c76	Star|God	星神
+rank	1748091:28:156@0,0,39,24	ranksmall:#041c76	Realm|King	星界王
+rank	1748091:28:157@0,0,37,24	rankslim:#041c76	Supernova	超新星
 rank	1793442:1:31@0,0,39,24	ranktag:#041c76	Trainee	見習星
 rank	1793442:1:32@0,0,35,24	ranktag:#3b2a9e	Kyu 1	1級星
 rank	1793442:1:33@0,0,35,24	ranktag:#3b2a9e	Kyu 2	2級星
@@ -104,11 +104,11 @@ rank	1793442:1:47@0,0,39,24	ranktag:#041c76	Dan 7	7段星
 rank	1793442:1:48@0,0,39,24	ranktag:#041c76	Dan 8	8段星
 rank	1793442:1:49@0,0,39,24	ranktag:#041c76	Dan 9	9段星
 rank	1793442:1:50@0,0,39,24	ranktag:#041c76	Master	名人星
-rank	1793442:1:51@0,0,39,24	ranktag:#041c76	Grand|Master	達人星
-rank	1793442:1:52@0,0,34,24	ranktag:#041c76	Star|Emperor	星帝
-rank	1793442:1:53@0,0,39,24	ranktag:#041c76	Star|God	星神
-rank	1793442:1:54@0,0,39,24	ranktag:#041c76	Realm|King	星界王
-rank	1793442:1:55@0,0,39,24	ranktag:#041c76	Super-|nova	超新星
+rank	1793442:1:51@0,0,39,24	ranksmall:#041c76	Grand|Master	達人星
+rank	1793442:1:52@0,0,34,24	ranksmall:#041c76	Star|Emperor	星帝
+rank	1793442:1:53@0,0,39,24	ranksmall:#041c76	Star|God	星神
+rank	1793442:1:54@0,0,39,24	ranksmall:#041c76	Realm|King	星界王
+rank	1793442:1:55@0,0,37,24	rankslim:#041c76	Supernova	超新星
 rank	1793442:1:7@0,0,39,24	ranktag:#041c76	Trainee	見習星
 rank	1793442:4:8	rank	Beginner	初級星
 rank	1793442:4:57	rank	Kyu 1	1級星
@@ -140,11 +140,11 @@ rank	1793442:4:56@0,59,226,28	verdictline	Your rank went down	ランクが下が
 rank	1793442:4:81@0,0,226,36	verdict	Rank Assessment	ランク認定
 rank	1793442:4:81@0,59,226,28	verdictline	Your rank went up	ランクが上がりました
 continue	1749984:4:24	tip	Aim your chains carefully to hit your opponent hard!	連爆をもっと的確にねらって相手に効果的に攻撃しよう！
-continue	1749984:6:25	tip	Send your opponent's Attack Foes back with chains!	あいての攻撃ザコを連爆で返そう！
+continue	1749984:6:25	tip	Send Attack Foes back with chains!	あいての攻撃ザコを連爆で返そう！
 continue	1749984:7:25	tip	Never let an orb get away!	オーブは絶対に逃がさないでね！
 continue	1749984:8:27	tip	Make good use of your bombs!	ボムを有効につかってね！
 continue	1749984:8:25@0,0,72,14	tip		Ｂボタンの (never on screen: the game draws this tip from x=72 on, sprite 27)
-continue	1749984:9:25	tip	Pop Bubble Foes first, then make a chain!	シャボンザコは割ってから連爆だ！
+continue	1749984:9:25	tip	Pop Bubble Foes, then chain them!	シャボンザコは割ってから連爆だ！
 option	1750390:2:30	option	Erase the ranking data?	ランキングデータを消去しますか？
 option	1750390:2:79	option	Restore the default settings?	初期設定にもどしますか？
 option	1750390:2:6	yesno	No	いいえ
@@ -162,8 +162,8 @@ pause	1729637:1:6	pausetiny	Return to Mode Select	モードセレクトに戻る
 pause	1729637:1:2@0,253,316,32	pause	Return to Title	タイトルに戻る
 pause	1729637:1:7	pausetiny	Return to Title	タイトルに戻る
 pause	1729637:1:14	pause	Quit this game?	プレイを中断してよろしいですか？
-pause	1729637:1:15	pause	No	いいえ
-pause	1729637:1:16	pause	Yes	はい
+pause	1729637:1:15	pausebig	No	いいえ
+pause	1729637:1:16	pausebig	Yes	はい
 pause	1729637:1:8	pausetiny	Quit this game?	プレイを中断してよろしいですか？
 pause	1729637:1:9	pausetiny	No	いいえ
 pause	1729637:1:10	pausetiny	Yes	はい
@@ -249,7 +249,7 @@ network	1793442:1:15@22,9,180,23	small	Accept/Decline Matches	拒否/受付切�
 network	1793442:1:122@12,9,92,24	small	Declining	対戦拒否
 network	1793442:1:137@108,72,44,16	tinypaper	Rank	ランク
 network	1793442:1:136@178,86,44,16	tinypaper	Rank	ランク
-network	1793442:1:138	tiny	Win %	勝率
+network	1793442:1:138	tiny	Rate	勝率
 network	1793442:2:83@8,2,75,13	keycap:#fffdd0,#346cb9	Hiragana	ひらがな
 network	1793442:2:84@8,2,75,13	keycap:#fdffd1,#2e5fbf	Hiragana	ひらがな
 network	1793442:2:85@8,2,75,13	keycap:#ebf895,#ca3284	Hiragana	ひらがな
@@ -291,6 +291,7 @@ modetext	1747970:2:8	modetext	Battle the computer as all kinds of characters!|Tr
 modetext	1747970:2:10@0,0,520,38	modetext	Battle as all kinds of characters! Fun for 2 players!	いろんなキャラクターで対戦！２人で楽しもう！
 modetext	1747970:2:10@0,38,520,42	modenote	This mode requires two analog controllers (DUALSHOCK 2),|one in controller port 1 and one in controller port 2.	このモードは、アナログコントローラ（DUALSHOCK 2）が|コントローラ端子１・端子２の両方に差されている必要があります。
 scene	1733731:20:33@0,0,640,31	oracle	Beyond here lies the holy land of "Plumage"...	この先は、聖なる地「プルマージュ」・・
-scene	1733731:20:33@0,31,640,31	oracle	Without reverent hearts...	仰向く心無くば・・
-scene	1733731:20:33@0,62,640,31	oracle	Begone at once. You dullards... You fools...!	即座に失せるがいい　虚け者・・愚か者共よ・・！
+scene	1733731:20:33@0,31,282,31	oracle	Without reverent hearts...	仰向く心無くば・・
+scene	1733731:20:33@0,62,282,31	oracle	Begone at once.	即座に失せるがいい
+scene	1733731:20:33@282,62,358,31	oracle	You dullards... You fools...!	虚け者・・愚か者共よ・・！
 scene	1733731:20:24@0,0,672,31	oracle	you shall be purified in an instant...	たちどころに浄化されよう・・

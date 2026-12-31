@@ -3,7 +3,8 @@
 --   python -X utf8 "$SKILL/scripts/emu.py" ROM --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='story_ch01'" --frames 900 --sheet
 -- Options (--var NAME=VAL):
 --   SCENE='name'      Warp from cold boot to named scene (nil/empty: monitor SCENE_FLAG only, e.g. --sav-cases).
---   SCENE_FLAG=addr   RAM byte address checked for SCENE_OK / SCENE_FAIL (passed by scene_states.py).
+--   GAME='8C=03'      Extra bytes at 0x0029F000 for the warp (hex offset=hex value, space separated): 8C/8D P1/P2 character.
+--   SCENE_FLAG=addr  RAM byte address checked for SCENE_OK / SCENE_FAIL (passed by scene_states.py).
 --   SCENE_VAL=val     Expected byte at SCENE_FLAG once scene is reached.
 --   GOD=1             Pin P1 battle life >= 4 and prevent P1 KO in ovl_3.
 --   FAST=1            Unlock all characters/gallery/modes in RAM (0x0029F000).
@@ -104,6 +105,12 @@ end
 local no_scene = SCENE == nil or SCENE == ""
 local cfg = not no_scene and SCENES[SCENE] or nil
 if not no_scene and not cfg then error("warp.lua: no scene " .. tostring(SCENE)) end
+-- GAME='8C=03 8D=09': extra bytes for the scene's `game` table (hex offset=hex value), e.g. another character
+if cfg and GAME then
+  cfg.game = cfg.game or {}
+  for off, val in GAME:gmatch("(%x+)=(%x+)") do cfg.game[tonumber(off, 16)] = tonumber(val, 16) end
+end
+if cfg and MENU then cfg.p19 = MENU end -- MENU=11: another ovl_2 menu id
 
 local warped = no_scene
 local director_ptr = 0

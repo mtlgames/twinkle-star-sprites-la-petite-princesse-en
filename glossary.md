@@ -82,7 +82,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 天使ポイント | Angel Points | | | |
 | “はーれむ” | "harem" | | Edge doesn't know the word | |
 | ハンドルネーム / ハンドル名 | handle | | online name | |
-| あなたのネットワーク設定ファイル | Your Network Configuration file | | Sony's term | |
+| あなたのネットワーク設定ファイル | Your Network Configuration file / Your Network Configuration | | Sony's term; the short form only as the file's title in the PS2 browser (D18) | |
 | 接続プロバイダー設定 | provider setting | | | |
 | 接続機器設定 | hardware setting | | 接続機器 alone: "network hardware", on short labels "Hardware"; 接続先電話番号N: "Access Phone Number N" | |
 | メモリーカード | memory card | | メモリーカード(PS2) is "memory card (PS2)"; MEMORY CARD差込口1 is "MEMORY CARD slot 1" | |
@@ -108,7 +108,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | オーブ / ボム / フィーバー | orb / bomb / Fever | | | |
 | 耐久力 | toughness | | of a foe; the player's labels: 体力 "Health", 残機 "Lives" (a win quote plays on 残機, so not enforced) | |
 | ストーリー / キャラクター / VS モード | Story Mode / Character Mode / VS Mode | | | |
-| 勝率 / ランク | Win % / Rank | | | |
+| 勝率 / ランク | Win % / Rank | | 勝率 is "Rate" in the 24-pixel label of the network lobby, which has the % after its number | |
 | 見習星 / 初級星 | Trainee / Beginner | | ranks drop the word 星: a star icon stands beside them | |
 | n級星 / n段星 | Kyu n / Dan n | | 初段星 is Dan 1 | |
 | 名人星 / 達人星 | Master / Grand Master | | | |

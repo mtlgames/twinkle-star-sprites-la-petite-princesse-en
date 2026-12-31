@@ -83,6 +83,7 @@ class Sprite:
         self.cbp = tex0 >> 37 & 0x3fff
         self.x, self.y = u >> 4, v >> 4
         self.key = self.tbp, self.tbw, self.psm, self.cbp
+        self.record = "%08x%08x%08x%08x" % struct.unpack_from("<4I", data, at)
 
     def __repr__(self):
         return f"tbp {self.tbp} tbw {self.tbw} psm {self.psm:#x} cbp {self.cbp} at {self.x},{self.y} {self.w}x{self.h}"
@@ -153,13 +154,26 @@ class Slot:
             data[at:at + size] = self.mem[place].tobytes()
 
 
+def tail_table(data):
+    """Where the offset table starts in a file that keeps it at the end (its first word points there), else 0."""
+    at = struct.unpack_from("<I", data)[0]
+    if at < 0x10 or at % 4 or not 4 <= len(data) - at <= 0x1000 or (len(data) - at) % 4:
+        return 0
+    table = struct.unpack_from(f"<{(len(data) - at) // 4}I", data, at)
+    return at if table[0] == 0x10 and all(o < at for o in table) else 0
+
+
 class Container:
     def __init__(self, lba=None, data=None):
         self.lba = int(lba or 0)
         self.data = bytearray(data if data is not None else (FILES / f"lba_{lba}.bin").read_bytes())
-        count = struct.unpack_from("<I", self.data)[0] // 4
-        self.offsets = struct.unpack_from(f"<{count}I", self.data)
-        live = sorted({o for o in self.offsets if o}) + [len(self.data)]
+        first, end = struct.unpack_from("<I", self.data)[0], len(self.data)
+        at = tail_table(self.data)
+        if at:  # the offset table ends the file
+            self.offsets, end = struct.unpack_from(f"<{(end - at) // 4}I", self.data, at), at
+        else:
+            self.offsets = struct.unpack_from(f"<{first // 4}I", self.data)
+        live = sorted({o for o in self.offsets if o}) + [end]
         self.spans = {i: (o, live[live.index(o) + 1]) for i, o in enumerate(self.offsets) if o}
 
     def layout(self, i):

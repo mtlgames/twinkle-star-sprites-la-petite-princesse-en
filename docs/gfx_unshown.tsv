@@ -1,0 +1,29 @@
+row	reason
+1748091:21:194	realm plate in animation 47 of the select screens, which no menu plays (each mode and stage was opened); the story files' own plate of this realm is shown
+1748091:22:195	as 1748091:21:194, animation 48
+1748091:23:196	as 1748091:21:194, animation 49
+1748091:24:197	as 1748091:21:194, animation 50
+1748091:25:198	as 1748091:21:194, animation 51
+1748091:26:199	as 1748091:21:194, animation 52
+1748091:2:24@15,39,145,16	type tag in texture slot 2, which is never loaded: the 15 characters use slots 3 to 17
+1748091:2:25@15,39,145,16	as 1748091:2:24
+1793442:1:7@0,0,39,24	placeholder: the game writes the record of the player's rank over it, sprite 31 for Trainee, which is shown
+1729637:1:2@0,76,316,32	large set of the pause menu (animations 0, 4 and 5): every mode draws the small set
+1729637:1:2@0,135,316,32	as 1729637:1:2@0,76,316,32
+1729637:1:2@0,195,316,32	as 1729637:1:2@0,76,316,32
+1729637:1:2@0,253,316,32	as 1729637:1:2@0,76,316,32
+1729637:1:14	as 1729637:1:2@0,76,316,32
+1729637:1:15	as 1729637:1:2@0,76,316,32
+1729637:1:16	as 1729637:1:2@0,76,316,32
+1793442:1:122@12,9,92,24	badge of another player in the lobby who takes no challenge: needs the closed server
+1749852:2:7	Freesia's plate in the challenger file: the challenger screen shows her plate of 1748091
+1749852:3:8	as 1749852:2:7
+1730928:11:33	sticker in animation 42 of the scene file: a whole play of the chapter at typing speed never calls it
+1731596:13:28	as 1730928:11:33, animations 37 and 38
+1733731:6:37	as 1730928:11:33, animations 49 and 50
+1738640:7:32	as 1730928:11:33, animation 44
+1733731:20:33@0,0,640,31	second copy of the oracle's lines in slot 20: the scene shows slot 32
+1733731:20:33@0,31,282,31	as 1733731:20:33@0,0,640,31
+1733731:20:33@0,62,282,31	as 1733731:20:33@0,0,640,31
+1733731:20:33@282,62,358,31	as 1733731:20:33@0,0,640,31
+1733731:20:24@0,0,672,31	as 1733731:20:33@0,0,640,31

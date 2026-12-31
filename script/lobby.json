@@ -45,7 +45,7 @@
   "slots": [
    119768
   ],
-  "en": "Check your sign-up in MMBB browser."
+  "en": "Check sign-up in the MMBB browser."
  },
  {
   "id": "lobby_02ea70",
@@ -887,7 +887,7 @@
   "slots": [
    119916
   ],
-  "en": " Insert a memory card (PS2) with"
+  "en": "Insert a memory card (PS2) with"
  },
  {
   "id": "lobby_02f2e8",
@@ -969,7 +969,7 @@
   "slots": [
    119956
   ],
-  "en": "use Create/Edit Network Settings."
+  "en": "in Create/Edit Network Settings."
  },
  {
   "id": "lobby_02f3a8",
@@ -985,7 +985,7 @@
   "slots": [
    119952
   ],
-  "en": "\"Your Network Configuration file\":"
+  "en": "\"Your Network Configuration file\""
  },
  {
   "id": "lobby_02f3d8",
@@ -1001,7 +1001,7 @@
   "slots": [
    119948
   ],
-  "en": "\"Your Network Configuration file\"."
+  "en": "connect to the network. Create"
  },
  {
   "id": "lobby_02f400",
@@ -1017,7 +1017,7 @@
   "slots": [
    119944
   ],
-  "en": "To connect to the network, you need"
+  "en": "A settings file is required to"
  },
  {
   "id": "lobby_02f430",
@@ -1469,7 +1469,7 @@
   "slots": [
    120112
   ],
-  "en": "Initializing the hardware."
+  "en": "Initializing network hardware."
  },
  {
   "id": "lobby_02f7d0",
@@ -1501,7 +1501,7 @@
   "slots": [
    120144
   ],
-  "en": "Could not initialize the hardware."
+  "en": "Network hardware did not initialize."
  },
  {
   "id": "lobby_02f830",
@@ -1517,7 +1517,7 @@
   "slots": [
    120180
   ],
-  "en": "No other hardware is supported."
+  "en": "No other network hardware supported."
  },
  {
   "id": "lobby_02f860",

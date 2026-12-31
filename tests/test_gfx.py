@@ -94,6 +94,39 @@ def test_a_sprite_belongs_to_the_slot_that_holds_its_palette():
 
 
 @needs_files
+def test_name_plates_of_the_battle_display():
+    from insert import ENGINE, OVL_BATTLE
+    words = [w for name, off, *w in ENGINE if name == OVL_BATTLE and 0x5ec68 <= off < 0x5ec78]
+    old, new = (b"".join(w[k].to_bytes(4, "little") for w in words) for k in (0, 1))
+    assert gfx.hud_shifts(old[:15]) == new[:15] and old[15] == new[15] == 0
+    assert gstex.tail_table(gstex.Container(gfx.HUD).data) and not gfx.edited(gfx.HUD)[0].strays()
+
+
+@needs_files
+def test_tips_of_the_continue_screen_do_not_run_into_their_copies():
+    """The strip repeats a tip every 266 pixels (the first one, line 142: every 410)."""
+    shots = [(row, pairs) for row, pairs in gfx.work(1749984)[1] if row["text"]]
+    assert len(shots) == 5
+    for row, pairs in shots:
+        for _, after in pairs:
+            ink = np.flatnonzero((after[..., 3] > 0).any(0))
+            assert ink[-1] < (380 if row["text"].startswith("Aim") else 250), row["text"]
+
+
+@needs_files
+@pytest.mark.parametrize("lba", [1748091, 1793442])
+def test_rank_tags_keep_their_icons(lba):
+    """Only the lettering changes: no pixel of a star, and none of the purple wings beside "Supernova"."""
+    tags = [(row, pairs) for row, pairs in gfx.work(lba)[1] if row.get("style", "").startswith("rank") and row["part"]]
+    assert len(tags) >= 25
+    for row, pairs in tags:
+        for before, after in pairs:
+            red, blue = before[..., 0].astype(int), before[..., 2].astype(int)
+            icon = (before[..., 3] > 60) & ((red > blue + 30) | (red > 120) & (blue > 180) & (red > before[..., 1] + 40))
+            assert (before[icon] == after[icon]).all(), row["text"]
+
+
+@needs_files
 def test_strays_reports_a_change_outside_the_edits():
     sheet = gfx.Sheet(1744029)
     row = next(r for r in gfx.rows() if r["lba"] == 1744029 and r["sprite"] == 3)

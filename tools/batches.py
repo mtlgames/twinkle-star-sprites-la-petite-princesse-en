@@ -281,7 +281,7 @@ def glossary():
 
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
-    jp = entry["jp"]
+    jp = entry["jp"].strip(BLANK) if entry.get("id") in textfit.STRAY_PADS else entry["jp"]
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []

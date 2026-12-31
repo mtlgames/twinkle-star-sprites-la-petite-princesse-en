@@ -257,6 +257,62 @@ def browser_rows(iso):
         raise ValueError("incomplete MESSAGE.INI")
 
 
+# NF25_CD.ELF, the network browser, builds its error and provider pages itself. From NF_MARK to the end of a string the
+# two halves of every byte are exchanged. Its other Japanese is not shown: console logs, the test page, the input
+# method's dictionary and the keyboard's alphabet.
+NF_LBA, NF_SIZE = 119617, 4809136
+NF_MARK = b":-p &^0#x;"
+NF_SWAP = bytes(b >> 4 | (b & 15) << 4 for b in range(256))
+NF_STRINGS = (0x21F868, 0x21F8F8, 0x3EAED8, 0x3EB018, 0x3EB0A0, 0x3EB218, 0x3EB598, 0x3EBF30, 0x3EC288, 0x3ED608,
+              0x3EF928, 0x3EF950, 0x3EF970, 0x3EF998, 0x3F62C0, 0x3F62D0, 0x3F62F8)
+KANA = "[ぁ-ヿ一-鿿]"
+NF_FIELD = re.compile(rf'(?<=>)[^<>]*{KANA}[^<>]*(?=<)|(?<=")[^"<>]*{KANA}[^"<>]*(?=")|\A[^<>]*{KANA}[^<>]*\Z')
+CONFIG_LBA, CONFIG_SIZE = 118480, 3199  # NF/CONFIG.INI: a name that MESSAGE.INI's message 5516 puts in
+ICON_LBAS = (5004, 15581)  # NETICON/ICON.SYS and CNF/ICON.SYS: title of the network settings on the memory card
+ICON_SIZE, ICON_TITLE = 964, 192
+
+
+def nf_swap(raw):
+    """A string of NF25_CD.ELF with its hidden part readable, or back again."""
+    head, mark, rest = raw.partition(NF_MARK)
+    return head + mark + rest.translate(NF_SWAP)
+
+
+def utility_rows(iso):
+    iso.seek(NF_LBA * 2048)
+    raw = iso.read(NF_SIZE)
+    for m in re.finditer(re.escape(NF_MARK) + rb"[^\0]*", raw):
+        start = raw.rindex(b"\0", 0, m.start()) + 1
+        if re.search(KANA, nf_swap(m[0]).decode("cp932", "replace")) and start not in NF_STRINGS:
+            raise ValueError(f"NF25_CD.ELF: Japanese at {start:#x} is in no row")
+    for start in NF_STRINGS:
+        end = raw.index(b"\0", start)
+        room = (end - start + 8) // 8 * 8
+        if raw[start-1] or any(raw[end:start+room]):
+            raise ValueError(f"NF25_CD.ELF: no string slot at {start:#x}")
+        text = decode_field(nf_swap(raw[start:end]), "cp932")
+        for m in NF_FIELD.finditer(text):
+            pos = start + len(text[:m.start()].encode("cp932"))
+            yield record(f"utility_{pos:06x}", m[0], "utility", "Network browser page", lba=NF_LBA, offset=pos,
+                         size=len(m[0].encode("cp932")), string=start, used=end-start, room=room, encoding="cp932")
+    iso.seek(CONFIG_LBA * 2048)
+    raw = iso.read(CONFIG_SIZE)
+    m = re.search(rb'\nnetwork_connection_configuration="([^"]*)"', raw)
+    yield record("utility_config", decode_field(m[1], "cp932"), "utility", "Name put into NetFront message 5516",
+                 lba=CONFIG_LBA, offset=m.start(1), size=len(m[1]), encoding="cp932")
+    titles = set()
+    for lba in ICON_LBAS:
+        iso.seek(lba * 2048)
+        raw = iso.read(ICON_SIZE)
+        titles.add((raw[:4], raw[6:8], raw[ICON_TITLE:ICON_TITLE+68].rstrip(b"\0")))
+    (magic, _, title), = titles
+    if magic != b"PS2D":
+        raise ValueError("not an icon.sys")
+    yield record("utility_icon", decode_field(title, "cp932").rstrip("\u3000"), "utility",
+                 "Memory card title of the network settings file, two lines", lba=ICON_LBAS[0], offset=ICON_TITLE,
+                 size=68, encoding="cp932")
+
+
 def extract(iso, show=False):
     disc = Disc(iso)
     packs = read_all(disc, iso)
@@ -284,9 +340,10 @@ def extract(iso, show=False):
     banks["debug"] = list(plain_rows(disc.elf, DEBUG, "debug"))
     banks["setup"] = setup_rows(iso, disc.elf)
     banks["browser"] = list(browser_rows(iso))
+    banks["utility"] = list(utility_rows(iso))
     if sum(len(banks[name]) for name, _ in PACKS.values()) != 1133:
         raise ValueError("wrong type_26 string count")
-    for name, n in dict(lobby=144, save_title=1, debug=53, setup=278, browser=580).items():
+    for name, n in dict(lobby=144, save_title=1, debug=53, setup=278, browser=580, utility=23).items():
         if len(banks[name]) != n:
             raise ValueError(f"{name}: expected {n} rows, got {len(banks[name])}")
     return banks

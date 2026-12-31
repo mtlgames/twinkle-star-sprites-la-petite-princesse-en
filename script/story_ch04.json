@@ -202,7 +202,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color3}Some profiler{br}you are!",
+  "en": "{color3}Some profiler you are!",
   "speaker": "Pound Dog"
  },
  {
@@ -230,7 +230,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "Like, there's not one thing right in there!",
+  "en": "Feels like there's not one thing{br}right in there~",
   "speaker": "Time"
  },
  {
@@ -454,7 +454,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "{color4}\"And when the demon-world detective{br}defeats them...{br}the disaster shall be lifted!!\"",
+  "en": "{color4}\"And when the Demon World{br}Detective defeats them...{br}the disaster shall be lifted!!\"",
   "speaker": "Gaogao"
  },
  {
@@ -468,7 +468,7 @@
   "box": "speech",
   "status": "done",
   "notes": "",
-  "en": "That's less like{br}profiling...",
+  "en": "That's less like profiling...",
   "speaker": "Time"
  },
  {

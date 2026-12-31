@@ -5,10 +5,12 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root, in a POSIX shell)
 Commands marked (planned) name the file a later phase creates.
 - Build:    `python -X utf8 tools/build.py`        -> build/twinkle_star_sprites_en.iso (checks `rom.sha1` first; `tools/insert.py` writes script and textures). Add `--identity` for the zero-edit rebuild and byte comparison.
+- Phase 8:  `python -X utf8 tools/phase8_check.py` (tour, coverage, visual verdicts, centring, disc, smoke; runs no tour itself).
+- Tour:     `python -X utf8 tools/tour.py [CASE ..] [--disc en] [--workers 6]` boots both discs into every screen, sheets EN beside JP in `work/qa/tour/`, `--check` lists what was never drawn. After a build: tour, `qa_gate.py init` and `todo`, `vqa.py`, `qa_gate.py check` (exact calls: `docs/status.md`). Brief: `docs/visual-qa-brief.md`. Hooks: `tools/debug/tour.lua`, `docs/re/drawing.md`. Each emulator takes 450 MB.
 - Phase 7:  `python -X utf8 tools/phase7_check.py` (phase 6 check, tests, `docs/polish.md`, build, `tools/verify_build.py` reads the disc back, smoke boot).
 - Markers:  `python -X utf8 tools/marker_check.py` (builds with `--marker`, cold boots and checks widths, `--refresh` retakes all shots). See `docs/re/markers.md` and `docs/boxes.tsv`.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint + `tools/boxes_en.py`; the pre-commit hook runs this; `--slow` adds ISO rebuilds and emulator runs)
-- Script:   `python -X utf8 tools/batches.py lint` (all of script/*.json); review fixes go in with `batches.py fix FILE.tsv`. Reviews by codex: `python -X utf8 tools/review_run.py pairs|story|gfx FILES`.
+- Script:   `python -X utf8 tools/batches.py lint` (all of script/*.json); review fixes go in with `batches.py fix FILE.tsv`. Independent reviews (agent: D16): `python -X utf8 tools/review_run.py pairs|story|gfx FILES`.
 - Graphics: `python -X utf8 tools/gfx.py draw [GROUP ..]` draws `gfx/text.tsv` into the textures, before/after sheets in `work/gfx/out/`; `gfx.patched(lba)` gives the build the bytes. Codec: `tools/gstex.py`.
 - Phase 6: `python -X utf8 tools/phase6_check.py` (script, reviews, story pass, redrawn textures). Its parts: `tools/reviews.py check` (rulings: `docs/reviews.tsv`), `tools/gfx.py coverage` (undrawn sprites: `gfx/kept.tsv`).
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/twinkle_star_sprites_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`

@@ -42,3 +42,7 @@ The bubble of the victory quotes draws three rows of 32 letters at scale12, 29 p
 - Buttons are different: two of 120 px side by side, so 12 letters stays the limit for the other rows of 12 bytes and less. `NETFRONT_LABELS` in `tools/textfit.py` names the rows that are no buttons.
 
 The settings lists and the certificate window need a server or a logged-in account and were not seen on screen.
+
+## Lobby dialogs
+
+The network dialogs of `ovl_2` (LBA 1795273, loaded at 0x003E1E80) hold one C string a line and draw it with `0x003F6630(color, text)`; a row of `script/lobby.json` is the pointer minus 0x003E1E80. The game centres a line by its byte count: x = middle - 0.17 * K * length, with K loaded as an immediate (0x1A or 0x19) in front of three call sites. That fits a Japanese byte, 8.5 pixels wide. An English letter takes 9.9 on average, so English lines started too far right. `ENGINE` in `tools/insert.py` sets K to 0x1D at +13E88, +13F58 and +14070 (**verified** on every dialog, tour cases `dialog_*`). Centring is therefore right on average only: a line of narrow letters sits a few pixels off. The leading half-width space of `lobby_02f2b8` indented one line of a left-aligned block; the English drops it (`textfit.STRAY_PADS`).

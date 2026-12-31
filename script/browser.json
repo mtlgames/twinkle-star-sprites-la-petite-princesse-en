@@ -489,7 +489,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 537",
-  "en": "Enter the 4-digit kuten code of the<BR>character you want to enter."
+  "en": "Enter the 4-digit Kuten code of the<BR>character you want to enter."
  },
  {
   "id": "browser_0521",
@@ -513,7 +513,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 539",
-  "en": "The value entered is not valid.<BR>Enter a correct kuten code."
+  "en": "The value entered is not valid.<BR>Enter a correct Kuten code."
  },
  {
   "id": "browser_056b",
@@ -1533,7 +1533,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 706",
-  "en": "Access phone number 1 is not set.<BR>Set access phone number 1."
+  "en": "Access Phone Number 1 is not set.<BR>Set Access Phone Number 1."
  },
  {
   "id": "browser_0db6",
@@ -4341,7 +4341,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5027",
-  "en": "Access phone number 1"
+  "en": "Access Phone Number 1"
  },
  {
   "id": "browser_3e13",
@@ -4353,7 +4353,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5028",
-  "en": "Access phone number 2"
+  "en": "Access Phone Number 2"
  },
  {
   "id": "browser_3e2b",
@@ -4365,7 +4365,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5029",
-  "en": "Access phone number 3"
+  "en": "Access Phone Number 3"
  },
  {
   "id": "browser_3e43",
@@ -4905,7 +4905,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5134",
-  "en": "Enter access phone number 1."
+  "en": "Enter Access Phone Number 1."
  },
  {
   "id": "browser_4ace",
@@ -5253,7 +5253,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 5165",
-  "en": "A new browser setting will be<BR>created.<BR>"
+  "en": "A new browser setting will be created.<BR>"
  },
  {
   "id": "browser_5239",
@@ -6753,7 +6753,7 @@
   "box": "browser",
   "status": "done",
   "notes": "NetFront message 6022",
-  "en": "Access phone number"
+  "en": "Access Phone Number"
  },
  {
   "id": "browser_7a43",

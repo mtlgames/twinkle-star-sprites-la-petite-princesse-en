@@ -6,7 +6,8 @@ import sys
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from insert import encode, message_ini, save_title
+from extract import NF_MARK, nf_swap
+from insert import browser_string, encode, icon_sys, message_ini, save_title
 from verify_build import decode
 
 
@@ -32,6 +33,22 @@ def test_message_ini_keeps_its_size_and_everything_outside_the_quotes():
         message_ini(ini, rows(ini, "bb"), ['a"b'])
     with pytest.raises(ValueError, match="too long"):
         message_ini(ini, rows(ini, "bb"), ["b" * 99])
+
+
+def test_browser_page_keeps_its_tags_and_its_hidden_half():
+    page = b"<P>\x82\xa0" + NF_MARK + nf_swap(NF_MARK + b'x">\x82\xa2\x82\xa4</a>')[len(NF_MARK):]
+    raw = page.ljust(40, b"\0")
+    parts = [dict(id="a", string=100, offset=103, size=2), dict(id="b", string=100, offset=105+len(NF_MARK)+3, size=4)]
+    new = browser_string(raw, parts, ["Hi", "you"])
+    assert len(new) == 40 and nf_swap(new.rstrip(b"\0")) == b"<P>Hi" + NF_MARK + b'x">you</a>'
+    assert b"you" not in new
+    with pytest.raises(ValueError, match="slot holds 39"):
+        browser_string(raw, parts, ["Hi", "you" * 9])
+
+
+def test_icon_title_breaks_after_thirteen_letters():
+    new = icon_sys(b"PS2D\4\0\x20\0" + bytes(956), "Your Network Configuration")
+    assert new[6:8] == b"\x1a\0" and new[192+26:192+30].decode("cp932") == "Ｃｏ" and len(new) == 964
 
 
 def test_save_title_is_two_bytes_a_letter():

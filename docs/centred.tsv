@@ -1,0 +1,14 @@
+case	shot	rect	tol	ink	diff	what
+pause	f000910.png	170,196,260,17	2		60	pause menu, Resume Game
+pause	f000910.png	170,220,260,17	2		60	pause menu, Return to Character Select
+pause	f000910.png	170,244,260,17	2		60	pause menu, Return to Mode Select
+pause	f000910.png	170,268,260,17	2		60	pause menu, Return to Title
+quit	f001090.png	170,200,260,17	6		60	quit dialog, question: the original's sits 3 px left of the middle too (margins 4 and 10)
+quit	f001090.png	170,229,260,17	2		60	quit dialog, No
+quit	f001090.png	170,259,260,17	2		60	quit dialog, Yes
+defaults	f000530.png	72,150,504,24	5		90	option dialog, question: the original's margins differ by the same 5 px (121 and 116)
+clear_ranking	f000530.png	72,150,504,24	5		90	option dialog, question: the original's margins differ by the same 5 px (77 and 72)
+status	f000450.png	0,268,640,20	2		60	DNAS status, first line
+status	f000450.png	0,294,640,14	2		60	DNAS status, trademark
+status	f000450.png	0,322,640,20	2		60	DNAS status, how to cancel
+cancelled	f000450.png	0,226,640,20	2		60	DNAS stopped

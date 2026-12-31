@@ -3622,7 +3622,7 @@
    "1641": 3451736,
    "13196": 3451352
   },
-  "en": "Error\nOK\nNo hardware was found.\nCheck the connection.\nReturning to the\nNetwork Settings Menu."
+  "en": "Error\nOK\nNo network hardware was found.\nCheck the connection.\nReturning to the\nNetwork Settings Menu."
  },
  {
   "id": "setup_183cf8",
@@ -4522,7 +4522,7 @@
    "1641": 3458320,
    "13196": 3457936
   },
-  "en": "Error\nOK\nDeletion failed.\nThis hardware cannot be set up."
+  "en": "Error\nOK\nDeletion failed.\nThis network hardware cannot be\nset up."
  },
  {
   "id": "setup_185680",
@@ -4582,7 +4582,7 @@
    "1641": 3458624,
    "13196": 3458240
   },
-  "en": "Confirm\nOK\nDeletion completed.\nNew hardware can now be set up."
+  "en": "Confirm\nOK\nDeletion completed.\nNew network hardware can now be\nset up."
  },
  {
   "id": "setup_1857b8",
@@ -5242,7 +5242,7 @@
    "1641": 3465288,
    "13196": 3464904
   },
-  "en": "Confirm\nYes\nNo\nDo you want to exit?\nIf a memory card (PS2) is\ninserted, do not remove it while\nexiting."
+  "en": "Confirm\nYes\nNo\nDo you want to exit?\nIf a memory card (PS2) is\ninserted, do not remove it\nwhile exiting."
  },
  {
   "id": "setup_187228",

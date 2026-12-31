@@ -18,4 +18,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [extraction.md](extraction.md) | Script format, glyph transcription, pointer coverage, executable copies and extraction limits | roundtrip verified |
 | [markers.md](markers.md) | English half-width disc, measured groups, offline network and BIOS viewers, gate limits | PCSX2 probes |
 | [font.md](font.md) | Per-pack `PSMT4` `640×384` font atlas (`20×18` / `10×18` cells), `CSM1` CLUT, native half-width & VWF hook sites, `JAPANESE.PF` | verified |
+| [drawing.md](drawing.md) | Draw routines to hook for text and sprite coverage, containers with their table at the end, battle display and signs, menu and network state numbers | verified |
 | [graphics.md](graphics.md) | 2D layout (`8002c001`) + VIF/GIF GS texture format, exact `PSMT8`/`PSMT4` swizzle, graphics-text survey (`G01`-`G21`) with what redraws each row & `.PSS` movies | verified |

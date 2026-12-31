@@ -63,6 +63,7 @@ survey had missed G16 to G20, G22 to G25 and parts of G07, G09, G12, G13 and G15
 | `G23` | Voice at the holy land, chapter 5 | 1733731 | 32, 20 | この先は、聖なる地「プルマージュ」・・ and 4 more lines; slot 20 holds the same lines once more | `gfx:scene` |
 | `G24` | Last card of the true ending | 1740726 (`ovl_3`) | 32 | おしまい (sprite 12) | `gfx:scene` |
 | `G25` | Mode descriptions | 1747970 (`ovl_2`) | 2 | 3 descriptions, the two-controller note | `gfx:modetext` |
+| `G26` | Name plates of the battle display | 1729510 (`ovl_3`) | 2 | Latin already; ten names spelled differently from the glossary ([drawing.md](drawing.md)) | `gfx:hud_names` (D17) |
 
 ### Checked & Confirmed English / No Japanese Text
 - `lba_1715800.bin` (`System2D`): `NOW LOADING` and star transitions — English/art only.
