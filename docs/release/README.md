@@ -40,7 +40,7 @@ Verify that the resulting `twinkle_star_sprites_en.iso` matches the patched size
 
 - **Cold boot required:** Always boot the patched ISO from a cold start. Do not load savestates created on the Japanese disc or on an earlier version of this patch (savestates hold old VRAM and text pointers). Normal PS2 memory card saves work across builds.
 - **Controls:** Menu confirmation uses **Circle** and cancel/back uses **Cross**, matching the original Japanese PS2 release.
-- **Tested emulator:** Verified on **PCSX2** (headless QA fork `qa-2`, Software GS renderer, Japanese PS2 BIOS `ps2-0230j-20080220.bin`, and standalone PCSX2 v2.8.2).
+- **Tested emulator:** Verified on **PCSX2** (headless QA fork `qa-2`, Software GS renderer, Japanese PS2 BIOS `ps2-0230j-20080220.bin`). Not tested on a real PlayStation 2.
 
 ## Known issues & intentional choices
 

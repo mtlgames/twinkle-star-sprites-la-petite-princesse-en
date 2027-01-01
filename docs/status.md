@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release v1.0 built and verified. All phases 0–9 passed.
+- **Phase:** 9. Release v1.0 published. All phases 0–9 passed.
 - **Done:**
   - phase 0 (2026-12-30): repo wired, guard blocks the canary, PCSX2 QA fork qa-2 boots the original dump, takes input and runs Lua (`emu.py --selfcheck`), `tools/routes/boot.txt` reaches the title menu from a cold boot. `tools/doctor_check.py` is the phase's check.
   - phase 1 (2026-12-31): full reverse engineering and graphics-text survey documented in `docs/re/`:
@@ -35,6 +35,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Page screenshots: 4 full 640×448 frames from the final build (`01-title.png`, `02-dialogue.png`, `03-play.png`, `04-menu.png`) visually inspected and committed in `docs/screenshots/`.
     - Patch audit & compression: added 64-bit word phase alignment (`lzss.compress_aligned`) for unchanged suffixes in modified LZSS containers so unchanged artwork stays byte-identical on disc (`verify_build.py` confirms every decompressed file, string, texture and engine word is byte-identical to toured build `b8461ce45c59`, waived for `617c8c34` in `work/qa/manifest.tsv.waive`). This cut the `xdelta3` patch from 23.2 MB (failing `patchaudit.py`) to **2.4 MB** (`2.3 MB` carried, `patchaudit.py` clean).
     - Packaged and verified: `release/TwinkleStarSprites_LaPetitePrincesse_EN_v1.0.zip` (`TwinkleStarSprites_LaPetitePrincesse_EN_v1.0.xdelta` + `README.md` with base/patched hashes filled in; re-applied to clean dump and verified byte-identical to `build/twinkle_star_sprites_en.iso`, SHA-1 `617c8c3403bb3a3642baa8163b1d7e2da9bac0ca`, CRC32 `695D9B41`). Repo `README.md` filled in with Translation Status table, base hashes, playing notes, and known issues.
-- **Next:** Ready for owner review and optional publishing (`gh release create` is never run automatically per D9).
+  - v1.0 published 2027-01-01 at the owner's request (D20), then `clean.py --yes`: `build/`, the emulators and most of `work/` are gone. Get them back with `tools/build.py` and the skill's `fetch_emu.py`.
+- **Next:** player bug reports (GitHub issues).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Open to a change, defaults taken meanwhile: gallery sketches keep their handwritten Japanese notes (D11); the opening movie keeps its Japanese name captions (D12, D15); the title logo was lettered anew in English (D13); readings of staff names in the credits with no published romanization are the usual reading, unconfirmed. Not checked: keyboard input in the windowed emulator (`tools/pcsx2/`), because no window was opened during the unattended run; headless input works.

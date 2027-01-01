@@ -11,7 +11,7 @@ helps most.
 
 ## Translation status
 
-Complete (v1.0 release candidate). Tested in **PCSX2** (headless QA fork `qa-2` with Japanese BIOS, Software GS renderer).
+Complete (v1.0). Tested in **PCSX2** (headless QA fork `qa-2` with Japanese BIOS, Software GS renderer).
 
 | Area | Status | Notes |
 |---|---|---|
